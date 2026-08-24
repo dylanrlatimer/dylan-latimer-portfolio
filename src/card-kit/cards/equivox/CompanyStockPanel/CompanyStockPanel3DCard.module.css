@@ -1,0 +1,121 @@
+.panel {
+  border-radius: 0.5rem;
+  padding: 1rem;
+  color: var(--kit-color-text-primary);
+  font-size: 0.95rem;
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.infoIcon {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--kit-color-surface-hover);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+}
+
+.section {
+  margin-bottom: 1.5rem;
+}
+
+.section h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  color: var(--kit-color-text-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.stockCard {
+  width: 100%;
+  aspect-ratio: 1.5 / 1;
+  padding: 0.45rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+  cursor: default;
+}
+
+.stockHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  margin-bottom: 0.22rem;
+  font-weight: 500;
+}
+
+.priceFlash {
+  padding: 0 4px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.stockUp {
+  color: #4caf50;
+}
+
+.stockDown {
+  color: #ef5350;
+}
+
+.sparklineWrap {
+  width: 100%;
+  flex: 1;
+  min-height: 52px;
+  align-self: stretch;
+}
+
+.sparkline {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: block;
+}
+
+.sparkAreaUp {
+  fill: rgba(76, 175, 80, 0.2);
+}
+
+.sparkAreaDown {
+  fill: rgba(239, 83, 80, 0.2);
+}
+
+.sparklineUp {
+  stroke: #4caf50;
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+}
+
+.sparklineDown {
+  stroke: #ef5350;
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+}

@@ -1,0 +1,167 @@
+.inner {
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.modalCard {
+  width: 100%;
+  max-width: 520px;
+  overflow: hidden;
+}
+
+.header {
+  padding: 1.5rem 1.5rem 0.75rem;
+  background: var(--kit-color-surface-alt);
+  border-bottom: 3px solid var(--kit-color-border);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.52rem;
+  font-weight: 800;
+  color: var(--kit-color-text-primary);
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin: 0.35rem 0 1rem;
+  color: var(--kit-color-text-subtle);
+  font-size: 0.95rem;
+}
+
+.tabs {
+  margin-top: 0.25rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  background: var(--kit-color-surface);
+  border: 3px solid var(--kit-color-border);
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.tab {
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  font-weight: 700;
+  color: var(--kit-color-text-muted);
+  background: transparent;
+  font-size: 0.94rem;
+}
+
+.tabActive {
+  color: #2c3444;
+  background: linear-gradient(100deg, #ffd600, #ffa800 50%, #ffd600);
+}
+
+.oauthStack {
+  padding: 1rem 1.5rem 0;
+}
+
+.btnOAuth {
+  width: 100%;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+  border: 3px solid var(--kit-color-border) !important;
+  background: #273347;
+  color: var(--kit-color-text-primary);
+  font-weight: 800;
+  font-size: 0.92rem;
+  pointer-events: none;
+}
+
+.btnOAuth:hover {
+  background: #273347;
+}
+
+.oauthIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.divider {
+  margin: 1rem 0 0.5rem;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.dividerLine {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #1e2a38 20%, #1e2a38 80%, transparent);
+}
+
+.dividerText {
+  font-size: 0.8rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.form {
+  padding: 0.75rem 1.5rem 1.3rem;
+}
+
+.field {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--kit-color-text-subtle);
+  margin-bottom: 0.45rem;
+  letter-spacing: 0.2px;
+}
+
+.inputMock {
+  width: 100%;
+  height: 42px;
+  border-radius: 10px;
+  border: 3px solid var(--kit-color-border);
+  background: var(--kit-color-surface);
+  color: var(--kit-color-text-primary);
+  font-size: 0.95rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  padding: 0 0.8rem;
+}
+
+.inputMuted {
+  color: var(--kit-color-text-muted);
+}
+
+.submitButton {
+  width: 100%;
+  margin-top: 0.1rem;
+  --gbw: 3px;
+  pointer-events: none;
+}
+
+.submitButtonInner {
+  padding: 0.68rem 0.9rem;
+  font-size: 0.94rem;
+  font-weight: 900;
+}
+
+.tosNote {
+  font-size: 0.8rem;
+  color: var(--kit-color-text-subtle);
+  margin: 1.15rem 0 0;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.tosLink {
+  color: #60a5fa;
+}

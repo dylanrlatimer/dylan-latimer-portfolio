@@ -1,0 +1,12 @@
+export { ArrowIcon } from './ArrowIcon';
+export { PlaidIcon } from './PlaidIcon';
+export { SearchIcon } from './SearchIcon';
+export { ChatIcon } from './ChatIcon';
+export { HeartIcon } from './HeartIcon';
+export { ShareIcon } from './ShareIcon';
+export { NotificationsIcon } from './NotificationsIcon';
+export { ClipboardIcon } from './ClipboardIcon';
+export { MsftLogoIcon } from './MsftLogoIcon';
+export { ThumbsUpIcon } from './ThumbsUpIcon';
+export { MediaIcon } from './MediaIcon';
+export { OAuthIcon } from './OAuthIcon';

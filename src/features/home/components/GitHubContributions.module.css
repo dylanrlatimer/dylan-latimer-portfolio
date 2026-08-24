@@ -1,0 +1,46 @@
+/* react-activity-calendar sets width: max-content inline, force responsive width */
+.calendar {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.calendar > :global(div:first-of-type) {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: visible;
+}
+
+.calendar :global(svg) {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none;
+}
+
+:global(.react-activity-calendar__tooltip) {
+  z-index: 1100;
+}
+
+@media (max-width: 639px) {
+  .calendar :global(.react-activity-calendar__footer) {
+    display: contents;
+  }
+
+  .calendar :global(.react-activity-calendar__count) {
+    order: -1;
+    width: 100%;
+    white-space: normal;
+  }
+
+  .calendar :global(.react-activity-calendar__scroll-container) {
+    order: 0;
+  }
+
+  .calendar :global(.react-activity-calendar__legend-colors) {
+    order: 0;
+    margin-left: 0 !important;
+    align-self: flex-start;
+  }
+}

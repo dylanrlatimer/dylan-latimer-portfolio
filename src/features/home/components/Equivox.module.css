@@ -1,0 +1,178 @@
+.featureRows {
+  min-height: 0;
+}
+
+.featureRow {
+  min-height: 0;
+}
+
+.featureFrame {
+  --kit-mini-shell-radius: 0;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 0;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.05);
+  /* Reset global font changes so card-kit renders at its designed baseline */
+  font-family: var(--font-sans, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .featureFrame {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---- Section header typography ---- */
+
+.sectionEyebrow {
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-label);
+  font-weight: 400;
+  letter-spacing: var(--v2-tracking-label);
+  text-transform: uppercase;
+  color: var(--v2-accent);
+  line-height: var(--v2-lh-label);
+  margin: 0 0 20px;
+}
+
+.sectionHeading {
+  font-family: var(--v2-font-display);
+  font-size: var(--v2-fs-h2);
+  font-weight: 800;
+  letter-spacing: var(--v2-tracking-h2);
+  line-height: var(--v2-lh-h2);
+  color: var(--v2-text-primary);
+  font-variation-settings: 'wdth' 100;
+}
+
+.sectionTagline {
+  font-family: var(--v2-font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--v2-text-primary);
+  line-height: 1.4;
+}
+
+.sectionBody {
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-body);
+  line-height: var(--v2-lh-body);
+  color: var(--v2-text-secondary);
+}
+
+/* ---- Feature row typography ---- */
+
+.featureTitle {
+  font-family: var(--v2-font-display);
+  font-size: var(--v2-fs-h3);
+  font-weight: 700;
+  letter-spacing: var(--v2-tracking-h3);
+  line-height: var(--v2-lh-h3);
+  color: var(--v2-text-primary);
+  margin: 0;
+  font-variation-settings: 'wdth' 100;
+}
+
+.featureDescription {
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-body);
+  line-height: var(--v2-lh-body);
+  color: var(--v2-text-secondary);
+  margin: 0;
+}
+
+/* ---- Feature bullet list (Figma node 1:601) ---- */
+
+.featureList {
+  margin: 0;
+  padding: 0 0 0 25px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-left: 1px solid var(--v2-border);
+}
+
+.featureList li {
+  position: relative;
+  min-height: 20px;
+  padding-left: 18px;
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-body);
+  line-height: 20px;
+  color: var(--v2-text-primary);
+}
+
+.featureList li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  background-color: var(--v2-accent);
+}
+
+/* ---- CTA buttons ---- */
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 32px;
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-label);
+  font-weight: 400;
+  letter-spacing: var(--v2-tracking-label);
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  line-height: var(--v2-lh-label);
+  transition:
+    opacity 0.15s ease,
+    border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.ctaBtn_primary {
+  background-color: var(--v2-accent);
+  color: var(--v2-accent-text);
+}
+
+.ctaBtn_primary:hover {
+  opacity: 0.88;
+}
+
+.ctaBtn_secondary {
+  background: transparent;
+  border: 1px solid var(--v2-border);
+  color: var(--v2-text-primary);
+}
+
+.ctaBtn_secondary:hover {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+@media (max-width: 500px) {
+  .featureRows > .featureRow:nth-child(2) .featureFrame {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    min-height: 500px;
+    overflow: visible;
+  }
+
+  .featureRows > .featureRow:nth-child(4) .featureFrame,
+  .featureRows > .featureRow:nth-child(5) .featureFrame {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    overflow: visible;
+  }
+}

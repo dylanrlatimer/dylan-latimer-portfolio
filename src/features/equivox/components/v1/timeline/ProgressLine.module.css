@@ -1,0 +1,87 @@
+.progressLine {
+  --timeline-gradient: var(--equivox-gold-gradient);
+  --timeline-track: var(--equivox-timeline-track, rgba(115, 120, 130, 0.32));
+  --timeline-core: var(--equivox-timeline-core, #8f96a2);
+  height: 100%;
+  width: var(--equivox-timeline-rail-width, 20px);
+  position: relative;
+  pointer-events: none;
+}
+
+.progressLine__track,
+.progressLine__fill {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+}
+
+.progressLine__track {
+  background: var(--timeline-track);
+}
+
+.progressLine__fill {
+  transform-origin: top center;
+  background: var(--timeline-gradient);
+  transition: transform 140ms linear;
+  will-change: transform;
+}
+
+.progressLine__dotWrap {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+}
+
+.progressLine__dotRing {
+  width: 24px;
+  height: 24px;
+  transform: rotate(-90deg);
+}
+
+.progressLine__dotRingTrack {
+  fill: none;
+  stroke: var(--timeline-track);
+}
+
+.progressLine__dotRingFill {
+  fill: none;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.progressLine__dotCore {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--timeline-core);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 1px var(--timeline-track);
+  transition: box-shadow 260ms ease, transform 260ms ease;
+}
+
+.progressLine__dotCoreActive {
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--accent-gradient-2, #ffb300) 32%, transparent),
+    0 0 0 6px color-mix(in srgb, var(--accent-gradient-2, #ffb300) 8%, transparent);
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progressLine__fill {
+    transition: none;
+  }
+
+  .progressLine__dotRingFill,
+  .progressLine__dotCore {
+    transition: none;
+  }
+}

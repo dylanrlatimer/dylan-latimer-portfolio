@@ -1,0 +1,323 @@
+/* Shared search-result mock primitives for Akuba card-kit cards. */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  padding-top: 0.35rem;
+}
+
+.paginationButton,
+.paginationPage,
+.paginationPageActive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.paginationButton {
+  width: 2rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.paginationIcon {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.paginationPage {
+  padding: 0 0.65rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.paginationPageActive {
+  padding: 0 0.65rem;
+  background: #ffffff;
+  color: var(--kit-color-text-primary);
+  box-shadow: 0 1px 2px rgb(27 32 38 / 0.06);
+  outline: 2px solid var(--kit-color-border-subtle);
+  outline-offset: -1px;
+}
+
+.filterPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.38rem 0.75rem;
+  border-radius: 9999px;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: #ffffff;
+  color: var(--kit-color-text-subtle);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.filterPillActive {
+  border-color: var(--kit-color-primary);
+  background: rgb(171 101 62 / 0.06);
+  color: var(--kit-color-primary);
+}
+
+.filterPillIcon {
+  width: 0.75rem;
+  height: 0.75rem;
+  opacity: 0.65;
+}
+
+.filterChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: 9999px;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface-alt);
+  color: var(--kit-color-text-subtle);
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+.filterChipRemove {
+  width: 0.75rem;
+  height: 0.75rem;
+  color: var(--kit-color-text-muted);
+}
+
+/* —— Product tile —— */
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.productMediaWrap {
+  position: relative;
+}
+
+.productMedia {
+  aspect-ratio: 4 / 5;
+  border-radius: 1rem;
+  background-color: var(--kit-color-surface-alt);
+}
+
+.productFavorite {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 0.92);
+  box-shadow: 0 1px 2px rgb(27 32 38 / 0.08);
+}
+
+.productFavoriteIcon {
+  width: 0.85rem;
+  height: 0.85rem;
+  color: var(--kit-color-text-muted);
+}
+
+.productFavoriteIconActive {
+  color: var(--kit-color-primary);
+  fill: var(--kit-color-primary);
+}
+
+.productBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-top: 0.55rem;
+}
+
+.productTitle {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--kit-color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.productMeta {
+  margin: 0;
+  font-size: 0.62rem;
+  color: var(--kit-color-text-muted);
+}
+
+.productPrice {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--kit-color-text-primary);
+}
+
+.productCurrency {
+  margin-left: 0.15rem;
+  font-size: 0.58rem;
+  font-weight: 400;
+  color: var(--kit-color-text-subtle);
+}
+
+/* —— Seller tile —— */
+
+.sellerCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 0.75rem;
+  border: 3px solid var(--kit-color-border);
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgb(27 32 38 / 0.05);
+  overflow: hidden;
+}
+
+.sellerBannerWrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.sellerBanner {
+  height: 5.5rem;
+}
+
+.sellerLogoAnchor {
+  position: absolute;
+  bottom: 0;
+  left: 0.85rem;
+  transform: translateY(25%);
+}
+
+.sellerLogo {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 9999px;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 2px rgb(27 32 38 / 0.08);
+}
+
+.sellerBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.55rem 0.65rem;
+  padding: 1.45rem 0.85rem 0.85rem;
+  min-height: 5.5rem;
+}
+
+.sellerMeta {
+  min-width: 0;
+}
+
+.sellerName {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--kit-color-text-primary);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.sellerLocation,
+.sellerCount,
+.sellerRating {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin: 0.15rem 0 0;
+  font-size: 0.68rem;
+  color: var(--kit-color-text-muted);
+}
+
+.sellerLocationIcon,
+.sellerStar {
+  width: 0.7rem;
+  height: 0.7rem;
+  flex-shrink: 0;
+}
+
+.sellerStar {
+  color: var(--kit-color-primary);
+}
+
+.sellerCtaWrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.sellerCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.85rem;
+  border-radius: 9999px;
+  border: 2px solid var(--kit-color-primary);
+  color: var(--kit-color-primary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sellerCardCompact .sellerBanner {
+  height: 4rem;
+}
+
+.sellerCardCompact .sellerLogoAnchor {
+  left: 0.65rem;
+}
+
+.sellerCardCompact .sellerLogo {
+  width: 3.25rem;
+  height: 3.25rem;
+  border-width: 3px;
+}
+
+.sellerCardCompact .sellerBody {
+  gap: 0.45rem 0.5rem;
+  padding: 1.25rem 0.6rem 0.65rem;
+  min-height: 4.75rem;
+}
+
+.sellerCardCompact .sellerName {
+  font-size: 0.74rem;
+  line-height: 1.15;
+}
+
+.sellerCardCompact .sellerLocation,
+.sellerCardCompact .sellerCount,
+.sellerCardCompact .sellerRating {
+  font-size: 0.6rem;
+  margin-top: 0.1rem;
+}
+
+.sellerCardCompact .sellerLocation span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sellerCardCompact .sellerLocationIcon,
+.sellerCardCompact .sellerStar {
+  width: 0.6rem;
+  height: 0.6rem;
+}
+
+.sellerCardCompact .sellerCta {
+  padding: 0.38rem 0.65rem;
+  font-size: 0.62rem;
+}

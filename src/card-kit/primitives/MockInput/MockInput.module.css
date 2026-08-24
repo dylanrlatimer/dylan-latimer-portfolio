@@ -1,0 +1,24 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--kit-color-text-subtle);
+}
+
+.inputMock {
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--kit-radius-m);
+  border: 1px solid var(--kit-color-border);
+  background: var(--kit-color-surface-alt);
+  color: var(--kit-color-text-primary);
+  font-size: 0.9rem;
+}
+
+.inputMuted {
+  color: var(--kit-color-text-muted);
+}

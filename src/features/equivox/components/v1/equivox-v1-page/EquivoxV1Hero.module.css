@@ -1,0 +1,165 @@
+.hero {
+  margin-bottom: var(--space-8);
+}
+
+.introGrid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-3) var(--space-6);
+}
+
+.title {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  max-width: 48rem;
+  min-width: 0;
+  color: var(--fg);
+  font-family: var(--v2-font-display);
+  font-size: clamp(var(--fs-3xl), 5vw, var(--fs-4xl));
+  font-weight: 800;
+  line-height: var(--lh-tight);
+  letter-spacing: -0.02em;
+  font-variation-settings: 'wdth' 100;
+  text-align: left;
+}
+
+.introBody {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  max-width: 48rem;
+  min-width: 0;
+  text-align: left;
+}
+
+.titleWrap {
+  display: inline-grid;
+}
+
+.titleWordWhite,
+.titleGradient {
+  grid-area: 1 / 1;
+}
+
+.titleWordWhite {
+  color: var(--fg);
+  animation: titleWhiteOut 0.45s ease-out 0.75s forwards;
+}
+
+.titleGradient {
+  background: linear-gradient(110deg, #ffd600 0%, #ffb300 34%, #ffa800 50%, #ffd600 66%, #ffb300 100%);
+  background-size: 220% 100%;
+  background-position: 0% 50%;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  opacity: 0;
+  animation:
+    titleGradientIn 0.45s ease-out 0.75s forwards,
+    gradientSlide 4.5s linear 1.2s infinite;
+}
+
+.role {
+  margin: 0 0 var(--space-4);
+  color: var(--fg);
+  font-family: var(--v2-font-mono);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+}
+
+.description {
+  margin: 0 0 var(--space-5);
+  color: var(--muted);
+  font-family: var(--v2-font-mono);
+  line-height: var(--lh-loose);
+}
+
+.liveProductLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  width: fit-content;
+  color: var(--muted);
+  font-family: var(--v2-font-mono);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: var(--radius-s);
+  transition:
+    color 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.liveProductLink:hover {
+  color: var(--fg);
+}
+
+.liveProductLink:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px var(--bg-primary),
+    0 0 0 4px rgba(251, 191, 36, 0.55);
+}
+
+.liveProductLinkLabel {
+  background: linear-gradient(110deg, #ffd600 0%, #ffb300 34%, #ffa800 50%, #ffd600 66%, #ffb300 100%);
+  background-size: 220% 100%;
+  background-position: 0% 50%;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: gradientSlide 4.5s linear 0s infinite;
+}
+
+.liveProductLink:hover .liveProductLinkLabel {
+  opacity: 0.9;
+}
+
+.liveProductLinkIcon {
+  flex-shrink: 0;
+  color: #ffb300;
+  opacity: 0.85;
+}
+
+@media (max-width: 640px) {
+  .introGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .title {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: none;
+    font-size: var(--fs-3xl);
+  }
+
+  .introBody {
+    grid-column: 1;
+    grid-row: 3;
+    max-width: none;
+  }
+}
+
+@keyframes titleWhiteOut {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes titleGradientIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gradientSlide {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}

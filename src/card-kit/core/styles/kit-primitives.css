@@ -1,0 +1,130 @@
+/* Shared mock UI classes — scoped under .cardKitRoot so portfolio globals are untouched. */
+
+.cardKitRoot .card {
+  width: 100%;
+  background: var(--kit-color-surface);
+  border: 3px solid var(--kit-color-border);
+  border-radius: 12px;
+  box-shadow: var(--kit-shadow-card);
+}
+
+.cardKitRoot .card-alt {
+  background: var(--kit-color-surface-alt);
+  border: 3px solid var(--kit-color-border);
+  border-radius: 12px;
+  box-shadow: var(--kit-shadow-card);
+}
+
+.cardKitRoot .gradientTextLink {
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background: var(--kit-gradient-username);
+  display: inline-block;
+  background-clip: text;
+  position: relative;
+  opacity: 0.92;
+}
+
+.cardKitRoot .gradientTextLink.ticker {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+  font-size: 0.9rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.cardKitRoot .gradientTextLink.compact {
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.cardKitRoot .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+  font-weight: 500;
+  border: 1px solid var(--kit-color-border);
+  cursor: default;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.cardKitRoot .btnNeutral {
+  background: #3a404b;
+  color: var(--kit-color-text-primary);
+  font-weight: 800;
+}
+
+.cardKitRoot .btnHollow {
+  background: transparent;
+  color: var(--kit-color-text-primary);
+}
+
+.cardKitRoot .btnLarge {
+  padding: 0.75rem 0.9rem;
+  min-width: 160px;
+}
+
+.cardKitRoot .btnFullWidth {
+  width: 100%;
+}
+
+.cardKitRoot .btnGradient {
+  --gbw: 2px;
+  --r: 10px;
+  position: relative;
+  padding: 0 !important;
+  border-radius: var(--r);
+  border: var(--gbw) solid transparent;
+  background:
+    linear-gradient(100deg, #ffd600, #ffa800 50%, #ffd600) border-box,
+    linear-gradient(transparent, transparent) padding-box;
+  background-size: 200% 100%, auto;
+  cursor: default;
+}
+
+.cardKitRoot .btnGradientInner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border-radius: calc(var(--r) - var(--gbw));
+  background: linear-gradient(-100deg, #ffd600, #ffa800 50%, #ffd600);
+  background-size: 200% 100%;
+  color: #2c3444;
+  font-weight: 800;
+}
+
+.cardKitRoot .btnStandardIcon {
+  background: #ffffff14;
+  color: var(--kit-color-text-muted);
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 6px 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.cardKitRoot .btnInteractive {
+  transform-origin: center;
+}
+
+.cardKitRoot .kit-surface-card {
+  box-sizing: border-box;
+  background: var(--kit-color-surface-deep);
+  border: var(--kit-border-thick) solid var(--kit-color-border-deep);
+  border-radius: var(--kit-radius-l);
+  box-shadow: var(--kit-shadow-elevated);
+}
+
+.cardKitRoot .kit-gradient-text {
+  background: var(--kit-gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+}

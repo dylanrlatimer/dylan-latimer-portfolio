@@ -1,0 +1,121 @@
+.mockRoot {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.scaleWrapper {
+  --mock-page-width: 800px;
+  --mock-frame-height: 800px;
+  --mock-scale-desktop: 0.55;
+  --mock-scale-tablet: calc(var(--mock-scale-desktop) * var(--kit-card-scale-tablet-multiplier, 0.95));
+  --mock-scale-mobile: calc(var(--mock-scale-desktop) * var(--kit-card-scale-mobile-multiplier, 0.78));
+  --mock-scale: var(--mock-scale-desktop);
+  position: relative;
+  width: calc(var(--mock-page-width) * var(--mock-scale));
+  height: calc(var(--mock-frame-height) * var(--mock-scale));
+  max-width: 100%;
+  overflow: visible;
+}
+
+.cardPage {
+  position: absolute;
+  left: 50%;
+  margin-left: calc(var(--mock-page-width) * -0.5);
+  width: var(--mock-page-width);
+  color: var(--kit-color-text-primary);
+  perspective: 1400px;
+  overflow: visible;
+  transform: scale(var(--mock-scale));
+  transform-origin: top center;
+}
+
+.floatingCard {
+  --floating-border-start-angle: -45deg;
+  --floating-border-cover-angle: 0deg;
+  transform-style: preserve-3d;
+  position: relative;
+  transform: var(--kit-mock-rotate, none);
+  border: 4.5px solid transparent;
+  background:
+    linear-gradient(var(--kit-color-bg), var(--kit-color-bg)) padding-box,
+    conic-gradient(
+      from var(--floating-border-start-angle),
+      transparent 0deg var(--floating-border-cover-angle),
+      var(--kit-color-bg) var(--floating-border-cover-angle) 360deg
+    ) border-box,
+    var(--kit-gold-gradient) border-box;
+  background-size:
+    100% 100%,
+    100% 100%,
+    220% 100%;
+  background-position:
+    0 0,
+    0 0,
+    0% 50%;
+  box-shadow: var(--kit-shadow-floating-card);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.floatingCardLocked {
+  --floating-border-cover-angle: 0deg;
+}
+
+.floatingCardUnlocked {
+  animation: floatingCardBorderReveal 1300ms cubic-bezier(0.32, 0, 0.2, 1) forwards;
+}
+
+.assembleIn .floatingCardUnlocked {
+  animation:
+    floatingCardBorderReveal 1300ms cubic-bezier(0.32, 0, 0.2, 1) forwards,
+    floatingCardBorderShimmer 4.5s linear infinite;
+}
+
+@keyframes floatingCardBorderShimmer {
+  0% {
+    background-position:
+      0 0,
+      0 0,
+      0% 50%;
+  }
+  100% {
+    background-position:
+      0 0,
+      0 0,
+      100% 50%;
+  }
+}
+
+@keyframes floatingCardBorderReveal {
+  from {
+    --floating-border-cover-angle: 0deg;
+  }
+  to {
+    --floating-border-cover-angle: 360deg;
+  }
+}
+
+@property --floating-border-cover-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@media (max-width: 1024px) {
+  .floatingCard {
+    transform: none;
+  }
+}
+
+@media (max-width: 1200px) {
+  .scaleWrapper {
+    --mock-scale: var(--mock-scale-tablet);
+  }
+}
+
+@media (max-width: 768px) {
+  .scaleWrapper {
+    --mock-scale: var(--mock-scale-mobile);
+  }
+}

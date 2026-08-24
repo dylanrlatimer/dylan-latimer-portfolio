@@ -1,0 +1,309 @@
+/* Matches ProductFilterModal: bg-card shell, divide-y sections, ButtonV2 footer. */
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  background: var(--kit-color-surface);
+}
+
+.header {
+  position: relative;
+  flex-shrink: 0;
+  padding: 1rem 1.1rem 0.8rem;
+  border-bottom: 3px solid var(--kit-color-border-subtle);
+}
+
+.headerTitle {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+}
+
+.closeButton {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--kit-color-text-muted);
+  pointer-events: none;
+}
+
+.closeIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  padding: 0.7rem;
+  background: var(--kit-color-surface-alt);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+  align-items: start;
+}
+
+.panel {
+  min-width: 0;
+  padding: 0.6rem 0.65rem 0.65rem;
+  border-radius: 0.85rem;
+  border: 3px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+.sectionTitle {
+  margin: 0 0 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+}
+
+.borderedList {
+  border-radius: 0.65rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  overflow: hidden;
+  background: var(--kit-color-surface);
+}
+
+.listRow,
+.listRowSelected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  padding: 0.48rem 0.65rem;
+  font-size: 0.66rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.listRow + .listRow,
+.listRow + .listRowSelected,
+.listRowSelected + .listRow,
+.listRowSelected + .listRowSelected {
+  border-top: 2px solid var(--kit-color-border-subtle);
+}
+
+.listRowSelected {
+  font-weight: 600;
+  color: var(--kit-color-primary);
+}
+
+.listRowLabel,
+.originOptionLabel,
+.originSelectedLabel {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.originOptionLabel,
+.originSelectedLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.listRowCheck {
+  width: 0.75rem;
+  height: 0.75rem;
+  flex-shrink: 0;
+  color: var(--kit-color-primary);
+}
+
+.priceRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.fieldGroup + .fieldGroup {
+  margin-top: 0.45rem;
+}
+
+.fieldLabel {
+  display: block;
+  margin-bottom: 0.22rem;
+  font-size: 0.62rem;
+  font-weight: 500;
+  color: var(--kit-color-text-subtle);
+}
+
+.inputMock {
+  padding: 0.42rem 0.55rem;
+  border-radius: 0.55rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+  font-size: 0.66rem;
+  color: var(--kit-color-text-primary);
+}
+
+.inputPlaceholder {
+  color: var(--kit-color-text-muted);
+}
+
+.checkboxRows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.28rem 0.05rem;
+  font-size: 0.66rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.checkbox,
+.checkboxChecked {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 0.9rem;
+  height: 0.9rem;
+  flex-shrink: 0;
+  border-radius: 0.22rem;
+  border: 2px solid var(--kit-color-border);
+  background: var(--kit-color-surface);
+}
+
+.checkboxChecked {
+  border-color: var(--kit-color-primary);
+  background: var(--kit-color-primary);
+  color: #ffffff;
+}
+
+.checkboxIcon {
+  width: 0.58rem;
+  height: 0.58rem;
+}
+
+.selectedOrigin {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  padding: 0.45rem 0.55rem;
+  border-bottom: 2px solid var(--kit-color-border-subtle);
+}
+
+.originSelectedLabel {
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--kit-color-primary);
+}
+
+.originClear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 9999px;
+  color: var(--kit-color-text-muted);
+}
+
+.originClearIcon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.originSearch {
+  padding: 0.38rem;
+  border-bottom: 2px solid var(--kit-color-border-subtle);
+}
+
+.originList {
+  max-height: 5.75rem;
+  overflow: hidden;
+}
+
+.flag {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.sortPills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.sortPill,
+.sortPillActive {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.48rem 0.55rem;
+  border-radius: 9999px;
+  border: 2px solid var(--kit-color-border-subtle);
+  font-size: 0.62rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--kit-color-text-subtle);
+  background: var(--kit-color-surface);
+}
+
+.sortPillActive {
+  border-color: var(--kit-color-primary);
+  background: rgb(171 101 62 / 0.06);
+  color: var(--kit-color-primary);
+}
+
+/* ButtonV2 secondary + primary, flex-1 — ProductFilterModal footer */
+.footer {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  padding: 0.65rem 0.85rem;
+  border-top: 3px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+.footerButtonSecondary,
+.footerButtonPrimary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.75rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  box-shadow: var(--kit-shadow-card);
+}
+
+.footerButtonSecondary {
+  border: none;
+  background: var(--kit-color-surface);
+  color: var(--kit-color-text-primary);
+  outline: 2px solid var(--kit-color-border-subtle);
+  outline-offset: -2px;
+}
+
+.footerButtonPrimary {
+  border: none;
+  background: var(--kit-color-primary);
+  color: #ffffff;
+}

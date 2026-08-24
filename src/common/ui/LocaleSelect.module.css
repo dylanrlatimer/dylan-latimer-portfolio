@@ -1,0 +1,118 @@
+.root {
+  position: relative;
+  width: 100%;
+}
+
+.trigger {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-m);
+  background-color: color-mix(in srgb, var(--card) 88%, transparent);
+  color: var(--fg);
+  font-family: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.trigger:hover,
+.trigger_open {
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  background-color: color-mix(in srgb, var(--accent) 6%, var(--card));
+  color: var(--fg);
+}
+
+.triggerMain {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.chevron {
+  flex-shrink: 0;
+  color: var(--muted);
+  transition: transform 0.2s ease;
+}
+
+.chevron_open {
+  transform: rotate(-180deg);
+}
+
+.menu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  list-style: none;
+  margin: 0;
+  padding: var(--space-1);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-m);
+  background-color: var(--card);
+  box-shadow: var(--shadow-1);
+}
+
+.menu_bottom {
+  top: calc(100% + 6px);
+}
+
+.menu_top {
+  bottom: calc(100% + 6px);
+}
+
+.option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 40px;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: calc(var(--radius-m) - 4px);
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.option:hover,
+.option:focus-visible {
+  background-color: color-mix(in srgb, var(--fg) 6%, transparent);
+  color: var(--fg);
+  outline: none;
+}
+
+.option_active {
+  background-color: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
+}
+
+.optionMain {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.check {
+  flex-shrink: 0;
+}

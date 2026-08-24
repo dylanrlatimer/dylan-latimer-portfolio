@@ -1,0 +1,308 @@
+.container {
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.cardWrapper {
+  aspect-ratio: 4/3;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  background: #0b0f19;
+  border-radius: var(--kit-mini-shell-radius, var(--kit-radius-xl));
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  gap: 0.75rem;
+  font-size: 0.65rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #ffffff;
+  border-radius: 6px;
+  width: 40%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.65rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.headerCenter {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plaidLogo {
+  display: block;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666666;
+  transition: color 0.2s ease;
+  margin-left: auto;
+}
+
+.closeButton:hover {
+  color: #111111;
+}
+
+.closeIcon {
+  width: 12px;
+  height: 12px;
+}
+
+.progressBar {
+  display: flex;
+  gap: 0.15rem;
+  padding: 0.4rem 0.65rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.progressSegment {
+  flex: 1;
+  height: 2.5px;
+  background-color: #e0e0e0;
+  border-radius: 1.5px;
+}
+
+.progressComplete {
+  background-color: #4a90e2;
+}
+
+.progressPartial {
+  background: linear-gradient(to right, #4a90e2 0%, #4a90e2 60%, #e0e0e0 60%);
+}
+
+.modalContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0.65rem 0.65rem;
+  gap: 0.5rem;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.title {
+  margin: 0;
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #333333;
+  text-align: center;
+}
+
+.searchBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  padding: 0.35rem 0.45rem;
+  gap: 0.3rem;
+}
+
+.searchIcon {
+  color: #999999;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.5rem;
+  color: #333333;
+  padding: 0;
+}
+
+.searchInputMockText {
+  color: #999999;
+}
+
+.institutionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.institutionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.5rem;
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.institutionItem:hover {
+  border-color: #4a90e2;
+  box-shadow: 0 1px 4px rgba(74, 144, 226, 0.1);
+}
+
+.institutionLogo {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.logoImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.institutionInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.institutionName {
+  font-size: 0.48rem;
+  font-weight: 600;
+  color: #333333;
+}
+
+.institutionSubtitle {
+  font-size: 0.42rem;
+  color: #999999;
+}
+
+.chevronIcon {
+  width: 9px;
+  height: 9px;
+  color: #cccccc;
+  flex-shrink: 0;
+}
+
+.animatedWrapper {
+  position: relative;
+}
+
+.animatedComponent {
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+}
+
+:global([data-animate-in='true']) .animatedComponent {
+  animation: assembleIn 0.6s ease-out forwards;
+}
+
+.modal.animatedComponent {
+  animation-delay: 0.1s;
+}
+
+@keyframes assembleIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    height: auto !important;
+  }
+
+  .cardWrapper {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    min-height: 400px;
+  }
+
+  .modal {
+    width: 90%;
+    height: auto;
+    min-height: 350px;
+    max-height: 90%;
+  }
+
+  .modalContent {
+    gap: 0.4rem;
+    padding: 0.5rem;
+  }
+
+  .title {
+    font-size: 0.55rem;
+  }
+
+  .searchBar {
+    padding: 0.3rem 0.4rem;
+  }
+
+  .searchInput {
+    font-size: 0.48rem;
+  }
+
+  .institutionItem {
+    padding: 0.35rem 0.45rem;
+    gap: 0.4rem;
+  }
+
+  .institutionName {
+    font-size: 0.45rem;
+  }
+
+  .institutionSubtitle {
+    font-size: 0.4rem;
+  }
+
+  .institutionLogo {
+    width: 18px;
+    height: 18px;
+  }
+
+  .chevronIcon {
+    width: 8px;
+    height: 8px;
+  }
+
+  .closeIcon {
+    width: 11px;
+    height: 11px;
+  }
+}
+

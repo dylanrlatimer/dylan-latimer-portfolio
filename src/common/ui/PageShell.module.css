@@ -1,0 +1,86 @@
+/**
+ * Page chrome (migrated from shared `shared__pageGridShell` + `spotlitGrid` + `equivox`).
+ * Heavy gradients / masks live here; `PageShell.tsx` adds light Tailwind via `cn(...)`.
+ */
+
+.shell {
+  position: relative;
+  min-height: 100vh;
+  background-color: var(--bg);
+  background-image: radial-gradient(ellipse 120% 70% at 50% -18%, var(--accent-alpha-10), transparent 52%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  --shell-grid-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.078) 0, rgba(255, 255, 255, 0.078) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  --shell-grid-size: 28px 28px;
+}
+
+/* Full-page grid (masked); hidden on spotlit pages — grid only in spotlight grid-reveal layers. */
+.shell::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  background-image: var(--shell-grid-image);
+  background-size: var(--shell-grid-size);
+  background-repeat: repeat;
+  opacity: 0;
+  mask-image: radial-gradient(
+    ellipse 90% 380% at 50% 0%,
+    black 0%,
+    rgba(0, 0, 0, 0.72) 18%,
+    rgba(0, 0, 0, 0.46) 48%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 90% 380% at 50% 0%,
+    black 0%,
+    rgba(0, 0, 0, 0.72) 18%,
+    rgba(0, 0, 0, 0.46) 48%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+}
+
+.shellEquivox {
+  background-color: var(--bg-primary, #0b0d10);
+  background-image: radial-gradient(
+    ellipse 120% 70% at 50% -18%,
+    rgba(255, 214, 0, 0.12) 0%,
+    rgba(255, 179, 0, 0.055) 36%,
+    rgba(255, 168, 0, 0.028) 46%,
+    transparent 54%
+  );
+}
+
+.shellAkuba {
+  background-color: #fbf7f2;
+  background-image: none;
+  --shell-grid-image:
+    linear-gradient(90deg, rgba(138, 123, 112, 0.08) 0, rgba(138, 123, 112, 0.08) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(138, 123, 112, 0.06) 0, rgba(138, 123, 112, 0.06) 1px, transparent 1px);
+}
+
+.shellAkuba::before {
+  display: none;
+}
+
+.shell > main,
+.shell > section,
+.shell > footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* V2 homepage — flat black, no grid or ambient glow */
+.shellHome {
+  background-color: var(--v2-bg);
+  background-image: none;
+}
+
+.shellHome::before {
+  display: none;
+}

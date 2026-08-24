@@ -1,0 +1,3572 @@
+{
+  "Metadata": {
+    "defaultTitle": "Dylan Latimer | Développeur full stack",
+    "defaultDescription": "Développeur full stack spécialisé en React, Next.js et Supabase. Disponible pour des mandats en développement.",
+    "keywords": ["développeur full stack", "développeur web", "react", "nextjs", "typescript", "supabase", "freelance", "développement web"],
+    "ogTitle": "Engagez Dylan Latimer — Développeur full stack",
+    "ogImageAlt": "Dylan Latimer - Développeur full stack",
+    "projects": {
+      "title": "Projets",
+      "description": "Aperçus full stack en solo d'Equivox et Akuba, couvrant les systèmes majeurs de chaque produit."
+    },
+    "equivox": {
+      "landing": {
+        "title": "Equivox v1.0",
+        "description": "Equivox est une plateforme sociale pour les investisseurs particuliers qui veulent peser sur les entreprises publiques. Le produit change de direction, alors cette page est un aperçu des systèmes majeurs que j'ai construits en v1."
+      },
+      "features": {
+        "proposals": {
+          "title": "Propositions | Equivox v1.0",
+          "description": "Un système de propositions en quatre phases, porté par la communauté, pour pousser le changement dans les entreprises publiques."
+        },
+        "discussions": {
+          "title": "Discussions | Equivox v1.0",
+          "description": "Publications de type forum avec médias, sondages, mentions J'aime et fils imbriqués à l'infini."
+        },
+        "market-data": {
+          "title": "Données de marché | Equivox v1.0",
+          "description": "Pages d'entreprises avec graphiques boursiers en temps réel, nouvelles, publications, résultats, documents réglementaires, détention et plus."
+        },
+        "holdings": {
+          "title": "Portefeuille | Equivox v1.0",
+          "description": "Possibilité de connecter un courtier pour diverses fonctionnalités"
+        },
+        "timeline": {
+          "title": "Fil d'actualité | Equivox v1.0",
+          "description": "Un fil paginé pour les discussions et les propositions, avec un compositeur de publications."
+        },
+        "auth-admin": {
+          "title": "Auth et admin | Equivox v1.0",
+          "description": "Authentification sécurisée, profils et section d'administration pour la modération"
+        }
+      }
+    },
+    "akuba": {
+      "landing": {
+        "title": "Akuba",
+        "description": "Akuba est un répertoire de place de marché sélectionné pour les produits africains et les vendeurs à travers le Canada. Les acheteurs parcourent le catalogue et contactent les vendeurs par des moyens externes. Cette page présente les principaux systèmes livrés lors du développement."
+      },
+      "features": {
+        "homepage": {
+          "title": "Page d'accueil | Akuba",
+          "description": "Contenu en vedette sélectionné par l'admin et entrée par catégorie sur la page d'accueil publique."
+        },
+        "search": {
+          "title": "Recherche | Akuba",
+          "description": "Recherche par mot-clé de produits et de vendeurs avec une couche de filtres partagée."
+        },
+        "listings": {
+          "title": "Fiches | Akuba",
+          "description": "Pages produit, vitrines vendeur et favoris des acheteurs."
+        },
+        "seller-application": {
+          "title": "Candidatures vendeur | Akuba",
+          "description": "Collecte des candidatures, examen par l'admin et suivi du statut."
+        },
+        "seller-dashboard": {
+          "title": "Tableau de bord vendeur | Akuba",
+          "description": "Profil vendeur, créateur de fiches et téléversement d'images."
+        },
+        "admin-curation": {
+          "title": "Sélection admin | Akuba",
+          "description": "Modification de la page d'accueil, des catégories et des marchés sans déploiement."
+        },
+        "moderation": {
+          "title": "Modération | Akuba",
+          "description": "Signalements utilisateur et mesures d'application par l'admin sur les fiches en ligne."
+        },
+        "auth-identity": {
+          "title": "Auth et identité | Akuba",
+          "description": "Authentification liée aux actions, paramètres acheteur et entrée pour la candidature vendeur."
+        }
+      }
+    }
+  },
+  "NotFound": {
+    "title": "Page introuvable",
+    "heading": "404 | Page introuvable"
+  },
+  "Common": {
+    "breadcrumbAriaLabel": "Fil d'Ariane",
+    "portfolio": "Portfolio",
+    "projects": "Projets",
+    "equivox": "Equivox",
+    "akuba": "Akuba",
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "githubAriaLabel": "Profil GitHub (s'ouvre dans un nouvel onglet)",
+      "linkedinAriaLabel": "Profil LinkedIn (s'ouvre dans un nouvel onglet)"
+    },
+    "errorToastPrefix": "Erreur :",
+    "backToEquivox": "Retour à Equivox v1.0",
+    "backToAkuba": "Retour à Akuba",
+    "featureNavHeaderAriaLabel": "Pages de fonctionnalités Equivox v1 — en-tête",
+    "featureNavFooterAriaLabel": "Pages de fonctionnalités Equivox v1 — pied de page",
+    "akubaFeatureNavHeaderAriaLabel": "Pages de fonctionnalités Akuba — en-tête",
+    "akubaFeatureNavFooterAriaLabel": "Pages de fonctionnalités Akuba — pied de page",
+    "previous": "Précédent : {title}",
+    "next": "Suivant : {title}",
+    "liveProductLink": "Voir le produit en ligne",
+    "liveProductAriaLabel": "Voir le produit en ligne — ouvre {host} dans un nouvel onglet"
+  },
+  "Navigation": {
+    "ariaLabel": "Navigation principale",
+    "logoAriaLabel": "Dylan Latimer - Accueil",
+    "available": "Disponible",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "items": {
+      "home": {
+        "label": "Accueil",
+        "ariaLabel": "Aller à l'accueil"
+      },
+      "stack": {
+        "label": "Stack",
+        "ariaLabel": "Aller au stack et à l'activité GitHub"
+      },
+      "projects": {
+        "label": "Projets",
+        "ariaLabel": "Projets du portfolio"
+      },
+      "contact": {
+        "label": "Contact",
+        "ariaLabel": "Aller à la section Contact"
+      }
+    }
+  },
+  "LocaleSwitcher": {
+    "ariaLabel": "Sélectionner la langue",
+    "label": "Langue",
+    "locales": {
+      "en": "English",
+      "fr": "Français"
+    }
+  },
+  "Footer": {
+    "info": "Info",
+    "copyright": "© {year} Dylan Latimer",
+    "rightsReserved": "Tous droits réservés.",
+    "site": "Site",
+    "work": "Études de cas",
+    "language": "Langue",
+    "home": "Accueil",
+    "stack": "Stack",
+    "projects": "Projets",
+    "contact": "Contact",
+    "equivox": "Equivox",
+    "akuba": "Akuba"
+  },
+  "HomePage": {
+    "Hero": {
+      "eyebrow": "Développeur full stack",
+      "title": "Dylan Latimer",
+      "description": "Développeur web full stack spécialisé en React/Next.js et Supabase/Firebase. J'ai conçu, développé et déployé seul une plateforme sociale complète : fil d'actualité, profils, données de marché en temps réel, intégration de courtage, modération automatisée, outils d'administration et bien plus.",
+      "workWithMe": "Me contacter",
+      "workWithMeAriaLabel": "Me contacter — accéder au formulaire",
+      "resume": "CV",
+      "resumeAriaLabel": "Ouvrir le CV (PDF) dans un nouvel onglet",
+      "portraitAlt": "Photo portrait de Dylan Latimer, développeur full stack"
+    },
+    "Stack": {
+      "ariaLabel": "Stack et activité GitHub"
+    },
+    "TechStackCarousel": {
+      "heading": "Stack",
+      "srOnlyDescription": "Outils et frameworks : {list}.",
+      "technologies": {
+        "html5": "HTML5",
+        "css3": "CSS3",
+        "javascript": "JavaScript",
+        "typescript": "TypeScript",
+        "react": "React",
+        "nextjs": "Next.js",
+        "flutter": "Flutter",
+        "nodejs": "Node.js",
+        "tailwind": "Tailwind",
+        "redux": "Redux",
+        "supabase": "Supabase",
+        "firebase": "Firebase",
+        "vercel": "Vercel",
+        "aws": "AWS",
+        "docker": "Docker",
+        "github": "GitHub"
+      }
+    },
+    "GitHub": {
+      "heading": "Activité GitHub",
+      "yearGroupAriaLabel": "Année du calendrier de contributions",
+      "years": {
+        "2024": "2024",
+        "2025": "2025",
+        "2026": "2026",
+        "last": "Dernière année"
+      },
+      "totalCountLastYearPattern": "COUNT contributions au cours de la dernière année",
+      "totalCountInYearPattern": "COUNT contributions en YEAR",
+      "legend": {
+        "less": "Moins",
+        "more": "Plus"
+      },
+      "tooltip": "{count, plural, one {# contribution} other {# contributions}} le {date}"
+    },
+    "Projects": {
+      "heading": "Projets",
+      "description": "Travail full stack en solo sur deux produits livrés. Chaque aperçu couvre les systèmes majeurs du projet."
+    },
+    "Equivox": {
+      "eyebrow": "Projet vedette",
+      "title": "Equivox",
+      "tagline": "Une plateforme qui aide les investisseurs particuliers à se coordonner, en discuter et à peser sur leurs entreprises.",
+      "intro": "J'ai entièrement conçu et développé Equivox de zéro, peu après avoir rencontré mon cofondateur, en transformant sa vision en un MVP entièrement lancé en moins de 100 jours. Avec Next.js au frontend, Supabase au backend, des dizaines de pages et fonctionnalités avec une gestion d'état complexe et des intégrations API, j'ai décomposé une vaste vision en une plateforme concrète et intuitive.",
+      "previewsSrOnly": "Des aperçus décoratifs de l'interface Equivox accompagnent chaque fonctionnalité ci-dessous ; ils sont ignorés dans la navigation par lecteur d'écran — chaque fonctionnalité est décrite dans le texte à côté de l'aperçu.",
+      "features": {
+        "proposals": {
+          "title": "Propositions communautaires",
+          "description": "La fonctionnalité phare qui distingue Equivox. Un flux de travail complet en quatre phases qui permet aux investisseurs particuliers de coordonner et de pousser un changement réel dans les entreprises qu'ils détiennent.",
+          "bullets": [
+            "Phase de soutien avec mobilisation de la communauté et suivi de l'engagement",
+            "Rédaction collaborative avec assistance IA pour affiner les propositions",
+            "Collecte de signatures avec exigences de vérification de détention",
+            "Transitions de phase automatisées et flux de soumission"
+          ]
+        },
+        "research": {
+          "title": "Recherche et analyse boursière",
+          "description": "Outils de recherche d'entreprises complets, alimentés par des données financières en temps réel et une analyse IA, qui donnent aux investisseurs les informations nécessaires pour prendre des décisions éclairées.",
+          "bullets": [
+            "Données de marché en temps réel et graphiques interactifs via Lightweight Charts",
+            "Analyse IA des enjeux d'entreprise pour les risques et opportunités",
+            "Documents SEC, estimations de résultats et états financiers",
+            "Agrégation de nouvelles et suivi des mouvements du marché",
+            "Répartition de la détention et fondamentaux de l'entreprise"
+          ]
+        },
+        "discussions": {
+          "title": "Plateforme sociale et discussions",
+          "description": "Une plateforme sociale complète conçue pour favoriser l'engagement de la communauté et des discussions pertinentes sur l'activisme actionnarial et les stratégies d'investissement.",
+          "bullets": [
+            "Discussions en fils avec réponses imbriquées",
+            "Édition de texte enrichi avec l'éditeur Lexical pour le contenu formaté",
+            "Système de sondages pour les décisions et le consensus de la communauté",
+            "Publications multimédias avec images et vidéos",
+            "Système de mentions J'aime et notifications en temps réel"
+          ]
+        },
+        "holdings": {
+          "title": "Portefeuille et vérification",
+          "description": "Intégration de courtage sécurisée et système de vérification de détention qui assure l'admissibilité aux propositions et permettra bientôt un vote pondéré selon la détention réelle d'actions.",
+          "bullets": [
+            "Intégration Plaid pour des connexions de courtage sécurisées et chiffrées",
+            "Téléversement manuel de preuves de détention pour une vérification alternative",
+            "Suivi du portefeuille en temps réel pour diverses fonctionnalités",
+            "Liste de surveillance et admissibilité aux propositions selon la détention"
+          ]
+        }
+      },
+      "discussProject": "Discuter de votre projet",
+      "moreAbout": "En savoir plus sur Equivox"
+    },
+    "Contact": {
+      "heading": "Me contacter",
+      "successHeading": "Message envoyé!",
+      "successCopy": "Je vous répondrai d'ici 24 à 48 heures.",
+      "formAriaLabel": "Formulaire de contact",
+      "loadingSrOnly": "Chargement du formulaire…",
+      "fields": {
+        "name": {
+          "label": "Nom"
+        },
+        "email": {
+          "label": "Courriel"
+        },
+        "company": {
+          "label": "Entreprise / Équipe",
+          "optional": "(Facultatif)"
+        },
+        "project": {
+          "label": "Que construisez-vous?"
+        },
+        "timeline": {
+          "label": "Échéancier",
+          "placeholder": "Sélectionner un échéancier",
+          "options": {
+            "asap": "Dès que possible",
+            "this_month": "Ce mois-ci",
+            "this_quarter": "Ce trimestre",
+            "flexible": "Flexible"
+          }
+        }
+      },
+      "submit": "Envoyer",
+      "submitting": "Envoi en cours..."
+    }
+  },
+  "ProjectsPage": {
+    "Hero": {
+      "title": "Projets",
+      "description": "Travail full stack en solo sur deux produits livrés. Chaque aperçu couvre les systèmes majeurs du projet."
+    },
+    "Grid": {
+      "ariaLabel": "Projets du portfolio"
+    },
+    "Card": {
+      "systemsCount": "{count} systèmes",
+      "viewOverview": "Voir l'aperçu",
+      "viewOverviewAriaLabel": "{label} — voir l'aperçu du projet"
+    },
+    "Projects": {
+      "equivox": {
+        "title": "Equivox",
+        "version": "v1.0",
+        "tagline": "Activisme actionnarial",
+        "summary": "Plateforme sociale pour les investisseurs particuliers qui veulent peser sur les entreprises publiques. Fil d'actualité, propositions d'actionnaires, données de marché, discussions et vérification de détention via courtage.",
+        "coverAlt": "Page d'accueil marketing d'Equivox avec le titre Transform Outcomes"
+      },
+      "akuba": {
+        "title": "Akuba",
+        "tagline": "Place de marché africaine",
+        "summary": "Place de marché bilingue avec candidatures vendeur, vitrines sélectionnées par l'admin et recherche unifiée sur les produits et les pages vendeur. Auth, fiches, tableau de bord vendeur et modération.",
+        "coverAlt": "Bannière de marque Akuba avec maquette de l'interface de la place de marché"
+      }
+    }
+  },
+  "Errors": {
+    "generic": "Une erreur s'est produite.",
+    "validation": {
+      "invalidRequest": "Requête invalide.",
+      "nameRequired": "Le nom est requis",
+      "emailInvalid": "Adresse courriel invalide",
+      "projectRequired": "La description du projet est requise",
+      "timelineRequired": "L'échéancier est requis"
+    },
+    "rateLimit": "Trop de requêtes. Veuillez réessayer plus tard.",
+    "serverMisconfigured": "Serveur mal configuré",
+    "failedToSaveSubmission": "Échec de l'enregistrement de la soumission",
+    "githubContributionsFetchFailed": "Échec de la récupération des données de contributions GitHub ({status})"
+  },
+  "EquivoxV1": {
+    "Hero": {
+      "breadcrumbProjects": "Projets",
+      "breadcrumbEquivox": "Equivox",
+      "titlePrefix": "Equivox",
+      "titleVersion": "v1.0",
+      "role": "Développeur full stack solo",
+      "description": "Equivox est une plateforme sociale pour les investisseurs particuliers qui veulent peser sur les entreprises publiques. Le produit change de direction, alors cette page est un aperçu des systèmes majeurs que j'ai construits en v1.",
+      "liveProductLink": "Voir le produit en ligne"
+    },
+    "FeaturesSection": {
+      "systemIndexLabel": "Index des systèmes",
+      "systemsCount": "{count} systèmes",
+      "heading": "Systèmes majeurs"
+    },
+    "features": {
+      "proposals": {
+        "title": "Propositions",
+        "summary": "Un système de propositions en quatre phases, porté par la communauté, pour pousser le changement dans les entreprises publiques.",
+        "tabletIntro": "La fonctionnalité distinctive d'Equivox est son système de propositions : un processus structuré qui permet à une idée d'évoluer vers une proposition formelle à l'entreprise, grâce au soutien de la communauté.\n\nLe cycle se divise en quatre phases : soutien, rédaction, signatures, soumission."
+      },
+      "discussions": {
+        "title": "Discussions",
+        "summary": "Publications de type forum avec médias, sondages, mentions J'aime et fils imbriqués à l'infini.",
+        "tabletIntro": "Equivox vise à renforcer l'influence des investisseurs, alors les discussions étaient une fonctionnalité naturelle. Nous voulions un fil d'actualité de type Twitter avec des fils imbriqués de type Reddit, où les gens pourraient discuter des enjeux et des solutions des entreprises et affiner leurs idées. Ces discussions pouvaient ensuite alimenter notre fonctionnalité de propositions."
+      },
+      "market-data": {
+        "title": "Données de marché",
+        "summary": "Pages d'entreprises avec graphiques boursiers en temps réel, nouvelles, publications, résultats, documents réglementaires, détention et plus.",
+        "tabletIntro": "Les grandes plateformes financières affichent toutes des graphiques et des chiffres rouges et verts en mouvement, alors Equivox a aussi mis l'accent sur les données de marché. \n\nLa fonctionnalité apparaît sur les pages des actions, les listes de surveillance, les fonctionnalités IA personnalisées, un panneau en temps réel des hausses et baisses, et un carrousel d'actions en temps réel."
+      },
+      "holdings": {
+        "title": "Portefeuille",
+        "summary": "Possibilité de connecter un courtier pour diverses fonctionnalités",
+        "tabletIntro": "Les utilisateurs pouvaient lier leurs courtiers via Plaid afin qu'Equivox aligne les positions vérifiées avec les mécaniques de propositions (poids du soutien, admissibilité aux signatures, etc.). L'idée était d'ajouter un poids concret aux propositions et aux lettres ouvertes. Les risques de confidentialité et de confiance font que cette fonctionnalité ne sera pas reprise dans Equivox v2.0."
+      },
+      "timeline": {
+        "title": "Fil d'actualité",
+        "summary": "Un fil paginé pour les discussions et les propositions, avec un compositeur de publications.",
+        "tabletIntro": "La page du fil, ou timeline, est la page d'accueil d'Equivox, l'élément le plus susceptible de rester similaire en v2.\n\nElle combine discussions, propositions, pagination, composition, un panneau d'actions en temps réel et la modération d'images asynchrone en un seul endroit."
+      },
+      "auth-admin": {
+        "title": "Auth et admin",
+        "summary": "Authentification sécurisée, profils et section d'administration pour la modération",
+        "tabletIntro": "L'authentification est le socle d'Equivox. Elle inclut la connexion et l'inscription, Google OAuth, la vérification par courriel, les routes protégées, les paramètres, les profils publics et une section d'administration interne pour la modération des médias, l'examen des propositions et des outils de débogage légers."
+      }
+    }
+  },
+  "EquivoxV1Pages": {
+    "proposals": {
+      "hero": {
+        "title": "Propositions",
+        "intro": [
+          "La fonctionnalité distinctive d'Equivox est son système de propositions : un processus structuré qui permet à une idée d'évoluer vers une proposition formelle à l'entreprise, grâce au soutien de la communauté."
+        ]
+      },
+      "sections": {
+        "support": {
+          "title": "Soutien",
+          "paragraphs": [
+            "Le flux de propositions commence par la phase de Soutien. Les utilisateurs peuvent soutenir une proposition une fois qu'ils ont vérifié qu'ils détiennent des actions de l'entreprise cible. Nous avons conditionné cette étape pour la crédibilité, en ajoutant un poids réel de détention derrière la dynamique.",
+            "La vérification peut se faire par connexion de courtage ou par téléversement sur une page dédiée de preuve de détention. Pour éviter une friction trop tôt, les utilisateurs peuvent reporter la vérification jusqu'à la phase Signatures, en ne la complétant qu'une fois qu'une proposition a acquis une traction significative.",
+            "Lorsque l'objectif de soutien défini par le créateur est atteint, la proposition passe automatiquement à la phase suivante via des transitions d'état asynchrones côté serveur."
+          ]
+        },
+        "drafting": {
+          "title": "Rédaction",
+          "paragraphs": [
+            "La deuxième phase est la Rédaction collaborative, où les utilisateurs coécrivent la lettre de proposition qui sera envoyée à l'entreprise. Une première version IA est générée à partir du titre et du corps de la proposition, avec un contexte web de soutien.",
+            "N'importe qui peut créer une version, et n'importe qui peut forker une version existante. Les titres de version servent de résumés concis des changements, pour comparer rapidement les itérations.",
+            "Les cartes de version incluent des contrôles de vote positif et négatif. À l'expiration du minuteur de Rédaction, la version la mieux votée est sélectionnée comme lettre finale. Pour améliorer la dynamique, la rédaction est aussi activée pendant le Soutien pendant que le soutien se construit."
+          ]
+        },
+        "signatures-submission": {
+          "title": "Signatures et soumission",
+          "paragraphs": [
+            "Ces phases étaient intentionnellement moins sophistiquées à ce moment-là, car la traction de la plateforme était faible. Si une proposition montrait une dynamique claire, le plan était de renforcer ces flux rapidement.",
+            "Les signatures étaient conçues comme des approbations symboliques et non contraignantes, où les partisans pouvaient dessiner ou taper leur signature. La lettre finale inclurait les partisans nommés pour humaniser la demande et démontrer le soutien.",
+            "La soumission était conçue comme un suivi de réponse et de statut pour la communication avec l'entreprise. Cette couche de suivi était définie mais pas entièrement implémentée en v1."
+          ]
+        }
+      }
+    },
+    "discussions": {
+      "hero": {
+        "title": "Discussions",
+        "intro": [
+          "Equivox vise à renforcer l'influence des investisseurs, alors les discussions étaient une fonctionnalité naturelle. Nous voulions un fil d'actualité de type Twitter avec des fils imbriqués de type Reddit, où les gens pourraient discuter des enjeux et des solutions des entreprises et affiner leurs idées. Ces discussions pouvaient ensuite alimenter notre fonctionnalité de propositions."
+        ]
+      },
+      "sections": {
+        "posts": {
+          "title": "Publications de discussion",
+          "paragraphs": ["Les publications suivent les modèles courants des médias sociaux :"],
+          "list": [
+            "En-tête de publication (photo de profil, nom, horodatage)",
+            "Corps de publication avec texte enrichi",
+            "Barre d'actions (mentions J'aime / partage)",
+            "Page d'édition pour le propriétaire",
+            "Fils récursifs / compositeur",
+            "Sondage facultatif",
+            "Médias facultatifs (image/vidéo)"
+          ]
+        },
+        "threads": {
+          "title": "Fils",
+          "paragraphs": [
+            "Les fils d'Equivox s'inspirent de Reddit : les réponses s'imbriquent récursivement et peuvent s'étendre à une profondeur arbitraire. Cela semblait plus adapté que des commentaires plats.",
+            "Chaque fil supporte les mentions J'aime, et les auteurs peuvent modifier ou supprimer en douceur leurs propres commentaires. Les fils peuvent être réduits et développés pour la lisibilité. La page affiche d'abord des états de chargement squelette pendant que les données de publication et de fil se chargent, puis s'hydrate dans l'arbre de discussion complet.",
+            "Un compositeur de premier niveau démarre de nouveaux fils, et des compositeurs de réponse inline apparaissent dans l'arbre. Les discussions et les réponses supportent le texte enrichi. Les actions d'engagement sont conditionnées à l'authentification, alors les utilisateurs déconnectés sont invités à se connecter avant de participer."
+          ]
+        },
+        "media": {
+          "title": "Médias",
+          "paragraphs": [
+            "Les discussions peuvent inclure des pièces jointes image et vidéo facultatives, traitées de façon asynchrone par un pipeline de modération. Un worker hébergé sur Railway intègre AWS Rekognition pour classifier et filtrer les médias avant qu'ils soient largement visibles.",
+            "Chaque élément média est suivi avec un statut : en attente, en traitement, prêt, échoué, bloqué ou en révision. Les visiteurs publics ne voient les médias qu'une fois qu'ils atteignent le statut prêt. Les propriétaires de publication peuvent toujours voir leurs propres médias, quel que soit le statut.",
+            "Les publications à pièces jointes multiples utilisent une grille de type Instagram, et la sélection d'un média ouvre une modale plein écran personnalisée. La distribution utilise des URL signées pour le contrôle d'accès."
+          ]
+        },
+        "polling": {
+          "title": "Sondages",
+          "paragraphs": [
+            "Les publications de discussion peuvent inclure des sondages en option. À la création, les options sont normalisées et validées (trimées, dédupliquées, minimum deux options), et les votes peuvent être changés.",
+            "Après le vote, l'interface passe en mode résultats avec les pourcentages et le nombre total de votes, tout en conservant l'option sélectionnée par l'utilisateur. Le vote est optimiste, alors l'interface se met à jour immédiatement et l'état serveur se réconcilie en arrière-plan."
+          ]
+        }
+      }
+    },
+    "market-data": {
+      "hero": {
+        "title": "Données de marché",
+        "intro": [
+          "Les grandes plateformes financières affichent toutes des graphiques et des chiffres rouges et verts en mouvement, alors Equivox a aussi mis l'accent sur les données de marché. Rétrospectivement, cela a dilué la focalisation produit, mais techniquement l'architecture du système était solide et réutilisable dans l'application."
+        ]
+      },
+      "sections": {
+        "stock-pages": {
+          "title": "Pages d'actions",
+          "paragraphs": [
+            "Les pages d'entreprises étaient une page centralisée avec navigation par onglets et comportement de mise en page conditionnel. Si une carte échouait, la grille pouvait se réorganiser pour préserver la symétrie plutôt que de laisser des espaces brisés.",
+            "Onglet Aperçu :",
+            "Autres onglets :"
+          ],
+          "lists": [
+            [
+              "Graphique de prix avec sélecteurs de période (cache à la sortie de page, invalidation toutes les 5 minutes)",
+              "Carte des dernières nouvelles",
+              "Carte des 5 enjeux principaux (fonctionnalité IA personnalisée)",
+              "Carte de détention (institutionnel % vs particulier %)"
+            ],
+            [
+              "Publications : liste de type fil des publications taguées par action (ex. $TSLA mène vers l'onglet publications de /company/TSLA)",
+              "Nouvelles : fil de nouvelles spécifique à l'action",
+              "Résultats : résultats déclarés/prévus, surperformance ou sous-performance, et dates à venir",
+              "Documents : liste des documents SEC avec liens directs"
+            ]
+          ]
+        },
+        "stock-panel-carousel": {
+          "title": "Panneau d'actions et carrousel",
+          "paragraphs": [
+            "Le panneau d'actions sur la page du fil affichait les plus grandes hausses et baisses du S&P 500 avec mini graphiques et variation en pourcentage sur la journée. Les deltas en pourcentage étaient en temps réel, tandis que l'ensemble des hausses et baisses se rafraîchissait toutes les heures.",
+            "Les actions en liste de surveillance ont leur propre section du panneau. Comme le panneau se situe à droite du fil, les nouvelles du marché apparaissaient en dessous pour équilibrer visuellement la colonne.",
+            "Le carrousel d'actions réutilisait le même modèle de données dans un format compressé et était monté sur plusieurs pages sous l'en-tête global."
+          ]
+        },
+        "realtime-strategy": {
+          "title": "Stratégie temps réel",
+          "paragraphs": [
+            "Notre fournisseur de données de marché n'autorisait qu'un seul websocket en direct, alors j'ai construit un petit service relais. Le relais maintient cette seule connexion montante vers le fournisseur. Chaque client Equivox ouvre son propre websocket vers le relais plutôt que de communiquer directement avec le fournisseur.",
+            "Chaque client indique au relais quels tickers il veut. Si plusieurs personnes ouvrent Tesla en même temps, elles s'abonnent toutes à TSLA sur leur connexion relais. Le relais n'a besoin qu'une seule souscription montante correspondante. Quand un trade arrive pour TSLA, le relais transmet cette mise à jour à chaque client qui a demandé TSLA.",
+            "Le relais s'abonne à un symbole en amont quand au moins un client en a encore besoin. Il se désabonne en amont quand plus aucun client en a besoin. Cela respecte la limite d'un seul socket tout en donnant à l'application des prix en direct."
+          ]
+        }
+      }
+    },
+    "holdings": {
+      "hero": {
+        "title": "Portefeuille",
+        "intro": [
+          "Les utilisateurs pouvaient lier leurs courtiers via Plaid afin qu'Equivox aligne les positions vérifiées avec les mécaniques de propositions (poids du soutien, admissibilité aux signatures, etc.). L'idée était d'ajouter un poids concret aux propositions et aux lettres ouvertes. Rétrospectivement, le gain produit ne compensait pas le coût en confidentialité, en confiance et en « pourquoi cette application a besoin de mon courtier? », alors cette fonctionnalité entière ne sera pas reprise dans Equivox v2.0. La connexion de courtage est évidemment en lecture seule."
+        ]
+      },
+      "sections": {
+        "brokerage-verification-flow": {
+          "title": "Flux de vérification de courtage",
+          "paragraphs": [
+            "La page Portefeuille est simple : connecter des comptes, voir les institutions liées et rafraîchir les avoirs vérifiés comme une liste de tickers avec un indicateur vérifié. La connexion de courtage (lecture seule) se fait via le portail hébergé de Plaid dans un autre onglet ; le reste du flux se passe en sécurité sur notre backend. C'est vague, mais le système est encore en production alors je suis réticent à divulguer des détails trop précis. Cela sera open source une fois que j'aurai complètement retiré la fonctionnalité.",
+            "Après une liaison réussie avec Plaid, nous synchronisons. Les positions sont lues depuis la connexion courtier et normalisées dans l'enregistrement de portefeuille d'Equivox pour que le produit puisse vous marquer comme détenteur actuel pour les tickers que nous reconnaissons. Nous ne stockons rien des connexions de courtage, seulement une valeur simple VRAI/FAUX pour savoir si un utilisateur est détenteur pour un ticker donné. La connexion de courtage peut être déliée à tout moment."
+          ]
+        },
+        "proof-of-ownership": {
+          "title": "Preuve de détention",
+          "paragraphs": [
+            "Pour ceux qui sont mal à l'aise avec la connexion de leur courtier : vous pouvez téléverser manuellement une image d'achats d'actions ou de tout document pertinent, avec toute information sensible recadrée ou floutée. Cela sera chargé dans la section admin, où nous pouvons approuver manuellement."
+          ]
+        }
+      }
+    },
+    "timeline": {
+      "hero": {
+        "title": "Fil d'actualité",
+        "intro": []
+      },
+      "sections": {
+        "feed": {
+          "title": "Fil",
+          "paragraphs": [
+            "Le fil d'actualité mélange les publications de discussion et de proposition dans un seul fil trié par date de création. Il supporte le défilement infini, paginé en interne par lots de dix publications pour garder le chargement fluide sous un défilement normal.",
+            "Les publications du fil supportent le texte enrichi et les médias. Les publications dont les médias sont encore en modération sont masquées du public jusqu'à la fin du traitement.",
+            "La modération d'images est asynchrone. La modération vidéo suit un chemin distinct et n'était pas entièrement automatisée en v1, alors elle nécessitait encore une approbation manuelle par l'admin."
+          ]
+        },
+        "composer-media": {
+          "title": "Compositeur et médias",
+          "paragraphs": [
+            "La composition de discussion est inline : les utilisateurs tapent et publient directement depuis le fil, sans page dédiée ni modale.",
+            "La composition de proposition commence par un bouton et ouvre une modale en plusieurs étapes :",
+            "Les téléversements de médias commencent avec le statut `pending`. Un service dédié sonde et réclame continuellement les éléments en attente dans l'ordre, puis les envoie via AWS Rekognition pour la détection de contenu NSFW. Le statut est mis à jour quand le traitement se termine.",
+            "Les échecs sont gérés explicitement, avec une logique de rollback pour la plupart des chemins d'erreur pour garder les données et l'expérience cohérentes."
+          ],
+          "list": ["Recherche de ticker", "Titre et corps de la proposition", "Paramètres : objectif de partisans, durée de rédaction, durée de collecte"]
+        }
+      }
+    },
+    "auth-admin": {
+      "hero": {
+        "title": "Auth et admin",
+        "intro": ["L'authentification est le socle d'Equivox, comme pour la plupart des plateformes."]
+      },
+      "sections": {
+        "sign-in-sign-up": {
+          "title": "Connexion / Inscription",
+          "paragraphs": [
+            "L'inscription par courriel collecte le courriel, le nom d'utilisateur et le mot de passe. Les noms d'utilisateur sont vérifiés pour la disponibilité et la longueur. Le serveur envoie un code à six chiffres par courriel (SES), vous l'entrez dans une modale, et le backend crée l'utilisateur Supabase et le profil.",
+            "Google utilise OAuth Supabase. Le callback vérifie l'origine, échange le code, assure que les lignes de profil existent pour les nouveaux utilisateurs OAuth, puis vous envoie vers le fil. Vous pouvez bien sûr vous connecter avec OAuth sur un compte créé par courriel."
+          ]
+        },
+        "profile": {
+          "title": "Profil",
+          "paragraphs": [
+            "Les profils sont des pages publiques affichant l'avatar, le pseudonyme, le nom d'affichage et la bio facultatifs. Les avatars sont des dégradés déterministes calculés depuis l'identifiant utilisateur.",
+            "Si c'est votre page, vous pouvez modifier les paramètres dans une modale et téléverser un nouvel avatar. Sous les infos de profil se trouvent deux onglets, listant les publications (discussion et proposition, défilement infini) et vos commentaires."
+          ]
+        },
+        "admin-panel": {
+          "title": "Panneau d'administration",
+          "paragraphs": [
+            "Évidemment une route réservée à l'admin, cette section de l'application n'est pas incroyablement sophistiquée car elle sert principalement au débogage et à la modération.",
+            "Son usage principal est la révision des médias (avec aperçus : accepter, bloquer, supprimer). Elle a aussi une section d'examen des propositions pour les propositions complétées, bien que toute communication réelle avec les entreprises publiques sera manuelle. Finalement, il y a des sections de débogage pour voir les connexions de données de marché ou invoquer manuellement divers flux côté serveur."
+          ]
+        },
+        "settings": {
+          "title": "Paramètres",
+          "paragraphs": [
+            "Les paramètres sont relativement simples pour le moment : un utilisateur peut changer son nom d'utilisateur et supprimer son compte. Comme notre base d'utilisateurs était faible, je n'ai pas immédiatement pris le temps de construire les flux de réinitialisation de mot de passe et autres, mais ces éléments étaient définitivement sur la liste."
+          ]
+        }
+      }
+    }
+  },
+  "Akuba": {
+    "Hero": {
+      "breadcrumbProjects": "Projets",
+      "breadcrumbAkuba": "Akuba",
+      "title": "Akuba",
+      "role": "Développeur full stack freelance",
+      "description": "Akuba est un répertoire de place de marché sélectionné pour les produits africains et les vendeurs à travers le Canada. Les acheteurs parcourent le catalogue et contactent les vendeurs par des moyens externes. Cette page présente les principaux systèmes livrés lors du développement.",
+      "liveProductLink": "Voir le produit en ligne"
+    },
+    "FeaturesSection": {
+      "systemIndexLabel": "Index des systèmes",
+      "systemsCount": "{count} systèmes",
+      "heading": "Systèmes majeurs"
+    },
+    "features": {
+      "homepage": {
+        "title": "Page d'accueil",
+        "summary": "Contenu en vedette sélectionné par l'admin et entrée par catégorie sur la page d'accueil publique.",
+        "tabletIntro": "La page d'accueil est éditoriale, pas algorithmique : les admins choisissent les vendeurs et produits en vedette et définissent l'ordre des catégories depuis le panneau vitrine.\n\nLes carrousels en vedette et une grille d'aperçu par catégorie alimentent le catalogue bilingue plus large."
+      },
+      "search": {
+        "title": "Recherche",
+        "summary": "Recherche par mot-clé de produits et de vendeurs avec une couche de filtres partagée.",
+        "tabletIntro": "La recherche s'exécute depuis l'en-tête sur une route de résultats avec un sélecteur de portée Produits/Vendeurs.\n\nLes résultats produits réutilisent les mêmes filtres synchronisés à l'URL que la navigation par catégorie, les grilles de vitrine et les favoris ; la recherche vendeur est plus étroite, avec filtre de marché seulement."
+      },
+      "listings": {
+        "title": "Fiches",
+        "summary": "Pages produit, vitrines vendeur et favoris des acheteurs.",
+        "tabletIntro": "Les fiches couvrent où la navigation se termine : transfert de contact produit, identité de vitrine et catalogue, et produits sauvegardés pour les acheteurs connectés.\n\nLes méthodes de contact sont configurées une fois dans les outils vendeur et réutilisées sur la vitrine et la page produit."
+      },
+      "seller-application": {
+        "title": "Candidatures vendeur",
+        "summary": "Collecte des candidatures, examen par l'admin et suivi du statut.",
+        "tabletIntro": "L'approbation vendeur conditionne la visibilité publique, pas l'accès au tableau de bord. Une seule soumission crée le profil en attente et l'enregistrement de candidature en une transaction.\n\nLes admins examinent dans une boîte de réception partagée ; les vendeurs suivent le statut depuis le tableau de bord pendant l'attente ou après un refus."
+      },
+      "seller-dashboard": {
+        "title": "Tableau de bord vendeur",
+        "summary": "Profil vendeur, créateur de fiches et téléversement d'images.",
+        "tabletIntro": "Le tableau de bord s'ouvre à la candidature, pas à l'approbation, alors les vendeurs peuvent construire le profil, les méthodes de contact et un catalogue complet pendant l'attente.\n\nDes libellés de statut de visibilité clairs indiquent ce qui sera en ligne une fois le vendeur approuvé."
+      },
+      "admin-curation": {
+        "title": "Sélection admin",
+        "summary": "Modification de la page d'accueil, des catégories et des marchés sans déploiement.",
+        "tabletIntro": "Les admins contrôlent l'ordre en vedette, la taxonomie bilingue et les marchés régionaux depuis le tableau de bord.\n\nLes outils ont des permissions plates et sont dimensionnés pour une équipe admin d'une personne : modifier, réordonner, activer, sauvegarder."
+      },
+      "moderation": {
+        "title": "Modération",
+        "summary": "Signalements utilisateur et mesures d'application par l'admin sur les fiches en ligne.",
+        "tabletIntro": "Les fiches passent en ligne à l'approbation du vendeur, alors la modération est réactive : quelque chose est déjà public quand un signalement arrive.\n\nLes acheteurs signalent depuis le contenu qu'ils consultent ; les admins trient et appliquent depuis une boîte de réception partagée."
+      },
+      "auth-identity": {
+        "title": "Auth et identité",
+        "summary": "Authentification liée aux actions, paramètres acheteur et entrée pour la candidature vendeur.",
+        "tabletIntro": "L'auth conditionne l'identité aux actions, pas à la navigation du catalogue. Les comptes débloquent les favoris, les avis, les signalements et l'entrée pour la candidature vendeur.\n\nLa connexion arrive via une modale quand une action l'exige, ou via une page complète pour les routes protégées mises en favori."
+      }
+    }
+  },
+  "AkubaPages": {
+    "homepage": {
+      "hero": {
+        "title": "Page d'accueil",
+        "intro": ["La page d'accueil est une page sélectionnée simple avec des produits et vendeurs en vedette et des statistiques gérables."]
+      },
+      "sections": {
+        "featured-content": {
+          "title": "Contenu en vedette",
+          "paragraphs": [
+            "Les vendeurs et produits en vedette sont choisis manuellement dans la sélection vitrine admin. Chaque carrousel n'inclut que les fiches qui passent déjà les mêmes barrières de visibilité publique que la recherche et la navigation par catégorie : vendeur approuvé, fiche visible, modération claire, catégorie active."
+          ]
+        },
+        "shop-by-category": {
+          "title": "Magasiner par catégorie",
+          "paragraphs": [
+            "C'est une page de grille paginée simple qui affiche des cartes de catégorie bilingues. Leur ordre peut être déterminé par la section vitrine du tableau de bord admin. Chaque carte peut avoir des curseurs d'images si un admin choisit de fournir plusieurs photos."
+          ]
+        }
+      }
+    },
+    "search": {
+      "hero": {
+        "title": "Recherche",
+        "intro": [
+          "La recherche gère la recherche par mot-clé de produits et la recherche par nom de vendeur depuis l'en-tête, sur une route de résultats unique avec un sélecteur de portée produits/vendeurs."
+        ]
+      },
+      "sections": {
+        "product-search": {
+          "title": "Recherche de produits",
+          "paragraphs": [
+            "La recherche de produits s'exécute contre les titres de fiches côté serveur. Elle gère raisonnablement bien les correspondances exactes, les entrées partielles et les fautes de frappe via la recherche plein texte Postgres et la correspondance floue, avec un score de pertinence décidant l'ordre par défaut des résultats.",
+            "Les résultats n'incluent que les fiches publiquement visibles : vendeur approuvé, produit visible, modération claire, catégorie active. Les mêmes barrières que le contenu en vedette de la page d'accueil et la navigation par catégorie. La page de résultats réutilise la grille standard de cartes produit.",
+            "Les acheteurs peuvent empiler les filtres produit partagés et changer le tri par prix. La recherche utilise la pertinence par défaut, les autres grilles produit utilisent le prix par défaut. Quand aucun filtre de marché est actif, le marché sélectionné dans l'en-tête par l'acheteur priorise en douceur les vendeurs locaux dans l'ordre des résultats sans masquer tout le reste."
+          ]
+        },
+        "seller-search": {
+          "title": "Recherche de vendeurs",
+          "paragraphs": [
+            "La recherche de vendeurs correspond aux boutiques approuvées par nom d'entreprise et description, avec une tolérance supplémentaire aux fautes de frappe sur le nom d'entreprise. Les résultats utilisent les mêmes cartes vendeur que le répertoire des vendeurs, avec le nombre de produits en ligne et la moyenne des avis attachés.",
+            "La surface de filtres est plus légère que pour les produits : marché seulement. Les acheteurs peuvent filtrer strictement à une région, ou laisser le marché ouvert et laisser la sélection d'en-tête prioriser en douceur les correspondances locales. Les états vides distinguent une mauvaise requête d'une requête qui n'a rien trouvé sous un filtre de marché actif."
+          ]
+        },
+        "filtering": {
+          "title": "Filtrage",
+          "paragraphs": [
+            "Les filtres produit sont partagés entre la recherche, les pages de catégorie, les grilles de vitrine vendeur et les favoris. L'état des filtres vit dans l'URL et se met à jour de façon optimiste côté client pendant que la navigation suit, alors basculer catégorie, prix, disponibilité, origine ou marché ne semble pas lent.",
+            "Les sélections actives s'affichent comme des puces supprimables, avec un chemin pour tout effacer quand une combinaison ne retourne rien. La catégorie est masquée sur la navigation par catégorie, où la page fixe déjà la taxonomie. Seule la recherche ajoute une option de tri Pertinence.",
+            "Le prix couvre les bornes min/max et le type de tarification (fixe vs contact pour le prix). L'origine est un sélecteur de pays consultable. Le bureau expose un contrôle par dimension ; le mobile réduit le formulaire complet dans une modale."
+          ]
+        }
+      }
+    },
+    "listings": {
+      "hero": {
+        "title": "Fiches",
+        "intro": [
+          "Les fiches sont un terme fourre-tout pour les pages produit, les vitrines vendeur, la page favoris, etc. La plupart de ces pages partagent une « mise en page en grille » pour les cartes, avec filtres, pagination et chargement fantôme."
+        ]
+      },
+      "sections": {
+        "product-page": {
+          "title": "Page produit",
+          "paragraphs": [
+            "C'est une page produit standard comme vous l'attendez d'une fiche de place de marché, avec un CTA \u201cContacter le vendeur\u201d plutôt que des actions d'achat. Les pages produit ont une galerie d'images, des infos produit, une description et des avis. Les avis sont liés au vendeur, pas au produit."
+          ]
+        },
+        "seller-storefront": {
+          "title": "Vitrine vendeur",
+          "paragraphs": [
+            "La vitrine est la boutique publique du vendeur : identité bannière et logo, emplacement de marché, méthodes de contact inline et avis au-dessus du catalogue. Les valeurs de contact correspondent à la configuration du tableau de bord, en mettant l'accent sur la méthode de contact principale. Le catalogue suit notre même mise en page en grille partagée, avec ses fonctionnalités intégrées."
+          ]
+        },
+        "my-favorites": {
+          "title": "Favoris",
+          "paragraphs": [
+            "Les favoris sont actuellement l'une des principales raisons de créer un compte acheteur. Les visiteurs connectés ajoutent aux favoris directement sur les cartes de fiche. Les boutons cœur (sauvegarder) se mettent à jour de façon optimiste sur la plateforme."
+          ]
+        }
+      }
+    },
+    "seller-application": {
+      "hero": {
+        "title": "Candidatures vendeur",
+        "intro": [
+          "Akuba n'accepte que des vendeurs sérieux et vérifiés. C'est pourquoi pour devenir vendeur, vous devez remplir un formulaire de candidature. Pendant le traitement, le vendeur peut configurer son profil et ses produits dans le tableau de bord. Une fois accepté, refusé ou suspendu, le vendeur recevra une notification par courriel. L'accès au tableau de bord n'est pas lié au statut d'approbation, mais la visibilité publique des pages produit/vendeur l'est."
+        ]
+      },
+      "sections": {
+        "become-a-seller": {
+          "title": "Devenir vendeur",
+          "paragraphs": [
+            "Le flux de candidature est un formulaire en trois étapes demandant diverses informations sur votre boutique, rien de sensible. Certaines informations disponibles peuvent préremplir le formulaire pour améliorer l'expérience. La navigation entre étapes est permissive ; la validation complète s'exécute à la soumission et renvoie le vendeur à la première étape qui échoue.",
+            "Infos entreprise capture la catégorie, le modèle d'exploitation, l'approvisionnement produit et les attestations de conformité (sécurité alimentaire si pertinent, propriété des photos, règles de la place de marché). Documents exige au moins une image produit d'exemple et accepte un logo facultatif. Les fichiers sont téléversés via des URL signées et bloquent la soumission pendant qu'un téléversement est encore en cours."
+          ]
+        },
+        "application-review": {
+          "title": "Examen de candidature",
+          "paragraphs": [
+            "Candidatures admin est une boîte de réception partagée comme Modération : liste filtrable à gauche, candidature complète à droite. Les onglets couvrent les états en attente, approuvé, refusé et retiré, avec recherche sur le nom du candidat et de l'entreprise.",
+            "La vue détail affiche les infos de contact, les réponses entreprise, les réponses de conformité et les images produit d'exemple pour l'examen. L'attribution de marché se fait ici avant l'approbation, mais si elle n'est pas assignée les vendeurs peuvent la définir eux-mêmes. Les produits héritent du marché du vendeur. L'examen se termine avec une note facultative au candidat, avec des boutons d'action."
+          ]
+        },
+        "application-status": {
+          "title": "Statut de candidature",
+          "paragraphs": [
+            "La section Candidature du tableau de bord n'est disponible que pendant qu'un vendeur est en attente ou refusé. Les vendeurs approuvés en sont automatiquement redirigés.",
+            "L'état en attente affiche un encadré d'examen en cours au-dessus d'une copie en lecture seule de ce qui a été soumis, encourageant les vendeurs à préparer le profil et le catalogue pendant l'attente. L'état refusé affiche la note d'examen admin quand une a été laissée, plus un chemin pour candidater à nouveau. La section disparaît une fois le vendeur approuvé."
+          ]
+        }
+      }
+    },
+    "seller-dashboard": {
+      "hero": {
+        "title": "Tableau de bord vendeur",
+        "intro": [
+          "Le tableau de bord vendeur d'Akuba est une page entièrement personnalisée où les vendeurs gèrent leur vitrine et leurs produits. Les vendeurs ont un accès immédiat à leur tableau de bord dès la soumission du formulaire de candidature vendeur, où ils peuvent suivre leur statut et seront notifiés de la décision d'approbation par courriel."
+        ]
+      },
+      "sections": {
+        "profile": {
+          "title": "Section profil",
+          "paragraphs": [
+            "La section profil du tableau de bord vendeur est où les vendeurs configurent les informations et images de leur vitrine, ainsi que leurs méthodes de contact. Encore une fois, la place de marché est un répertoire de fiches, alors les paiements se font en externe via les méthodes de contact.",
+            "Le tableau de bord est entièrement personnalisé avec des avertissements de modifications non sauvegardées, une gestion d'erreurs localisée, la compression/optimisation d'images, le chargement fantôme, des composants personnalisés, etc. Très peu de paquets inutiles ont été utilisés sur cette plateforme."
+          ]
+        },
+        "product-builder": {
+          "title": "Créateur de produits",
+          "paragraphs": [
+            "La section produit du tableau de bord est un espace de travail à deux panneaux, double barre latérale! Sérieusement, cela semblait être la façon la plus efficace de gérer cela. Au cas où vous vous demanderiez, tous les tableaux de bord et sections sont bien adaptés au mobile ; c'est juste un peu plus complexe avec les onglets et le menu hamburger, mais c'est assez intuitif.",
+            "C'est un créateur assez standard qui bénéficie de tout ce que j'ai dit avant : avertissements de modifications non sauvegardées, gestion d'erreurs, etc. Vous pouvez créer tous vos produits sans être approuvé. Vous et n'importe quel admin pouvez accéder à vos pages publiques (produit/vitrine), mais elles ne seront disponibles aux utilisateurs qu'une fois vous approuvé. Toutes ces vérifications se font côté serveur, il n'y a pas de contournement. En fait, presque tout passe par le serveur sur cette plateforme. J'avais 6 semaines pour construire Akuba ; j'ai opté pour du code défensif verbeux et prévisible au prix d'un code peut-être plus optimal et performant."
+          ]
+        },
+        "image-pipeline": {
+          "title": "Pipeline d'images",
+          "paragraphs": [
+            "Un matin tard dans le développement, j'ai ouvert Supabase et j'ai vu que j'avais utilisé tout mon egress pour le plan gratuit. Cela ne m'avait jamais arrivé, et j'ai réalisé que mes images étaient horriblement non optimisées. Certaines images étaient stockées dans Supabase jusqu'à 5 MB, ce qui est insensé.",
+            "Alors, j'ai fait une refonte globale de toute la gestion d'images pour la plateforme entière, en m'assurant que toutes les images téléversées sont compressées et optimisées dans des limites raisonnables. J'ai réussi à réduire considérablement les tailles de fichier, variant entre quelques KB et quelques centaines de KB pour la plupart des images.",
+            "Les images dans les compartiments privés (qui est presque tout) ne sont accessibles que via des URL signées émises par le serveur, où le serveur peut appliquer l'auth, la propriété, la limitation de taux et autres."
+          ]
+        }
+      }
+    },
+    "admin-curation": {
+      "hero": {
+        "title": "Sélection admin",
+        "intro": [
+          "Mon client voulait que la page d'accueil soit sélectionnée manuellement. Comme l'application n'utilise pas un CMS, j'ai construit une section admin où il peut gérer les vendeurs et produits en vedette, ainsi que la visibilité des statistiques et des sections."
+        ]
+      },
+      "sections": {
+        "storefront": {
+          "title": "Vitrine",
+          "paragraphs": [
+            "La section vitrine du tableau de bord admin est le panneau de contrôle de la page d'accueil. Les admins peuvent contrôler l'ordre des catégories dans les grilles et en-têtes, quelles catégories sont principales, quelles statistiques doivent être visibles, les valeurs des statistiques et les fiches en vedette.",
+            "Les produits et vendeurs en vedette utilisent un éditeur glisser-déposer pour l'ordre et la recherche, et sauvegardent quand prêt. Les statistiques et indicateurs de confiance ont une visibilité activable pour éviter d'afficher des statistiques que nous n'avons pas actuellement, mais que nous savons seront implémentées dans le futur (comme les paiements et la livraison)."
+          ]
+        },
+        "categories": {
+          "title": "Catégories",
+          "paragraphs": [
+            "C'est un créateur simple pour créer ou désactiver des catégories. Pour éviter les nombreuses complexités du contenu généré par les utilisateurs traduit dynamiquement, les catégories ont des champs explicites anglais/français pour le titre et la description. Ce n'est effectivement pas très scalable si nous voulons ajouter plus de langues, mais je crois que c'est une solution adéquate pour l'échelle et le périmètre actuels du projet.",
+            "Les catégories sont supprimées en douceur par désactivation ; les produits d'une catégorie désactivée restent listés sur les pages vendeur, mais ne sont pas trouvables dans la navigation acheteur. De nouveaux produits ne peuvent évidemment pas être créés sous une catégorie masquée."
+          ]
+        },
+        "markets": {
+          "title": "Marchés",
+          "paragraphs": [
+            "Les acheteurs choisissent un marché (ville/région) depuis l'en-tête. Les résultats de navigation et le contenu en vedette priorisent les vendeurs et produits dans ce marché. Les achats se font en externe, alors avoir des vendeurs pertinents et locaux à l'endroit où vous vivez est important.",
+            "Les admins créent des marchés avec des noms bilingues, similaires aux catégories, et peuvent définir un marché par défaut pour la plateforme. En termes simples, les marchés sont des filtres doux par région."
+          ]
+        }
+      }
+    },
+    "moderation": {
+      "hero": {
+        "title": "Modération",
+        "intro": [
+          "Akuba a un système de modération où les utilisateurs peuvent signaler des produits, des vendeurs et des avis. Ils peuvent fournir des détails supplémentaires dans la modale de soumission, et les admins peuvent examiner et prendre des mesures directement depuis la boîte de réception des signalements du tableau de bord admin."
+        ]
+      },
+      "sections": {
+        "report-intake": {
+          "title": "Collecte des signalements",
+          "paragraphs": [
+            "Tout le contenu généré par les utilisateurs a de petits trois points quelque part avec un menu déroulant d'options telles que : modifier, supprimer, signaler. Les utilisateurs ne peuvent pas signaler leur propre contenu. Lors d'un signalement, vous pouvez sélectionner un certain nombre de raisons telles que des problèmes de catégorie et de tarification, fraude, tromperie, etc. Si un utilisateur signale plusieurs fois sur son propre signalement ouvert, le précédent est remplacé pour ne pas permettre à la boîte de réception de modération admin de se remplir de doublons."
+          ]
+        },
+        "moderation-inbox": {
+          "title": "Boîte de réception de modération",
+          "paragraphs": [
+            "C'est une boîte de réception simple avec un panneau latéral de signalements (filtré par onglet de panneau), avec le contenu du signalement à droite. Un admin peut voir les informations du signalement, ainsi que les informations directes de ce qui est signalé. Les admins peuvent prendre des mesures directement dans cet éditeur, en rejetant/résolvant le problème ou en masquant l'élément signalé. Un vendeur signalé peut être masqué puis suspendu, par exemple."
+          ]
+        }
+      }
+    },
+    "auth-identity": {
+      "hero": {
+        "title": "Auth et identité",
+        "intro": []
+      },
+      "sections": {
+        "sign-in-register": {
+          "title": "Connexion et inscription",
+          "paragraphs": [
+            "L'authentification couvre actuellement :",
+            "Accéder aux pages protégées par auth redirige vers la page d'auth, alors qu'essayer une action auth sur une page publique ouvre simplement une modale d'auth. Les pages protégées par auth sont gérées au niveau du middleware."
+          ],
+          "list": ["Connexion", "Inscription", "Connexion Google", "Flux de mot de passe oublié"]
+        },
+        "account-settings": {
+          "title": "Paramètres du compte",
+          "paragraphs": [
+            "Les paramètres utilisateur sont assez simples : un utilisateur peut modifier son nom d'affichage et son image de profil pour les avis, ainsi que changer son mot de passe. Si vous vous êtes inscrit avec Google, votre image de profil sera automatiquement synchronisée avec l'image de profil de votre compte Google."
+          ]
+        }
+      }
+    }
+  },
+  "CardKit": {
+    "demo": {
+      "kit-demo": {
+        "label": "Démo du kit",
+        "KitDemoCard3D": {
+          "title": "Démo du kit de cartes",
+          "subtitle": "Carte de référence pour le flux de maquettes portable",
+          "badge": "démo",
+          "panelTitle": "Panneau de maquette",
+          "input": {
+            "label": "Statut",
+            "value": "Prêt pour l'aperçu"
+          },
+          "primaryAction": "Action principale",
+          "secondaryAction": "Secondaire"
+        }
+      }
+    },
+    "equivox": {
+      "holdings-plaid": {
+        "label": "Portefeuille — Plaid",
+        "mockData": {
+          "PLAID_INSTITUTIONS": [
+            {
+              "name": "Fidelity",
+              "subtitle": "Plusieurs disponibles"
+            },
+            {
+              "name": "Charles Schwab",
+              "subtitle": "www.schwab.com"
+            },
+            {
+              "name": "Interactive Brokers",
+              "subtitle": "www.interactivebrokers.com"
+            },
+            {
+              "name": "Robinhood",
+              "subtitle": "www.robinhood.com"
+            },
+            {
+              "name": "Wealthsimple",
+              "subtitle": "www.wealthsimple.com"
+            }
+          ]
+        },
+        "HoldingsPlaidCard3D": {
+          "title": "Sélectionnez votre institution",
+          "searchInput": "fidelity"
+        }
+      },
+      "holdings-proof": {
+        "label": "Portefeuille — Preuve de détention",
+        "mockData": {
+          "RECENT_PROOFS": [
+            {
+              "ticker": "AAPL",
+              "submittedAt": "Aujourd'hui, 10 h 42",
+              "status": "en cours de vérification"
+            },
+            {
+              "ticker": "NVDA",
+              "submittedAt": "il y a 2 j",
+              "status": "vérifié"
+            },
+            {
+              "ticker": "TSLA",
+              "submittedAt": "il y a 5 j",
+              "status": "mise à jour requise"
+            }
+          ],
+          "PROOF_KPI": {
+            "verified": 18,
+            "pending": 3
+          },
+          "PROOF_FORM_DEFAULTS": {
+            "ticker": "AAPL"
+          }
+        },
+        "HoldingsProofOfOwnershipCard3D": {
+          "title": "Preuve de détention",
+          "subtitle": "Téléversez une preuve claire de vos avoirs pour débloquer les indicateurs de confiance vérifiés.",
+          "kpiPills": {
+            "verified": "vérifié",
+            "pending": "en attente"
+          },
+          "submitPanel": {
+            "title": "Soumettre une nouvelle preuve",
+            "tickerLabel": "Symbole",
+            "uploadText": "Cliquez ou glissez une image ici",
+            "checklist": ["✓ Nom visible", "✓ Symbole visible", "✓ Nombre d'actions visible"],
+            "submitButton": "Soumettre la preuve"
+          },
+          "timelinePanel": {
+            "title": "Chronologie de vérification",
+            "tickerPrefix": "$",
+            "helpCard": {
+              "title": "Conseils pour la preuve",
+              "text": "Recadrez les soldes du compte si nécessaire. Gardez votre nom, le symbole et la quantité d'actions lisibles."
+            }
+          }
+        }
+      },
+      "timeline-posts": {
+        "label": "Fil d'actualité — Fil",
+        "mockData": {
+          "TIMELINE_MOCK_POSTS": [
+            {
+              "username": "alpha_investor",
+              "timeAgo": "il y a 2 h",
+              "type": "discussion",
+              "likeCount": 24,
+              "replyCount": 6
+            },
+            {
+              "username": "media_breakdown",
+              "timeAgo": "il y a 5 h",
+              "type": "discussion",
+              "mediaCount": 4,
+              "likeCount": 64,
+              "replyCount": 21
+            },
+            {
+              "username": "polling_quant",
+              "timeAgo": "il y a 3 j",
+              "type": "discussion",
+              "pollOptions": [
+                {
+                  "label": "Rachats trimestriels + maintien",
+                  "votes": 47
+                },
+                {
+                  "label": "Augmentation de dividende seulement",
+                  "votes": 29
+                },
+                {
+                  "label": "Réinvestir entièrement en R&D",
+                  "votes": 18
+                }
+              ],
+              "likeCount": 88,
+              "replyCount": 0
+            },
+            {
+              "username": "combo_sampler",
+              "timeAgo": "il y a 12 h",
+              "type": "discussion",
+              "mediaCount": 3,
+              "pollOptions": [
+                {
+                  "label": "Plus de couverture des résultats",
+                  "votes": 31
+                },
+                {
+                  "label": "Plus d'attention aux documents réglementaires",
+                  "votes": 27
+                },
+                {
+                  "label": "Varier les thèmes",
+                  "votes": 22
+                }
+              ],
+              "likeCount": 41,
+              "replyCount": 9
+            },
+            {
+              "username": "proposal_builder",
+              "timeAgo": "il y a 1 j",
+              "type": "proposal",
+              "title": "Uniformiser les déclarations de risque pour les nouvelles inscriptions",
+              "likeCount": 15,
+              "replyCount": 3
+            },
+            {
+              "username": "long_term_holder",
+              "timeAgo": "il y a 1 j",
+              "type": "discussion",
+              "mediaCount": 2,
+              "likeCount": 5,
+              "replyCount": 1
+            },
+            {
+              "username": "value_trader",
+              "timeAgo": "il y a 20 h",
+              "type": "discussion",
+              "likeCount": 2,
+              "replyCount": 4
+            },
+            {
+              "username": "threadline_persist",
+              "timeAgo": "il y a 3 j",
+              "type": "proposal",
+              "title": "Ajouter un panneau d'analytique de liste de surveillance pour les mouvements sectoriels",
+              "likeCount": 9,
+              "replyCount": 2
+            },
+            {
+              "username": "ghost_gains",
+              "timeAgo": "il y a 8 h",
+              "type": "discussion",
+              "mediaCount": 5,
+              "likeCount": 33,
+              "replyCount": 7
+            },
+            {
+              "username": "reply_ready",
+              "timeAgo": "il y a 6 h",
+              "type": "discussion",
+              "pollOptions": [
+                {
+                  "label": "Optimiser les alertes pour la volatilité",
+                  "votes": 26
+                },
+                {
+                  "label": "Ajouter des courriels de synthèse hebdomadaire",
+                  "votes": 19
+                },
+                {
+                  "label": "Permettre aux utilisateurs d'épingler des sujets au fil",
+                  "votes": 14
+                }
+              ],
+              "likeCount": 12,
+              "replyCount": 8
+            }
+          ],
+          "TIMELINE_FEED_CONSTANTS": {
+            "notificationBadgeCount": 3
+          }
+        },
+        "TimelinePostsCard3D": {
+          "title": "Fil d'actualité",
+          "notificationsTitle": "Notifications (maquette)"
+        },
+        "PostCard": {
+          "usernamePrefix": "@",
+          "shareButton": "Partager",
+          "mediaOverlayPrefix": "+",
+          "pollVoteCount": {
+            "singular": "vote",
+            "plural": "votes"
+          }
+        }
+      },
+      "company-realtime": {
+        "label": "Données de marché — Temps réel",
+        "mockData": {
+          "REALTIME_COMPANY": {
+            "ticker": "NVDA",
+            "name": "NVIDIA Corporation",
+            "logoLetter": "N"
+          },
+          "REALTIME_KPIS": [
+            {
+              "label": "Capitalisation",
+              "value": "$2.99T"
+            },
+            {
+              "label": "P/E",
+              "value": "67.40"
+            },
+            {
+              "label": "52W",
+              "value": "$153 / $62"
+            }
+          ],
+          "REALTIME_TICK_LOOP": [
+            {
+              "price": 121.37,
+              "percent": 0.82
+            },
+            {
+              "price": 121.89,
+              "percent": 1.24
+            },
+            {
+              "price": 121.52,
+              "percent": 0.95
+            },
+            {
+              "price": 120.98,
+              "percent": 0.41
+            },
+            {
+              "price": 121.15,
+              "percent": 0.58
+            },
+            {
+              "price": 121.94,
+              "percent": 1.31
+            },
+            {
+              "price": 121.48,
+              "percent": 0.91
+            },
+            {
+              "price": 121.02,
+              "percent": 0.47
+            }
+          ]
+        },
+        "CompanyRealtime3DCard": {
+          "tickerPrefix": "$",
+          "chartSectionTitle": "En direct"
+        }
+      },
+      "company-page": {
+        "label": "Données de marché — Page action",
+        "mockData": {
+          "COMPANY_PAGE_INFO": {
+            "ticker": "NVDA",
+            "name": "NVIDIA Corporation",
+            "logoLetter": "N",
+            "price": "$121.37"
+          },
+          "COMPANY_PAGE_KPIS": [
+            {
+              "label": "Capitalisation",
+              "value": "$2.99T"
+            },
+            {
+              "label": "Ratio P/E",
+              "value": "67.40"
+            },
+            {
+              "label": "Haut / bas 52 sem.",
+              "value": "$153.13 / $62.12"
+            },
+            {
+              "label": "Prochains résultats",
+              "value": "May 28"
+            }
+          ],
+          "COMPANY_PAGE_TABS": ["Aperçu", "Publications", "Nouvelles", "Résultats", "Documents réglementaires"],
+          "COMPANY_PAGE_TIMEFRAMES": ["1D", "5D", "1M", "6M", "1Y", "Max"],
+          "COMPANY_PAGE_NEWS": [
+            "NVIDIA étend la feuille de route Blackwell dans les partenariats entreprise",
+            "Les analystes révisent à la hausse les perspectives de croissance après la mise à jour des orientations",
+            "La demande pour les centres de données reste robuste pour le prochain trimestre"
+          ],
+          "COMPANY_PAGE_OWNERSHIP": [
+            {
+              "type": "Détention par les particuliers",
+              "percentage": "36.8%",
+              "description": "Investisseurs particuliers et traders retail"
+            },
+            {
+              "type": "Détention institutionnelle / initiés",
+              "percentage": "63.2%",
+              "description": "Fonds, régimes de retraite et détenteurs institutionnels"
+            }
+          ]
+        },
+        "CompanyPageSections": {
+          "CompanyHeaderMock": {
+            "tickerPrefix": "$",
+            "priceLabel": "Prix",
+            "watchlistButton": "Ajouter à la liste de surveillance"
+          },
+          "TabsMock": {
+            "activeTab": "Aperçu"
+          },
+          "ChartMock": {
+            "title": "Graphique des prix"
+          },
+          "Top5IssuesEmptyMock": {
+            "title": "Risques et opportunités clés",
+            "emptyStateTitle": "Prêt à analyser NVIDIA?",
+            "emptyStateDescription": "Obtenez des analyses alimentées par l'IA sur les principaux risques et opportunités pour cette entreprise.",
+            "analyzeButton": "Analyser l'entreprise"
+          },
+          "LatestNewsMock": {
+            "title": "Dernières nouvelles",
+            "viewAllButton": "Voir tout →",
+            "source": "YAHOO",
+            "timeAgo": "il y a 3 h"
+          },
+          "OwnershipMock": {
+            "title": "Répartition de la détention"
+          }
+        }
+      },
+      "company-stock-panel": {
+        "label": "Données de marché — Panneau actions",
+        "mockData": {
+          "STOCK_PANEL_TOP_GAINERS": [
+            {
+              "symbol": "IOVA",
+              "percent": 12.01
+            },
+            {
+              "symbol": "EMAT",
+              "percent": 14.69
+            },
+            {
+              "symbol": "IOT",
+              "percent": 19.54
+            },
+            {
+              "symbol": "AVAV",
+              "percent": 4.19
+            }
+          ],
+          "STOCK_PANEL_TOP_LOSERS": [
+            {
+              "symbol": "LITE",
+              "percent": -14.19
+            },
+            {
+              "symbol": "MEOH",
+              "percent": -12.66
+            },
+            {
+              "symbol": "BE",
+              "percent": -15.5
+            },
+            {
+              "symbol": "APLD",
+              "percent": -10.5
+            }
+          ],
+          "STOCK_PANEL_TOOLTIP": "Plus grandes hausses et baisses (S&P 500 seulement pour le moment), mises à jour toutes les heures"
+        },
+        "StockPanelSections": {
+          "StockPanelSection": {
+            "titles": ["Plus grandes hausses", "Plus grandes baisses"]
+          }
+        },
+        "CompanyStockPanel3DCard": {
+          "title": "Marchés en bref"
+        }
+      },
+      "proposal-support": {
+        "label": "Propositions — Soutien",
+        "mockData": {
+          "PROPOSAL_SUPPORT_STATS": {
+            "current": 8462,
+            "goal": 12000,
+            "percent": 71
+          },
+          "PROPOSAL_SUPPORT_COMPANY": {
+            "ticker": "MSFT",
+            "name": "Microsoft Corporation",
+            "sector": "Technologie",
+            "industry": "Semi-conducteurs"
+          }
+        },
+        "ProposalSupportSections": {
+          "PhaseBarMock": {
+            "phases": ["Soutien", "Rédaction", "Signatures", "Soumis"]
+          },
+          "GeneralIdeaCardMock": {
+            "createdByLabel": "Créé par",
+            "creatorUsername": "@proposal_architect",
+            "companyLabel": "Entreprise",
+            "ticker": "$MSFT",
+            "createdLabel": "Créé",
+            "createdValue": "il y a 2 jours",
+            "sectionTitle": "Idée générale",
+            "readMore": "Lire la suite"
+          },
+          "SupportCardMock": {
+            "title": "Soutenir cette proposition",
+            "supportersLabel": "partisans",
+            "supportButton": "Soutien",
+            "verifyHoldingsButton": "Vérifier les avoirs",
+            "shareButton": "Partager",
+            "viewAllSupporters": "Voir tous les partisans"
+          },
+          "CompanyCardMock": {
+            "tickerPrefix": "$",
+            "seeMore": "Voir plus",
+            "sectorLabel": "Secteur",
+            "industryLabel": "Industrie"
+          }
+        }
+      },
+      "proposal-drafting": {
+        "label": "Propositions — Rédaction",
+        "mockData": {
+          "PROPOSAL_DRAFTING_DRAFTS": [
+            {
+              "author": "macro_builder",
+              "votes": 613,
+              "createdAt": "il y a 5 h",
+              "title": "Prioriser l'allocation du capital et le rythme des rachats",
+              "isTop": true
+            },
+            {
+              "author": "thesis_operator",
+              "votes": 402,
+              "createdAt": "il y a 2 h",
+              "title": "Calendrier alternatif avec jalons d'exécution par étapes"
+            }
+          ]
+        },
+        "ProposalDraftingCard3D": {
+          "title": "Rédaction",
+          "timer": {
+            "icon": "⏳",
+            "label": "Se termine dans",
+            "time": "10:42:19"
+          },
+          "subtitle": "Affinez la proposition pendant qu'elle accumule du soutien. Le brouillon le mieux noté est sélectionné à l'échéance.",
+          "sortByLabel": "Trier par",
+          "sortByValue": "Mieux notés",
+          "composeButton": "Composer un brouillon"
+        },
+        "ProposalDraftingSections": {
+          "DraftCardMock": {
+            "draftedByLabel": "Rédigé par",
+            "votesLabel": "Votes",
+            "createdLabel": "Créé",
+            "topDraftBadge": "Brouillon principal",
+            "readMore": "Lire la suite",
+            "voteUp": "▲",
+            "voteDown": "▼",
+            "createVariation": "Créer une variante"
+          }
+        }
+      },
+      "proposal-signatures": {
+        "label": "Propositions — Signatures et soumission",
+        "mockData": {
+          "PROPOSAL_SUBMISSION_METRICS": [
+            {
+              "label": "Réponse de l'entreprise",
+              "value": "En attente"
+            },
+            {
+              "label": "Partisans qui suivent",
+              "value": "3,124"
+            },
+            {
+              "label": "Mises à jour publiées",
+              "value": "2"
+            }
+          ],
+          "PROPOSAL_SUBMISSION_TIMELINE": [
+            {
+              "title": "Dossier de soumission envoyé",
+              "time": "Hier"
+            },
+            {
+              "title": "Accusé de réception demandé",
+              "time": "il y a 18 h"
+            },
+            {
+              "title": "Mise à jour communautaire rédigée",
+              "time": "il y a 4 h"
+            }
+          ]
+        },
+        "ProposalSignaturesSections": {
+          "SubmissionStatusMock": {
+            "title": "Votre proposition est soumise par Equivox",
+            "submittedLabel": "Soumis",
+            "submittedValue": "il y a 1 jour",
+            "statusIcon": "✓",
+            "statusText": "Envoyé à l'entreprise"
+          },
+          "SubmittedDraftMock": {
+            "titlePrefix": "Proposition pour",
+            "ticker": "$MSFT"
+          },
+          "FollowUpDashboardMock": {
+            "title": "Suivi de soumission",
+            "badge": "Suivi en direct",
+            "emailChainTitle": "Chaîne de courriels"
+          }
+        }
+      },
+      "discussion-page": {
+        "label": "Discussions — Page de publication",
+        "mockData": {
+          "DISCUSSION_PAGE_THREADS": [
+            {
+              "username": "long_term_holder",
+              "timeAgo": "il y a 1 jour",
+              "likeCount": 5,
+              "hasReplies": true
+            },
+            {
+              "username": "value_trader",
+              "timeAgo": "il y a 20 h",
+              "likeCount": 2,
+              "hasReplies": false
+            }
+          ]
+        },
+        "DiscussionPageCard3D": {
+          "postUsername": "@mock_investor",
+          "postTimeAgo": "il y a 2 jours",
+          "likeCount": "24",
+          "replyCount": "2",
+          "startThreadButton": "Démarrer un fil",
+          "shareButton": "Partager"
+        },
+        "DiscussionPageSections": {
+          "MockThreadNode": {
+            "usernamePrefix": "@",
+            "replyAction": "Répondre",
+            "collapseAction": "Réduire",
+            "firstAction": "Premier",
+            "nestedReply": {
+              "username": "@another_user",
+              "timeAgo": "il y a 16 h"
+            }
+          }
+        }
+      },
+      "discussion-threads": {
+        "label": "Discussions — Fils de discussion",
+        "mockData": {
+          "DISCUSSION_THREADS_TREE": [
+            {
+              "username": "depth_maxxer",
+              "timeAgo": "il y a 8 h",
+              "likeCount": 29,
+              "replies": [
+                {
+                  "username": "cap_table_zen",
+                  "timeAgo": "il y a 7 h",
+                  "likeCount": 12,
+                  "replies": [
+                    {
+                      "username": "recursive_alpha",
+                      "timeAgo": "il y a 6 h",
+                      "likeCount": 6,
+                      "replies": [
+                        {
+                          "username": "nested_reply_1",
+                          "timeAgo": "il y a 5 h",
+                          "likeCount": 4,
+                          "showComposer": true,
+                          "replies": [
+                            {
+                              "username": "and_so_on",
+                              "timeAgo": "il y a 4 h",
+                              "likeCount": 2
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "username": "side_branch",
+                      "timeAgo": "il y a 5 h",
+                      "likeCount": 3
+                    }
+                  ]
+                },
+                {
+                  "username": "threadline_persist",
+                  "timeAgo": "il y a 3 h",
+                  "likeCount": 8
+                }
+              ]
+            }
+          ]
+        },
+        "DiscussionThreadsSections": {
+          "ReplyComposerMock": {
+            "placeholder": "Écrivez votre réponse…",
+            "formatToggle": "Aa",
+            "cancelButton": "Annuler",
+            "submitButton": "Soumettre"
+          },
+          "MockThreadNode": {
+            "usernamePrefix": "@",
+            "replyAction": "Répondre",
+            "collapseAction": "Réduire",
+            "rootAction": "Racine"
+          }
+        }
+      },
+      "discussion-media": {
+        "label": "Discussions — Médias",
+        "DiscussionMediaCard3D": {
+          "username": "@media_breakdown",
+          "timeAgo": "il y a 5 jours",
+          "mediaOverlayPrefix": "+",
+          "mediaOverlayCount": 3,
+          "likeCount": "64",
+          "replyCount": "21",
+          "shareButton": "Partager"
+        }
+      },
+      "discussion-polling": {
+        "label": "Discussions — Sondage",
+        "mockData": {
+          "DISCUSSION_POLLING_OPTIONS": [
+            {
+              "label": "Rachats trimestriels + maintien",
+              "votes": 47
+            },
+            {
+              "label": "Augmentation de dividende seulement",
+              "votes": 29
+            },
+            {
+              "label": "Réinvestir entièrement en R&D",
+              "votes": 18
+            }
+          ]
+        },
+        "DiscussionPollingCard3D": {
+          "username": "@polling_quant",
+          "timeAgo": "il y a 3 jours",
+          "totalVotes": 94,
+          "voteCountLabel": "votes",
+          "likeCount": "88",
+          "replyCount": "0",
+          "shareButton": "Partager"
+        }
+      },
+      "timeline-composer": {
+        "label": "Fil d'actualité — Compositeur",
+        "mockData": {
+          "TIMELINE_COMPOSER_POLL_OPTIONS": [
+            "Couverture plus étroite des documents réglementaires",
+            "Plus d'analyses approfondies des résultats",
+            "Les deux également"
+          ]
+        },
+        "TimelineComposerCard3D": {
+          "title": "Compositeur du fil d'actualité",
+          "draftBadge": "Brouillon",
+          "pollButton": "Sondage",
+          "proposalButton": "Proposition",
+          "charMeta": "1845 restants",
+          "postButton": "Publier"
+        },
+        "TimelineComposerSections": {
+          "DraftTextMock": {
+            "lines": [
+              "Je surveille les semi-conducteurs pour la semaine prochaine. Je vois un flux d'options inhabituel sur deux titres.",
+              "Je me demande si le sentiment devance les fondamentaux ici…"
+            ]
+          },
+          "PollComposerMock": {
+            "title": "Sondage",
+            "addOption": "+ Ajouter une option",
+            "optionsMeta": "3/6 options",
+            "removeOption": "x"
+          }
+        }
+      },
+      "auth-sign-up": {
+        "label": "Authentification — Inscription",
+        "AuthSignUpSections": {
+          "AuthSignUpFormMock": {
+            "title": "Créer votre compte",
+            "subtitle": "Rejoignez Equivox en quelques minutes.",
+            "tabs": {
+              "logIn": "Connexion",
+              "signUp": "Inscription"
+            },
+            "oauthButton": "S'inscrire avec Google",
+            "divider": "ou",
+            "fields": {
+              "email": {
+                "label": "Courriel",
+                "value": "you@example.com"
+              },
+              "username": {
+                "label": "Nom d'utilisateur",
+                "value": "alpha_investor"
+              },
+              "password": {
+                "label": "Mot de passe",
+                "value": "Créez un mot de passe robuste"
+              }
+            },
+            "submitButton": "Créer un compte",
+            "tosNote": "En vous inscrivant, vous acceptez nos",
+            "tosLinks": ["Conditions d'utilisation", "Politique de confidentialité"],
+            "tosConjunction": "et"
+          }
+        }
+      },
+      "auth-profile": {
+        "label": "Authentification — Profil",
+        "mockData": {
+          "AUTH_PROFILE_USER": {
+            "username": "alpha_investor",
+            "displayName": "John Doe",
+            "bio": "Investisseur à long terme, spécialisé en semi-conducteurs, logiciels d'infrastructure et entreprises à croissance composée."
+          },
+          "AUTH_PROFILE_POSTS": [
+            {
+              "username": "alpha_investor",
+              "timeAgo": "il y a 2 h",
+              "likes": 24,
+              "replies": 6
+            },
+            {
+              "username": "alpha_investor",
+              "timeAgo": "il y a 1 jour",
+              "likes": 58,
+              "replies": 14
+            },
+            {
+              "username": "alpha_investor",
+              "timeAgo": "il y a 3 j",
+              "likes": 12,
+              "replies": 3
+            }
+          ]
+        },
+        "AuthProfileCard3D": {
+          "usernamePrefix": "@",
+          "stats": [
+            {
+              "count": "143",
+              "label": "publications"
+            },
+            {
+              "count": "1.2k",
+              "label": "abonnés"
+            },
+            {
+              "count": "219",
+              "label": "abonnements"
+            }
+          ],
+          "tabs": ["Publications", "Commentaires"]
+        },
+        "AuthProfileSections": {
+          "ProfilePostCard": {
+            "usernamePrefix": "@",
+            "shareButton": "Partager"
+          }
+        }
+      },
+      "auth-admin": {
+        "label": "Authentification — Administration",
+        "mockData": {
+          "AUTH_ADMIN_MEDIA_ITEMS": [
+            {
+              "type": "image",
+              "status": "en attente",
+              "user": "alpha_investor"
+            },
+            {
+              "type": "video",
+              "status": "en révision",
+              "user": "media_breakdown"
+            },
+            {
+              "type": "image",
+              "status": "échoué",
+              "user": "reply_ready"
+            }
+          ],
+          "AUTH_ADMIN_STATS": [
+            {
+              "label": "En attente",
+              "value": "6"
+            },
+            {
+              "label": "Révision",
+              "value": "3"
+            },
+            {
+              "label": "Échoué",
+              "value": "2"
+            },
+            {
+              "label": "Bloqué",
+              "value": "1"
+            }
+          ]
+        },
+        "AuthAdminSections": {
+          "AuthAdminSidebarMock": {
+            "title": "Administration",
+            "nav": [
+              {
+                "label": "Médias",
+                "badge": "12"
+              },
+              {
+                "label": "Propositions"
+              },
+              {
+                "label": "Finnhub Relay"
+              },
+              {
+                "label": "Edge Functions"
+              },
+              {
+                "label": "Preuve de détention"
+              },
+              {
+                "label": "Symboles en attente"
+              }
+            ]
+          },
+          "AuthAdminContentMock": {
+            "title": "Modération des médias",
+            "subtitle": "Examinez et gérez les médias en file d'attente avant leur publication.",
+            "mediaMetaPrefix": "@",
+            "actions": ["Accepter", "Bloquer", "Supprimer"],
+            "finnhubRelay": {
+              "title": "Finnhub Relay",
+              "status": "Connecté",
+              "meta": "Clients : 14 • Symboles uniques : 37",
+              "button": "Demander un instantané"
+            },
+            "edgeFunctions": {
+              "title": "Edge Functions",
+              "status": "Prêt",
+              "functionName": "stockPanel_getMarketMovers",
+              "functionMode": "default",
+              "button": "Exécuter"
+            }
+          }
+        }
+      },
+      "auth-settings": {
+        "label": "Authentification — Paramètres",
+        "AuthSettingsCard3D": {
+          "sidebarTitle": "Paramètres",
+          "nav": ["Compte", "Sécurité", "Confidentialité", "Notifications", "Applications connectées"],
+          "accountSettings": {
+            "title": "Paramètres du compte",
+            "subtitle": "Gérez vos informations de compte et vos préférences",
+            "fields": {
+              "username": {
+                "label": "Nom d'utilisateur",
+                "value": "alpha_investor",
+                "updateButton": "Mettre à jour"
+              },
+              "email": {
+                "label": "Courriel",
+                "value": "alpha@equivox.com"
+              }
+            },
+            "signOutButton": "Se déconnecter",
+            "dangerZone": {
+              "title": "Zone de danger",
+              "deleteAccount": {
+                "title": "Supprimer le compte",
+                "description": "Supprimez définitivement votre compte et toutes les données associées. Cette action est irréversible.",
+                "button": "Supprimer le compte"
+              }
+            }
+          }
+        }
+      },
+      "proposals-teaser": {
+        "label": "Aperçu des propositions",
+        "ProposalsTeaserCardMini": {
+          "phases": ["Soutien", "Rédaction", "Signatures", "Soumis"],
+          "title": "Renforcer la diversité et la transparence du conseil",
+          "username": "@JohnDoe",
+          "timestamp": "il y a 2 jours",
+          "ticker": "$AAPL",
+          "supportCount": "12 / 50 partisans",
+          "progressPercent": "24%",
+          "supportTitle": "Soutenir cette proposition",
+          "supportButton": "Soutien",
+          "verifyHoldingsButton": "Vérifier les avoirs",
+          "shareButton": "Partager"
+        }
+      },
+      "discussions-teaser": {
+        "label": "Aperçu des discussions",
+        "DiscussionsTeaserCardMini": {
+          "title": "Devrions-nous prioriser les hausses de dividende ou les rachats d'actions?",
+          "username": "@investor",
+          "timestamp": "il y a 3 jours",
+          "likeCount": "24",
+          "replyCount": "8",
+          "shareButton": "Partager",
+          "startThreadButton": "Démarrer un fil",
+          "threads": [
+            {
+              "username": "@trader",
+              "timeAgo": "il y a 2 h"
+            },
+            {
+              "username": "@quant",
+              "timeAgo": "il y a 1 h"
+            },
+            {
+              "username": "@analyst",
+              "timeAgo": "il y a 5 h"
+            }
+          ]
+        }
+      },
+      "market-data-teaser": {
+        "label": "Aperçu des données de marché",
+        "MarketDataTeaserCardMini": {
+          "chartTitle": "Graphique des prix",
+          "timeframes": ["1D", "5D", "1M", "6M"],
+          "activeTimeframe": "1M"
+        }
+      },
+      "holdings-teaser": {
+        "label": "Aperçu du portefeuille",
+        "HoldingsTeaserCardMini": {
+          "title": "Sélectionnez votre institution",
+          "searchInput": "fidelity",
+          "institutions": [
+            {
+              "name": "Fidelity",
+              "subtitle": "Plusieurs disponibles"
+            },
+            {
+              "name": "Charles Schwab",
+              "subtitle": "www.schwab.com"
+            },
+            {
+              "name": "Interactive Brokers",
+              "subtitle": "www.interactivebrokers.com"
+            },
+            {
+              "name": "Robinhood",
+              "subtitle": "www.robinhood.com"
+            },
+            {
+              "name": "Wealthsimple",
+              "subtitle": "www.wealthsimple.com"
+            }
+          ]
+        }
+      }
+    },
+    "akuba": {
+      "homepage-featured": {
+        "label": "Page d'accueil — En vedette",
+        "mockData": {
+          "FEATURED_SELLERS": {
+            "items": [
+              {
+                "businessName": "Adwoa's Kitchen",
+                "market": "Toronto, ON",
+                "productCount": "24",
+                "rating": "4.8 (12)"
+              },
+              {
+                "businessName": "Kente & Co.",
+                "market": "Montreal, QC",
+                "productCount": "18",
+                "rating": "4.9 (8)"
+              },
+              {
+                "businessName": "Mama Fatou Spices",
+                "market": "Ottawa, ON",
+                "productCount": "31",
+                "rating": "5.0 (6)"
+              },
+              {
+                "businessName": "Baobab Beauty",
+                "market": "Calgary, AB",
+                "productCount": "15",
+                "rating": "4.7 (9)"
+              },
+              {
+                "businessName": "Savanna Home",
+                "market": "Vancouver, BC",
+                "productCount": "22",
+                "rating": "4.6 (11)"
+              }
+            ]
+          },
+          "FEATURED_PRODUCTS": {
+            "items": [
+              {
+                "title": "Baume de karité",
+                "price": "$18.00"
+              },
+              {
+                "title": "Mélange d'épices jollof",
+                "price": "$12.50"
+              },
+              {
+                "title": "Sac de marché tissé",
+                "price": "$34.00"
+              },
+              {
+                "title": "Mélange de thé à l'hibiscus",
+                "price": "$9.75"
+              },
+              {
+                "title": "Chemin de table kente",
+                "price": "$42.00"
+              },
+              {
+                "title": "Savon noir",
+                "price": "$8.00"
+              },
+              {
+                "title": "Huile de palme (1 L)",
+                "price": "$16.00"
+              },
+              {
+                "title": "Boucles d'oreilles perlées",
+                "price": "$22.00"
+              }
+            ]
+          }
+        },
+        "HomepageFeaturedSections": {
+          "FeaturedSellersSectionMock": {
+            "sectionTitle": "Vendeurs en vedette",
+            "sectionLink": "Tous les vendeurs"
+          },
+          "FeaturedProductsSectionMock": {
+            "sectionTitle": "Produits en vedette",
+            "sectionLink": "Tous les produits"
+          },
+          "MockSellerCard": {
+            "productCountSuffix": "+ produits",
+            "cta": "Visiter la boutique"
+          },
+          "MockProductCard": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "homepage-categories": {
+        "label": "Page d'accueil — Catégories",
+        "mockData": {
+          "CATEGORIES_PAGE_TITLE": "Catégories",
+          "MOCK_CATEGORIES": {
+            "items": [
+              {
+                "name": "Épicerie africaine",
+                "description": "Produits de base, grains et essentiels du garde-manger de tout le continent."
+              },
+              {
+                "name": "Épices et ingrédients",
+                "description": "Mélanges audacieux, piments et assaisonnements pour la cuisine quotidienne."
+              },
+              {
+                "name": "Plats préparés",
+                "description": "Plats prêts à savourer et favoris faits maison."
+              },
+              {
+                "name": "Arts et artisanat africains",
+                "description": "Décor fait main, textiles et pièces artisanales."
+              },
+              {
+                "name": "Beauté et bien-être",
+                "description": "Produits naturels pour la peau, les cheveux et le bien-être."
+              },
+              {
+                "name": "Mode et accessoires",
+                "description": "Vêtements, bijoux et accessoires à l'accent africain."
+              }
+            ]
+          }
+        },
+        "HomepageCategoriesSections": {
+          "CategoryBreadcrumbMock": {
+            "home": "Accueil",
+            "current": "Catégories"
+          },
+          "CategoriesPageMock": {
+            "pageTitle": "Catégories"
+          }
+        }
+      },
+      "search-products": {
+        "label": "Recherche — Produits",
+        "mockData": {
+          "SEARCH_QUERY": "shea butter",
+          "RESULT_COUNT": "24",
+          "FILTER_PILLS": ["Catégorie", "Prix", "Disponibilité", "Origine", "Marché"],
+          "SORT_LABEL": "Pertinence",
+          "ACTIVE_CHIP": "Beauté et bien-être",
+          "SEARCH_PRODUCTS": {
+            "items": [
+              {
+                "title": "Baume de karité",
+                "price": "$18.00"
+              },
+              {
+                "title": "Karité brut",
+                "price": "$14.50"
+              },
+              {
+                "title": "Crème corporelle de karité",
+                "price": "$22.00"
+              },
+              {
+                "title": "Baume à lèvres de karité",
+                "price": "$6.00"
+              },
+              {
+                "title": "Huile capillaire de karité",
+                "price": "$16.75"
+              },
+              {
+                "title": "Savon de karité",
+                "price": "$8.00"
+              },
+              {
+                "title": "Lotion pour les mains de karité",
+                "price": "$12.00"
+              },
+              {
+                "title": "Masque facial de karité",
+                "price": "$19.50"
+              }
+            ]
+          }
+        },
+        "SearchProductsSections": {
+          "SearchProductsPageMock": {
+            "pageTitlePrefix": "Résultats de recherche pour",
+            "pageTitleQuery": "shea butter",
+            "resultCountSuffix": "résultats"
+          }
+        },
+        "SearchMocks": {
+          "MockProductTile": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "search-sellers": {
+        "label": "Recherche — Vendeurs",
+        "mockData": {
+          "SEARCH_QUERY": "adwoa",
+          "RESULT_COUNT": "6",
+          "MARKET_FILTER_LABEL": "Marché",
+          "ACTIVE_CHIP": "Grand Toronto",
+          "SEARCH_SELLERS": {
+            "items": [
+              {
+                "businessName": "Adwoa's Kitchen",
+                "market": "Toronto, ON",
+                "productCount": "24",
+                "rating": "4.8 (12)"
+              },
+              {
+                "businessName": "Adwoa Naturals",
+                "market": "Mississauga, ON",
+                "productCount": "11",
+                "rating": "4.9 (5)"
+              },
+              {
+                "businessName": "Adwoa's Pantry",
+                "market": "Brampton, ON",
+                "productCount": "19",
+                "rating": "5.0 (3)"
+              },
+              {
+                "businessName": "Adwoa Home Goods",
+                "market": "Scarborough, ON",
+                "productCount": "8",
+                "rating": "4.6 (7)"
+              },
+              {
+                "businessName": "Adwoa's Market",
+                "market": "Markham, ON",
+                "productCount": "14",
+                "rating": "4.5 (4)"
+              },
+              {
+                "businessName": "Adwoa Essentials",
+                "market": "Oakville, ON",
+                "productCount": "9",
+                "rating": "4.8 (6)"
+              }
+            ]
+          }
+        },
+        "SearchSellersSections": {
+          "SearchSellersPageMock": {
+            "pageTitlePrefix": "Vendeurs correspondant à",
+            "pageTitleQuery": "adwoa",
+            "resultCountSuffix": "vendeurs"
+          }
+        },
+        "SearchMocks": {
+          "MockSellerTile": {
+            "productCountSuffix": "+ produits",
+            "cta": "Visiter la boutique"
+          }
+        }
+      },
+      "search-filters": {
+        "label": "Recherche — Filtres",
+        "mockData": {
+          "CATEGORIES": {
+            "items": [
+              {
+                "name": "Beauté et bien-être",
+                "selected": true
+              },
+              {
+                "name": "Aliments et garde-manger",
+                "selected": false
+              },
+              {
+                "name": "Maison et vie quotidienne",
+                "selected": false
+              },
+              {
+                "name": "Mode et accessoires",
+                "selected": false
+              }
+            ]
+          },
+          "AVAILABILITY": {
+            "items": [
+              {
+                "label": "Disponible",
+                "checked": true
+              },
+              {
+                "label": "Stock faible",
+                "checked": true
+              },
+              {
+                "label": "Temporairement indisponible",
+                "checked": true
+              }
+            ]
+          },
+          "SELECTED_ORIGIN": {
+            "name": "Ghana",
+            "flag": "🇬🇭"
+          },
+          "ORIGIN_OPTIONS": {
+            "items": [
+              {
+                "name": "Ghana",
+                "flag": "🇬🇭",
+                "selected": true
+              },
+              {
+                "name": "Nigeria",
+                "flag": "🇳🇬",
+                "selected": false
+              },
+              {
+                "name": "Senegal",
+                "flag": "🇸🇳",
+                "selected": false
+              },
+              {
+                "name": "Côte d'Ivoire",
+                "flag": "🇨🇮",
+                "selected": false
+              }
+            ]
+          },
+          "MARKETS": {
+            "items": [
+              {
+                "name": "Tous les marchés",
+                "selected": false
+              },
+              {
+                "name": "Grand Toronto",
+                "selected": true
+              },
+              {
+                "name": "Ottawa-Gatineau",
+                "selected": false
+              },
+              {
+                "name": "Montreal",
+                "selected": false
+              }
+            ]
+          },
+          "SORT_OPTIONS": {
+            "items": [
+              {
+                "label": "Pertinence",
+                "selected": true
+              },
+              {
+                "label": "Prix : croissant",
+                "selected": false
+              },
+              {
+                "label": "Prix : décroissant",
+                "selected": false
+              }
+            ]
+          }
+        },
+        "SearchFiltersSections": {
+          "SearchFiltersModalMock": {
+            "headerTitle": "Filtres",
+            "footerReset": "Réinitialiser",
+            "footerSave": "Enregistrer"
+          },
+          "CategoryPanel": {
+            "sectionTitle": "Catégorie"
+          },
+          "PricePanel": {
+            "sectionTitle": "Prix",
+            "minPriceLabel": "Prix min.",
+            "minPricePlaceholder": "0",
+            "maxPriceLabel": "Prix max.",
+            "maxPricePlaceholder": "0",
+            "pricingTypeLabel": "Type de tarification",
+            "fixedPrice": "Prix fixe",
+            "contactForPrice": "Contacter pour le prix"
+          },
+          "AvailabilityPanel": {
+            "sectionTitle": "Disponibilité"
+          },
+          "OriginPanel": {
+            "sectionTitle": "Origine",
+            "searchPlaceholder": "Rechercher un pays"
+          },
+          "MarketPanel": {
+            "sectionTitle": "Marché"
+          },
+          "SortPanel": {
+            "sectionTitle": "Tri"
+          }
+        }
+      },
+      "listings-product": {
+        "label": "Fiches — Page produit",
+        "mockData": {
+          "BREADCRUMB": ["Accueil", "Catégories", "Beauté et bien-être"],
+          "MOCK_PRODUCT": {
+            "title": "Baume de karité",
+            "price": "$18.00",
+            "currency": "CAD",
+            "category": "Beauté et bien-être",
+            "description": "Baume de karité brut et non raffiné, fabriqué artisanalement au Ghana. Fond au contact pour une hydratation profonde — idéal pour la peau sèche, les lèvres et les mains. Sans parfums ni conservateurs ajoutés.",
+            "origin": "Ghana",
+            "originFlag": "🇬🇭",
+            "size": "250g",
+            "availability": "Disponible",
+            "market": "Grand Toronto",
+            "seller": {
+              "name": "Adwoa Naturals",
+              "rating": "4.8",
+              "reviewCount": "24"
+            }
+          },
+          "MOCK_REVIEWS": {
+            "items": [
+              {
+                "name": "Sarah M.",
+                "date": "Jan 12, 2026",
+                "rating": "5",
+                "body": "J'adore ce baume — il pénètre rapidement et garde ma peau douce toute la journée. Je l'utilise sur mes mains chaque soir avant le coucher et je me réveille sans sécheresse, même en plein hiver. La texture est riche mais non grasse, et un peu suffit. Je vais certainement recommander et j'ai déjà recommandé ce produit à des amis qui cherchent quelque chose de naturel."
+              },
+              {
+                "name": "James O.",
+                "date": "Dec 28, 2025",
+                "rating": "5",
+                "body": "Qualité authentique et livraison rapide. La texture est parfaite — pas grasse du tout, ce qui était ma principale préoccupation. J'ai la peau sensible et ce produit est assez doux pour un usage quotidien sur mon visage et mes coudes. L'emballage a arrivé intact et le vendeur a inclus une note attentionnée. Je prévois déjà ma prochaine commande chez Adwoa Naturals."
+              },
+              {
+                "name": "Amara K.",
+                "date": "Nov 3, 2025",
+                "rating": "4",
+                "body": "Excellent produit d'un vendeur fiable. Pot légèrement plus petit que prévu, mais la qualité compense. Le parfum est très subtil et naturel, et il se superpose bien avec d'autres soins. Il a fallu environ une semaine d'utilisation régulière pour voir l'effet complet sur les zones sèches, mais les résultats en valent la peine."
+              }
+            ]
+          }
+        },
+        "ListingsProductPageSections": {
+          "ListingsProductPageMock": {
+            "contactButton": "Contacter le vendeur",
+            "reviewsSuffix": "avis",
+            "detailsTitle": "Détails",
+            "detailLabels": {
+              "category": "Catégorie",
+              "origin": "Origine",
+              "size": "Taille",
+              "availability": "Disponibilité",
+              "market": "Marché"
+            },
+            "aboutTitle": "À propos de ce produit",
+            "productDetailsTitle": "Détails du produit",
+            "sellerReviewsTitle": "Avis sur le vendeur",
+            "writeReviewButton": "Écrire un avis",
+            "readMore": "Lire la suite"
+          }
+        }
+      },
+      "listings-seller": {
+        "label": "Fiches — Boutique vendeur",
+        "mockData": {
+          "MOCK_SELLER": {
+            "businessName": "Adwoa Naturals",
+            "market": "Grand Toronto",
+            "rating": "4.8",
+            "reviewCount": "24",
+            "productCount": "24",
+            "description": "Adwoa Naturals propose des produits de soins et de bien-être ghanéens authentiques dans le Grand Toronto. Chaque article est sourcé directement auprès de producteurs fiables et fabriqué artisanalement en petites séries. Nous privilégions les ingrédients non raffinés, les emballages durables et des partenariats équitables avec les artisans d'origine.",
+            "contactMethods": [
+              {
+                "label": "Courriel",
+                "value": "hello@adwoanaturals.com",
+                "isPrimary": true
+              },
+              {
+                "label": "Téléphone",
+                "value": "+1 (416) 555-0142",
+                "isPrimary": false
+              }
+            ]
+          },
+          "FILTER_PILLS": ["Catégorie", "Prix", "Disponibilité", "Origine", "Marché"],
+          "SORT_LABEL": "Pertinence",
+          "MOCK_PRODUCTS": {
+            "items": [
+              {
+                "title": "Baume de karité",
+                "price": "$18.00"
+              },
+              {
+                "title": "Karité brut",
+                "price": "$14.50"
+              },
+              {
+                "title": "Crème corporelle de karité",
+                "price": "$22.00"
+              },
+              {
+                "title": "Baume à lèvres de karité",
+                "price": "$6.00"
+              },
+              {
+                "title": "Huile capillaire de karité",
+                "price": "$16.75"
+              },
+              {
+                "title": "Savon de karité",
+                "price": "$8.00"
+              },
+              {
+                "title": "Savon noir",
+                "price": "$9.50"
+              },
+              {
+                "title": "Huile de moringa",
+                "price": "$19.00"
+              }
+            ]
+          },
+          "MOCK_REVIEWS": {
+            "items": [
+              {
+                "name": "Sarah M.",
+                "date": "Jan 12, 2026",
+                "rating": "5",
+                "body": "J'adore magasiner ici — le baume de karité pénètre rapidement et garde ma peau douce toute la journée. Je l'utilise sur mes mains chaque soir avant le coucher et je me réveille sans sécheresse, même en plein hiver. Livraison rapide et emballage soigné à chaque fois."
+              },
+              {
+                "name": "James O.",
+                "date": "Dec 28, 2025",
+                "rating": "5",
+                "body": "Qualité authentique et excellente communication de la part d'Adwoa. La texture de tout ce que j'ai essayé est parfaite — pas grasse du tout, ce qui était ma principale préoccupation. J'ai la peau sensible et ces produits sont assez doux pour un usage quotidien."
+              },
+              {
+                "name": "Amara K.",
+                "date": "Nov 3, 2025",
+                "rating": "4",
+                "body": "Excellente boutique d'un vendeur fiable. Pots légèrement plus petits que prévu pour un article, mais la qualité compense. Le parfum est très subtil et naturel, et tout se superpose bien avec d'autres soins."
+              }
+            ]
+          }
+        },
+        "ListingsSellerPageSections": {
+          "ListingsSellerPageMock": {
+            "reviewsSuffix": "avis",
+            "readMore": "Lire la suite",
+            "primaryBadge": "Principal",
+            "sellerReviewsTitle": "Avis sur le vendeur",
+            "writeReviewButton": "Écrire un avis",
+            "productsTitle": "Produits",
+            "listingsCountSuffix": "fiches"
+          }
+        },
+        "SearchMocks": {
+          "MockProductTile": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "listings-favorites": {
+        "label": "Fiches — Mes favoris",
+        "mockData": {
+          "FILTER_PILLS": ["Catégorie", "Prix", "Disponibilité", "Origine", "Marché"],
+          "SORT_LABEL": "Tri",
+          "ACTIVE_CHIP": "Beauté et bien-être",
+          "PRODUCT_COUNT": "12",
+          "FAVORITE_PRODUCTS": {
+            "items": [
+              {
+                "title": "Baume de karité",
+                "price": "$18.00"
+              },
+              {
+                "title": "Karité brut",
+                "price": "$14.50"
+              },
+              {
+                "title": "Crème corporelle de karité",
+                "price": "$22.00"
+              },
+              {
+                "title": "Baume à lèvres de karité",
+                "price": "$6.00"
+              },
+              {
+                "title": "Huile capillaire de karité",
+                "price": "$16.75"
+              },
+              {
+                "title": "Savon de karité",
+                "price": "$8.00"
+              },
+              {
+                "title": "Lotion pour les mains de karité",
+                "price": "$12.00"
+              },
+              {
+                "title": "Masque facial de karité",
+                "price": "$19.50"
+              }
+            ]
+          }
+        },
+        "ListingsFavoritesPageSections": {
+          "ListingsFavoritesPageMock": {
+            "pageTitle": "Mes favoris",
+            "listingTitle": "Produits sauvegardés",
+            "productCountSuffix": "produits"
+          }
+        },
+        "SearchMocks": {
+          "MockProductTile": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "seller-application-form": {
+        "label": "Demande vendeur — Formulaire",
+        "mockData": {
+          "FORM_META": {
+            "title": "Devenir vendeur",
+            "tagline": "Rejoignez Akuba et touchez des acheteurs partout au Canada."
+          },
+          "STEPS": {
+            "items": [
+              {
+                "label": "Informations personnelles",
+                "fields": [
+                  {
+                    "label": "Nom complet",
+                    "value": "Adwoa Mensah"
+                  },
+                  {
+                    "label": "Nom de l'entreprise",
+                    "value": "Adwoa Naturals"
+                  },
+                  {
+                    "label": "Numéro de téléphone",
+                    "value": "+1 416 555 0142"
+                  },
+                  {
+                    "label": "Adresse courriel",
+                    "value": "hello@adwoanaturals.com"
+                  },
+                  {
+                    "label": "Ville",
+                    "value": "Toronto"
+                  },
+                  {
+                    "label": "Province",
+                    "value": "Ontario"
+                  },
+                  {
+                    "label": "Langue préférée",
+                    "value": "Anglais",
+                    "options": ["Anglais", "Français"]
+                  }
+                ]
+              },
+              {
+                "label": "Informations sur l'entreprise",
+                "fields": [
+                  {
+                    "label": "Quels produits ou services vendez-vous?",
+                    "value": "Baumes de karité, crèmes pour le corps et soins naturels faits main."
+                  },
+                  {
+                    "label": "Quelle catégorie décrit le mieux votre entreprise?",
+                    "value": "Beauté et bien-être"
+                  },
+                  {
+                    "label": "Votre entreprise est…",
+                    "value": "Entreprise à domicile"
+                  },
+                  {
+                    "label": "Depuis combien de temps êtes-vous en activité?",
+                    "value": "2 ans"
+                  }
+                ]
+              },
+              {
+                "label": "Documents",
+                "fields": [
+                  {
+                    "label": "Photo de profil ou logo",
+                    "optional": true
+                  },
+                  {
+                    "label": "Images d'exemple de produits"
+                  },
+                  {
+                    "label": "Médias sociaux ou site Web",
+                    "value": "instagram.com/adwoanaturals",
+                    "optional": true
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "SellerApplicationFormSections": {
+          "ApplyProgress": {
+            "stepPrefix": "Étape",
+            "stepConnector": "sur"
+          },
+          "MockField": {
+            "optional": "(optionnel)",
+            "required": "*"
+          },
+          "StepOne": {
+            "provincePlaceholder": "Sélectionnez une province"
+          },
+          "StepTwo": {
+            "businessTypeOptions": ["Magasin physique", "Entreprise à domicile", "En ligne seulement"],
+            "categoryPlaceholder": "Sélectionnez une catégorie",
+            "productsPlaceholder": "Décrivez ce que vous vendez…"
+          },
+          "StepThree": {
+            "profilePhotoLabel": "Photo de profil ou logo",
+            "optional": "(optionnel)",
+            "photoAdded": "Photo ajoutée",
+            "uploadHint": "Glisser-déposer ou téléverser",
+            "sampleImagesLabel": "Images d'exemple de produits",
+            "required": "*",
+            "addTile": "+",
+            "socialPlaceholder": "https://instagram.com/yourshop"
+          },
+          "SellerApplicationFormMock": {
+            "back": "Retour",
+            "continue": "Continuer",
+            "submitApplication": "Soumettre la demande"
+          }
+        }
+      },
+      "seller-application-review": {
+        "label": "Demande vendeur — Examen",
+        "mockData": {
+          "FILTER_TABS": ["En attente", "Approuvé", "Refusé", "Tous"],
+          "MOCK_APPLICATIONS": {
+            "items": [
+              {
+                "businessName": "Adwoa Naturals",
+                "fullName": "Adwoa Mensah",
+                "city": "Toronto",
+                "province": "ON",
+                "date": "Jan 12"
+              },
+              {
+                "businessName": "Kente & Co.",
+                "fullName": "Kwame Asante",
+                "city": "Ottawa",
+                "province": "ON",
+                "date": "Jan 10"
+              },
+              {
+                "businessName": "Maple Roots Apothecary",
+                "fullName": "Sarah Chen",
+                "city": "Vancouver",
+                "province": "BC",
+                "date": "Jan 8"
+              },
+              {
+                "businessName": "Baobab Crafts",
+                "fullName": "Amara Diallo",
+                "city": "Montreal",
+                "province": "QC",
+                "date": "Jan 5"
+              }
+            ]
+          },
+          "MOCK_DETAIL": {
+            "businessName": "Adwoa Naturals",
+            "fullName": "Adwoa Mensah",
+            "status": "En cours d'examen",
+            "city": "Toronto",
+            "province": "Ontario",
+            "appliedDate": "January 12, 2026",
+            "email": "hello@adwoanaturals.com",
+            "phone": "+1 416 555 0142",
+            "website": "instagram.com/adwoanaturals",
+            "market": "Grand Toronto",
+            "businessType": "Entreprise à domicile",
+            "operatingDuration": "2 ans",
+            "productsOrServices": "Baumes de karité, crèmes pour le corps et soins naturels faits main.",
+            "productDescription": "Soins en petites séries à base de karité non raffiné provenant du Ghana.",
+            "productSources": ["Fait maison", "Importé", "Sourcé localement"],
+            "foodSafety": "Oui",
+            "photosAuthentic": "Oui"
+          }
+        },
+        "SellerApplicationReviewSections": {
+          "ApplicationListSidebar": {
+            "sidebarTitle": "Demandes",
+            "sidebarCount": "4 demandes",
+            "searchPlaceholder": "Rechercher des demandes…"
+          },
+          "ApplicationDetailMock": {
+            "contactSectionTitle": "Contact",
+            "contactLabels": {
+              "email": "Adresse courriel",
+              "phone": "Numéro de téléphone",
+              "website": "Médias sociaux ou site Web"
+            },
+            "marketSectionTitle": "Attribution de marché",
+            "marketSectionHint": "Attribuez ce vendeur à une zone de service. Les produits héritent du marché du vendeur.",
+            "marketLabel": "Marché",
+            "marketCurrentPrefix": "Actuel :",
+            "businessSectionTitle": "Entreprise",
+            "applicationSectionTitle": "Demande",
+            "describeProductsLabel": "Décrivez vos produits",
+            "productSourcesLabel": "D'où proviennent vos produits?",
+            "complianceSectionTitle": "Conformité",
+            "foodSafetyLabel": "Conformité en sécurité alimentaire",
+            "photosAuthenticLabel": "Photos authentiques et propriétaires",
+            "sampleImagesTitle": "Images d'exemple de produits",
+            "reviewDecisionTitle": "Décision d'examen",
+            "noteLabel": "Note à l'applicant (optionnel)",
+            "notePlaceholder": "Laisser une note à l'applicant expliquant votre décision…",
+            "suspend": "Suspendre",
+            "reject": "Refuser",
+            "approve": "Approuver"
+          }
+        }
+      },
+      "seller-application-status": {
+        "label": "Demande vendeur — Statut",
+        "mockData": {
+          "MOCK_APPLICATION": {
+            "title": "Demande",
+            "description": "Suivez le statut de votre demande vendeur.",
+            "statusLabel": "En attente d'approbation",
+            "pendingTitle": "En attente d'approbation",
+            "pendingBody": "Votre demande est en cours d'examen. Nous vous informerons une fois qu'une décision aura été prise.",
+            "businessName": "Adwoa Naturals",
+            "fullName": "Adwoa Mensah",
+            "city": "Toronto",
+            "province": "Ontario",
+            "submittedDate": "January 12, 2026",
+            "businessType": "Entreprise à domicile",
+            "operatingDuration": "2 ans",
+            "productsOrServices": "Baumes de karité, crèmes pour le corps et soins naturels faits main.",
+            "productDescription": "Soins en petites séries à base de karité non raffiné provenant du Ghana.",
+            "productSources": ["Fait maison", "Importé", "Sourcé localement"]
+          }
+        },
+        "SellerApplicationStatusSections": {
+          "SellerApplicationStatusMock": {
+            "submittedPrefix": "Soumis",
+            "businessTypeLabel": "Votre entreprise est…",
+            "operatingDurationLabel": "Depuis combien de temps êtes-vous en activité?",
+            "productsLabel": "Quels produits ou services vendez-vous?",
+            "describeProductsLabel": "Décrivez vos produits",
+            "productSourcesLabel": "D'où proviennent vos produits?"
+          }
+        }
+      },
+      "seller-dashboard-profile": {
+        "label": "Tableau de bord vendeur — Profil",
+        "mockData": {
+          "MOCK_SIDEBAR": {
+            "dashboardLabel": "Tableau de bord vendeur",
+            "businessName": "Adwoa Naturals",
+            "statusLabel": "En attente d'approbation",
+            "navItems": [
+              {
+                "label": "Profil",
+                "active": true
+              },
+              {
+                "label": "Produits",
+                "active": false
+              },
+              {
+                "label": "Demande",
+                "active": false
+              }
+            ]
+          },
+          "MOCK_PROFILE": {
+            "title": "Profil vendeur",
+            "description": "Gérez votre profil vendeur public.",
+            "businessName": "Adwoa Naturals",
+            "descriptionText": "Baumes de karité, crèmes pour le corps et soins naturels faits main, en petites séries.",
+            "market": "Grand Toronto",
+            "pendingTitle": "En attente d'approbation",
+            "pendingBody": "Votre compte vendeur est en cours d'examen. Votre profil et vos produits seront visibles pour les acheteurs une fois approuvés.",
+            "viewApplicationStatus": "Voir le statut de la demande"
+          },
+          "MOCK_CONTACTS": {
+            "items": [
+              {
+                "type": "Courriel",
+                "value": "hello@adwoanaturals.com",
+                "isPrimary": true
+              },
+              {
+                "type": "Téléphone",
+                "value": "+1 416 555 0142",
+                "isPrimary": false
+              },
+              {
+                "type": "Instagram",
+                "value": "@adwoanaturals",
+                "isPrimary": false
+              }
+            ]
+          }
+        },
+        "SellerDashboardProfileSections": {
+          "SellerDashboardProfileMock": {
+            "share": "Partager",
+            "viewLivePage": "Voir la page en ligne",
+            "sellerBannerTitle": "Bannière vendeur",
+            "bannerHint": "JPG, PNG ou WEBP. Format paysage large recommandé.",
+            "changeLogo": "Changer le logo",
+            "removeBanner": "Retirer la bannière",
+            "changeBanner": "Changer la bannière",
+            "businessNameLabel": "Nom de l'entreprise",
+            "descriptionLabel": "Description",
+            "optional": "(optionnel)",
+            "marketLabel": "Marché",
+            "saveChanges": "Enregistrer les modifications",
+            "contactsTitle": "Méthodes de contact",
+            "contactsDescription": "Comment les acheteurs peuvent vous joindre en dehors de la plateforme.",
+            "addMethod": "Ajouter une méthode",
+            "primaryBadge": "Principal",
+            "setPrimary": "Définir comme principal"
+          }
+        }
+      },
+      "seller-dashboard-products": {
+        "label": "Tableau de bord vendeur — Créateur de fiches",
+        "mockData": {
+          "BUILDER_META": {
+            "title": "Nouvelle fiche",
+            "subtitle": "Ajoutez un produit à votre boutique. Les acheteurs pourront le découvrir et vous contacter."
+          },
+          "MOCK_PRODUCTS": {
+            "items": [
+              {
+                "title": "Karité brut",
+                "category": "Beauté et bien-être",
+                "price": "14.50",
+                "status": "Visible"
+              },
+              {
+                "title": "Crème corporelle",
+                "category": "Beauté et bien-être",
+                "price": "22.00",
+                "status": "Visible"
+              },
+              {
+                "title": "Savon noir africain",
+                "category": "Bain et corps",
+                "price": "9.50",
+                "status": "Visible"
+              },
+              {
+                "title": "Baume à lèvres de karité",
+                "category": "Beauté et bien-être",
+                "price": "6.00",
+                "status": "Visible"
+              }
+            ]
+          },
+          "LISTING_COUNT": "4 fiches",
+          "FORM_FIELDS": {
+            "items": [
+              {
+                "label": "Titre",
+                "value": "Baume de karité"
+              },
+              {
+                "label": "Catégorie",
+                "value": "Beauté et bien-être"
+              },
+              {
+                "label": "Prix (CAD)",
+                "value": "18.00"
+              },
+              {
+                "label": "Description",
+                "value": "Baume de karité brut et non raffiné, fabriqué artisanalement en petites séries. Fond au contact pour une hydratation profonde."
+              },
+              {
+                "label": "Pays d'origine",
+                "value": "Ghana"
+              },
+              {
+                "label": "Taille",
+                "value": "250g"
+              }
+            ]
+          },
+          "AVAILABILITY_OPTIONS": {
+            "items": [
+              {
+                "label": "Disponible",
+                "description": "Prêt à acheter"
+              },
+              {
+                "label": "Stock faible",
+                "description": "Quantité limitée"
+              },
+              {
+                "label": "Temporairement indisponible",
+                "description": "Non disponible pour le moment"
+              }
+            ]
+          }
+        },
+        "SellerDashboardProductsSections": {
+          "ProductListPanelMock": {
+            "listTitle": "Produits",
+            "addButton": "Nouveau",
+            "searchPlaceholder": "Rechercher des produits…",
+            "visibleStatus": "Visible"
+          },
+          "ProductBuilderForm": {
+            "productInfoTitle": "Informations produit",
+            "titleLabel": "Titre",
+            "titlePlaceholder": "ex. hydratant de karité fait main",
+            "categoryLabel": "Catégorie",
+            "categoryPlaceholder": "Sélectionnez une catégorie",
+            "pricingTitle": "Tarification",
+            "fixedPriceLabel": "Prix fixe",
+            "fixedPriceDesc": "Définir un prix affiché en CAD",
+            "contactForPriceLabel": "Contacter pour le prix",
+            "contactForPriceDesc": "Les acheteurs vous contactent pour confirmer",
+            "priceLabel": "Prix (CAD)",
+            "pricePlaceholder": "0.00",
+            "detailsTitle": "Détails",
+            "detailsHint": "Donnez plus de contexte sur votre produit aux acheteurs.",
+            "descriptionLabel": "Description",
+            "descriptionPlaceholder": "Décrivez votre produit — ce qu'il est, comment il est fabriqué…",
+            "optional": "(optionnel)",
+            "originLabel": "Pays d'origine",
+            "originPlaceholder": "Rechercher un pays",
+            "sizeLabel": "Taille",
+            "sizePlaceholder": "ex. 500 g, taille unique, grand",
+            "availabilityLabel": "Disponibilité",
+            "imagesTitle": "Images",
+            "imagesHint": "Ajoutez des photos de votre produit. Utilisez l'étoile pour choisir l'image affichée dans les fiches.",
+            "primaryBadge": "Principal",
+            "imageDropLabel": "Glissez-déposez ou cliquez pour ajouter des photos",
+            "visibilityTitle": "Publier publiquement",
+            "visibilityOn": "Cette fiche sera visible une fois votre compte approuvé.",
+            "visibilityOff": "Cette fiche sera sauvegardée mais masquée aux acheteurs."
+          },
+          "ProductBuilderPanelMock": {
+            "cancel": "Annuler",
+            "createListing": "Créer la fiche"
+          }
+        }
+      },
+      "seller-dashboard-images": {
+        "label": "Tableau de bord vendeur — Pipeline d'images",
+        "mockData": {
+          "COPY": {
+            "title": "Images",
+            "hint": "Ajoutez des photos de votre produit. Utilisez l'étoile pour choisir l'image affichée dans les fiches et en premier dans la galerie.",
+            "addMore": "Ajouter plus",
+            "primary": "Principal"
+          }
+        },
+        "SellerDashboardImagesSections": {
+          "ProductImagesManagerMock": {}
+        }
+      },
+      "admin-storefront": {
+        "label": "Administration — Vitrine",
+        "mockData": {
+          "STOREFRONT_SIDEBAR": {
+            "title": "Vitrine",
+            "description": "Gérez les catégories et le contenu en vedette de la page d'accueil"
+          },
+          "STOREFRONT_VIEWS": {
+            "items": [
+              {
+                "label": "Ordre des catégories"
+              },
+              {
+                "label": "Ordre de l'en-tête"
+              },
+              {
+                "label": "Produits en vedette"
+              },
+              {
+                "label": "Vendeurs en vedette"
+              },
+              {
+                "label": "Statistiques"
+              },
+              {
+                "label": "Indicateurs de confiance"
+              },
+              {
+                "label": "Pourquoi choisir Akuba"
+              }
+            ]
+          },
+          "MOCK_CATEGORIES": {
+            "items": [
+              {
+                "name": "Beauté et bien-être",
+                "slug": "beauty-wellness"
+              },
+              {
+                "name": "Aliments et boissons",
+                "slug": "food-drink"
+              },
+              {
+                "name": "Mode",
+                "slug": "fashion"
+              }
+            ]
+          },
+          "MOCK_HEADER_HIDDEN": {
+            "items": [
+              {
+                "name": "Maison et vie quotidienne"
+              }
+            ]
+          },
+          "MOCK_FEATURED_PRODUCTS": {
+            "items": [
+              {
+                "title": "Baume de karité",
+                "meta": "Amara's Pantry · Beauty & Wellness"
+              },
+              {
+                "title": "Karité brut",
+                "meta": "Amara's Pantry · Beauty & Wellness"
+              }
+            ]
+          },
+          "MOCK_FEATURED_SELLERS": {
+            "items": [
+              {
+                "name": "Amara's Pantry",
+                "location": "Toronto, ON",
+                "status": "Approuvé",
+                "products": "12"
+              },
+              {
+                "name": "Kente Collective",
+                "location": "Montreal, QC",
+                "status": "Approuvé",
+                "products": "8"
+              }
+            ]
+          },
+          "MOCK_STATS": {
+            "title": "Statistiques de la page d'accueil",
+            "description": "Nombre de vendeurs et de produits dans la barre de statistiques de la page d'accueil.",
+            "vendorCount": "48",
+            "productCount": "1200"
+          },
+          "MOCK_TRUST_INDICATORS": {
+            "title": "Indicateurs de confiance du héros",
+            "description": "Indicateurs de confiance sous les boutons de la section héros.",
+            "items": [
+              {
+                "label": "Vendeurs vérifiés",
+                "on": true
+              },
+              {
+                "label": "Cueillette locale",
+                "on": true
+              },
+              {
+                "label": "Livraison disponible",
+                "on": false
+              },
+              {
+                "label": "Paiement sécurisé",
+                "on": false
+              }
+            ]
+          },
+          "MOCK_WHY_CHOOSE": {
+            "title": "Éléments Pourquoi choisir Akuba",
+            "description": "Éléments de la section Pourquoi choisir Akuba sur la page d'accueil.",
+            "items": [
+              {
+                "label": "Soutenir les entreprises africaines",
+                "on": true
+              },
+              {
+                "label": "Produits authentiques et de qualité",
+                "on": true
+              },
+              {
+                "label": "Lien direct avec les vendeurs",
+                "on": true
+              },
+              {
+                "label": "Options de cueillette et livraison",
+                "on": true
+              }
+            ]
+          },
+          "VIEW_COPY": {
+            "categoryOrder": {
+              "title": "Ordre des catégories",
+              "description": "Contrôle l'ordre de la grille de la page d'accueil, des pages de navigation et du menu mobile.",
+              "count": "8 catégories"
+            },
+            "headerOrder": {
+              "title": "Ordre de l'en-tête",
+              "description": "Choisissez les catégories affichées dans la barre d'en-tête de bureau.",
+              "shownTitle": "Affiché dans l'en-tête",
+              "shownHint": "Ces catégories apparaissent dans la barre de navigation d'en-tête de bureau.",
+              "hiddenTitle": "Non affiché dans l'en-tête"
+            },
+            "featuredProducts": {
+              "title": "Produits en vedette",
+              "description": "Produits affichés dans la section en vedette de la page d'accueil.",
+              "add": "Ajouter"
+            },
+            "featuredSellers": {
+              "title": "Vendeurs en vedette",
+              "description": "Vendeurs affichés dans la section en vedette de la page d'accueil.",
+              "add": "Ajouter"
+            }
+          }
+        },
+        "AdminDashboardStorefrontSections": {
+          "CardFooter": {
+            "reset": "Réinitialiser",
+            "saveChanges": "Enregistrer les modifications",
+            "save": "Enregistrer"
+          },
+          "HeaderOrderPanel": {
+            "addToHeader": "Ajouter"
+          },
+          "FeaturedSellersPanel": {
+            "productsSuffix": "produits"
+          },
+          "StatsPanel": {
+            "vendorCountLabel": "Nombre de vendeurs",
+            "productCountLabel": "Nombre de produits"
+          }
+        }
+      },
+      "admin-categories": {
+        "label": "Administration — Catégories",
+        "mockData": {
+          "BUILDER_META": {
+            "title": "Nouvelle catégorie",
+            "subtitle": "Ajoutez une catégorie de place de marché avec noms, descriptions bilingues et identifiant URL. L'image de couverture est téléversée lors de l'enregistrement."
+          },
+          "MOCK_CATEGORIES": {
+            "items": [
+              {
+                "name": "Aliments et boissons",
+                "slug": "food-beverages",
+                "isActive": true,
+                "productCount": "42"
+              },
+              {
+                "name": "Beauté et bien-être",
+                "slug": "beauty-wellness",
+                "isActive": true,
+                "productCount": "28"
+              },
+              {
+                "name": "Maison et vie quotidienne",
+                "slug": "home-living",
+                "isActive": true,
+                "productCount": "15"
+              },
+              {
+                "name": "Mode",
+                "slug": "fashion",
+                "isActive": false,
+                "productCount": "8"
+              },
+              {
+                "name": "Arts et artisanat",
+                "slug": "arts-crafts",
+                "isActive": true,
+                "productCount": "11"
+              }
+            ]
+          },
+          "LISTING_COUNT": "5 catégories",
+          "FORM_FIELDS": {
+            "items": [
+              {
+                "label": "Nom (anglais)",
+                "value": "Specialty Teas"
+              },
+              {
+                "label": "Nom (français)",
+                "value": "Thés spécialisés"
+              },
+              {
+                "label": "Description (anglais)",
+                "value": "Thés en vrac premium et infusions herbales provenant de toute l'Afrique."
+              },
+              {
+                "label": "Description (français)",
+                "value": "Thés en vrac premium et infusions herbales provenant de toute l'Afrique."
+              },
+              {
+                "label": "Identifiant",
+                "value": "specialty-teas"
+              },
+              {
+                "title": "Visibilité",
+                "hintOn": "Visible pour les acheteurs et disponible pour les nouveaux produits.",
+                "hintOff": "Masqué aux acheteurs. Les produits existants restent liés à cette catégorie."
+              }
+            ]
+          }
+        },
+        "AdminDashboardCategoriesSections": {
+          "CategoryListPanelMock": {
+            "listTitle": "Catégories",
+            "addButton": "Nouveau",
+            "searchPlaceholder": "Rechercher des catégories…",
+            "activeStatus": "Actif",
+            "inactiveStatus": "Inactif",
+            "productsSuffix": "produits"
+          },
+          "CategoryBuilderForm": {
+            "coverImageTitle": "Image de couverture",
+            "coverImageHint": "Affiché sur la grille de catégories de la page d'accueil. Format 4:3 recommandé.",
+            "coverDropLabel": "Glisser-déposer ou cliquer pour téléverser",
+            "namesTitle": "Noms",
+            "nameEnLabel": "Nom (anglais)",
+            "nameEnPlaceholder": "ex. Aliments et boissons",
+            "nameFrLabel": "Nom (français)",
+            "nameFrPlaceholder": "ex. Aliments et boissons",
+            "descriptionsTitle": "Descriptions",
+            "descriptionEnLabel": "Description (anglais)",
+            "descriptionEnPlaceholder": "ex. Produits de base, collations, boissons et plus",
+            "descriptionFrLabel": "Description (français)",
+            "descriptionFrPlaceholder": "ex. Produits de base, collations, boissons et plus encore",
+            "urlTitle": "URL",
+            "slugLabel": "Identifiant",
+            "slugPlaceholder": "ex. aliments-boissons",
+            "slugHint": "Lettres minuscules, chiffres et tirets seulement",
+            "visibilityTitle": "Visibilité",
+            "optional": "(optionnel)",
+            "required": "*"
+          },
+          "CategoryBuilderPanelMock": {
+            "cancel": "Annuler",
+            "create": "Créer"
+          }
+        }
+      },
+      "admin-markets": {
+        "label": "Administration — Marchés",
+        "mockData": {
+          "BUILDER_META": {
+            "title": "Nouveau marché",
+            "subtitle": "Ajoutez une zone de service avec noms bilingues et identifiant URL."
+          },
+          "MOCK_MARKETS": {
+            "items": [
+              {
+                "name": "Ottawa–Gatineau",
+                "slug": "ottawa-gatineau",
+                "isActive": true,
+                "isDefault": true,
+                "sellerCount": "24"
+              },
+              {
+                "name": "Toronto GTA",
+                "slug": "toronto-gta",
+                "isActive": true,
+                "isDefault": false,
+                "sellerCount": "56"
+              },
+              {
+                "name": "Montreal",
+                "slug": "montreal",
+                "isActive": true,
+                "isDefault": false,
+                "sellerCount": "38"
+              },
+              {
+                "name": "Vancouver",
+                "slug": "vancouver",
+                "isActive": false,
+                "isDefault": false,
+                "sellerCount": "12"
+              }
+            ]
+          },
+          "LISTING_COUNT": "4 marchés",
+          "FORM_FIELDS": {
+            "items": [
+              {
+                "label": "Nom (anglais)",
+                "value": "Calgary"
+              },
+              {
+                "label": "Nom (français)",
+                "value": "Calgary"
+              },
+              {
+                "label": "Identifiant",
+                "value": "calgary"
+              },
+              {
+                "label": "Libellé de région",
+                "value": "AB"
+              },
+              {
+                "title": "Visibilité",
+                "hintOn": "Disponible dans le sélecteur de marché public.",
+                "hintOff": "Masqué du sélecteur de marché public."
+              },
+              {
+                "title": "Marché par défaut",
+                "hintOn": "Utilisé lorsqu'aucun marché est sélectionné ou que le choix sauvegardé est invalide.",
+                "hintOff": "Utilisé lorsqu'aucun marché est sélectionné ou que le choix sauvegardé est invalide."
+              }
+            ]
+          }
+        },
+        "AdminDashboardMarketsSections": {
+          "MarketListPanelMock": {
+            "listTitle": "Marchés",
+            "addButton": "Nouveau",
+            "searchPlaceholder": "Rechercher des marchés…",
+            "activeStatus": "Actif",
+            "inactiveStatus": "Inactif",
+            "defaultLabel": "Par défaut",
+            "sellersSuffix": "vendeurs"
+          },
+          "MarketBuilderForm": {
+            "namesTitle": "Noms",
+            "nameEnLabel": "Nom (anglais)",
+            "nameEnPlaceholder": "ex. Ottawa–Gatineau",
+            "nameFrLabel": "Nom (français)",
+            "nameFrPlaceholder": "ex. Ottawa–Gatineau",
+            "detailsTitle": "Détails",
+            "slugLabel": "Identifiant",
+            "slugPlaceholder": "ex. ottawa-gatineau",
+            "slugHint": "Lettres minuscules, chiffres et tirets seulement",
+            "regionLabel": "Libellé de région",
+            "regionPlaceholder": "e.g. ON/QC",
+            "regionHint": "Facultatif, ex. ON/QC, Ontario, GTA",
+            "visibilityTitle": "Visibilité",
+            "visibilityOn": "Disponible dans le sélecteur de marché public.",
+            "visibilityOff": "Masqué du sélecteur de marché public.",
+            "defaultMarketTitle": "Marché par défaut",
+            "defaultMarketHint": "Utilisé lorsqu'aucun marché est sélectionné ou que le choix sauvegardé est invalide.",
+            "optional": "(optionnel)",
+            "required": "*"
+          },
+          "MarketBuilderPanelMock": {
+            "cancel": "Annuler",
+            "create": "Créer"
+          }
+        }
+      },
+      "moderation-report": {
+        "label": "Modération — Réception de signalements",
+        "mockData": {
+          "REPORT_COPY": {
+            "heading": "Signaler la fiche",
+            "description": "Dites-nous ce qui ne va pas. Les signalements sont examinés par notre équipe.",
+            "reason": "Raison",
+            "selectedReason": "Trompeur ou inexact",
+            "detailsOptional": "Détails (optionnel)",
+            "details": "Les photos de la fiche ne correspondent pas à l'article réel.",
+            "submitReport": "Soumettre le signalement"
+          }
+        },
+        "ModerationReportSections": {
+          "ReportModalMock": {}
+        }
+      },
+      "moderation-inbox": {
+        "label": "Modération — Boîte de réception",
+        "mockData": {
+          "COPY": {
+            "title": "Modération",
+            "listingCount": "4 signalements",
+            "searchPlaceholder": "Rechercher des signalements…",
+            "decision": "Décision",
+            "dismiss": "Ignorer",
+            "resolve": "Résoudre",
+            "hideProduct": "Masquer le produit",
+            "viewListing": "Voir la fiche",
+            "sections": {
+              "report": "Signalement",
+              "target": "Cible",
+              "reason": "Raison",
+              "comment": "Commentaire",
+              "seller": "Vendeur",
+              "category": "Catégorie",
+              "price": "Prix",
+              "currentState": "État actuel"
+            },
+            "status": {
+              "pending": "En attente"
+            }
+          },
+          "FILTER_TABS": {
+            "items": [
+              {
+                "label": "En attente",
+                "active": true
+              },
+              {
+                "label": "Résolu",
+                "active": false
+              },
+              {
+                "label": "Ignoré",
+                "active": false
+              },
+              {
+                "label": "Tous",
+                "active": false
+              }
+            ]
+          },
+          "MOCK_REPORTS": {
+            "items": [
+              {
+                "title": "Handwoven Basket Set",
+                "reason": "Trompeur ou inexact",
+                "reporter": "Alex M.",
+                "date": "Aug 3",
+                "targetState": "Public"
+              },
+              {
+                "title": "Maple Grove Pottery",
+                "reason": "Problème de contact ou de comportement du vendeur",
+                "reporter": "Anonymous",
+                "date": "Aug 2",
+                "targetState": "Approuvé"
+              },
+              {
+                "title": "Avis sur Cedar & Stone",
+                "reason": "Offensant ou abusif",
+                "reporter": "Jordan K.",
+                "date": "Aug 1",
+                "targetState": "Visible"
+              },
+              {
+                "title": "Baume de karité",
+                "reason": "Mauvaise catégorie",
+                "reporter": "Sam T.",
+                "date": "Jul 30",
+                "targetState": "Public"
+              }
+            ]
+          },
+          "SELECTED_DETAIL": {
+            "title": "Handwoven Basket Set",
+            "reason": "Trompeur ou inexact",
+            "status": "En attente",
+            "reporter": "Alex M.",
+            "date": "August 3, 2026",
+            "targetState": "Public",
+            "comment": "Les photos de la fiche ne correspondent pas à l'article réel.",
+            "target": {
+              "seller": "Artisan Co-op",
+              "category": "Maison et vie quotidienne",
+              "price": "$45.00 CAD",
+              "currentState": "Public"
+            }
+          }
+        },
+        "ModerationInboxSections": {
+          "ModerationListPanelMock": {},
+          "ModerationDetailPanelMock": {}
+        }
+      },
+      "auth-flow": {
+        "label": "Authentification — Connexion et inscription",
+        "mockData": {
+          "AUTH_COPY": {
+            "title": "Bon retour",
+            "tabs": {
+              "login": "Connexion",
+              "register": "S'inscrire"
+            },
+            "google": "Continuer avec Google",
+            "dividerOr": "ou",
+            "email": {
+              "label": "Courriel",
+              "placeholder": "you@example.com"
+            },
+            "password": {
+              "label": "Mot de passe",
+              "placeholder": "Votre mot de passe",
+              "forgot": "Mot de passe oublié?"
+            },
+            "submit": "Se connecter"
+          }
+        },
+        "AuthenticationFlowSections": {
+          "AuthenticationFlowMock": {}
+        }
+      },
+      "auth-settings": {
+        "label": "Authentification — Paramètres du compte",
+        "mockData": {
+          "SETTINGS_COPY": {
+            "pageTitle": "Paramètres",
+            "pageDescription": "Gérez votre profil et vos informations de connexion.",
+            "profile": {
+              "title": "Profil",
+              "description": "Votre identité de compte sur Akuba.",
+              "email": "amara.okonkwo@gmail.com",
+              "readOnly": "(lecture seule)",
+              "emailHint": "Votre courriel de connexion ne peut pas être modifié ici.",
+              "displayName": "Amara Okonkwo",
+              "displayNamePlaceholder": "Aucun nom d'affichage défini",
+              "saveChanges": "Enregistrer les modifications"
+            },
+            "avatar": {
+              "title": "Avatar",
+              "description": "Votre photo de profil sur Akuba.",
+              "fileRequirements": "JPG, PNG ou WEBP. Max 5 Mo.",
+              "providerNote": "Utilisation de votre photo de profil Google jusqu'à ce que vous téléversiez une image personnalisée.",
+              "uploadPhoto": "Téléverser une photo",
+              "remove": "Retirer"
+            },
+            "password": {
+              "title": "Mot de passe",
+              "description": "Changez le mot de passe de votre compte.",
+              "changePassword": "Changer le mot de passe"
+            },
+            "session": {
+              "title": "Session",
+              "description": "Déconnectez-vous de votre compte sur cet appareil.",
+              "signOut": "Se déconnecter"
+            }
+          }
+        },
+        "AuthenticationSettingsSections": {
+          "AuthenticationSettingsMock": {
+            "emailLabel": "Courriel",
+            "displayNameLabel": "Nom d'affichage"
+          }
+        }
+      }
+    }
+  }
+}

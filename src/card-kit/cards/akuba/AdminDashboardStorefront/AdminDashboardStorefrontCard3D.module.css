@@ -1,0 +1,453 @@
+.inner {
+  padding: 0.55rem 0.65rem 0.65rem;
+  background: var(--kit-color-bg);
+}
+
+.splitView {
+  display: flex;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 3px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+/* ── Storefront sidebar ── */
+
+.sidebar {
+  display: flex;
+  width: 11rem;
+  min-width: 0;
+  min-height: 0;
+  flex-shrink: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border-right: 3px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+.sidebarHeader {
+  flex-shrink: 0;
+  padding: 0.65rem 0.6rem;
+  border-bottom: 3px solid var(--kit-color-border-subtle);
+}
+
+.sidebarTitle {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--kit-color-text-primary);
+}
+
+.sidebarDescription {
+  margin: 0.18rem 0 0;
+  font-size: 0.68rem;
+  line-height: 1.3;
+  color: var(--kit-color-text-muted);
+}
+
+.sidebarNav {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0.35rem 0.32rem;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+}
+
+.navItem,
+.navItemActive {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.42rem 0.48rem;
+  border-radius: 0.65rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--kit-color-text-muted);
+}
+
+.navItemActive {
+  background: color-mix(in srgb, var(--kit-color-primary) 8%, var(--kit-color-surface));
+  color: var(--kit-color-primary);
+}
+
+.navIcon {
+  width: 0.88rem;
+  height: 0.88rem;
+  flex-shrink: 0;
+}
+
+/* ── Main panel ── */
+
+.detailViewport {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--kit-color-bg);
+}
+
+.panelViewport {
+  height: 100%;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.16s ease,
+    transform 0.16s ease;
+}
+
+.panelHidden {
+  opacity: 0;
+  transform: translateY(3px);
+}
+
+.panelVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.panelContent {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.4rem 0.45rem 0.35rem;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+  padding-right: 0.35rem;
+}
+
+.panelHeaderText {
+  flex: 1;
+  min-width: 0;
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--kit-color-text-primary);
+}
+
+.panelDescription {
+  margin: 0.12rem 0 0;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  color: var(--kit-color-text-muted);
+}
+
+.addButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.24rem;
+  margin-left: 0.25rem;
+  padding: 0.34rem 0.62rem;
+  border-radius: 999px;
+  background: var(--kit-color-primary);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.addButtonIcon {
+  width: 0.72rem;
+  height: 0.72rem;
+}
+
+.card {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 0.85rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+  box-shadow: 0 1px 0 rgb(0 0 0 / 4%);
+}
+
+.cardMetaBar {
+  flex-shrink: 0;
+  padding: 0.55rem 0.85rem;
+  border-bottom: 2px solid var(--kit-color-border-subtle);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--kit-color-text-muted);
+}
+
+.cardBody,
+.cardBodyTight {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.55rem;
+  min-height: 0;
+}
+
+.cardSection {
+  padding: 0.5rem 0.65rem 0.45rem;
+  border-bottom: 2px solid var(--kit-color-border-subtle);
+}
+
+.cardSection:last-of-type {
+  border-bottom: none;
+}
+
+.cardSectionTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--kit-color-text-primary);
+}
+
+.cardSectionHint {
+  margin: 0.12rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.25;
+  color: var(--kit-color-text-muted);
+}
+
+.sortRow,
+.staticRow {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.62rem 0.68rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+.dragHandle {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  color: var(--kit-color-text-muted);
+}
+
+.rowIndex {
+  display: flex;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  background: var(--kit-color-surface-alt);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--kit-color-text-muted);
+}
+
+.rowThumb {
+  width: 3rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border-radius: 0.5rem;
+  border: 1px solid var(--kit-color-border-subtle);
+}
+
+.rowBody {
+  min-width: 0;
+  flex: 1;
+}
+
+.rowTitle {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--kit-color-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowSubtitle {
+  margin: 0.1rem 0 0;
+  font-size: 0.82rem;
+  color: var(--kit-color-text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowTrailing {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+  flex-shrink: 0;
+}
+
+.visibilityDot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: #10b981;
+}
+
+.statusPill {
+  padding: 0.16rem 0.42rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, #10b981 12%, var(--kit-color-surface));
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #047857;
+}
+
+.rowActionIcon {
+  width: 0.95rem;
+  height: 0.95rem;
+  color: var(--kit-color-text-muted);
+}
+
+.addToHeaderButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.32rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface-alt);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+}
+
+.addToHeaderIcon {
+  width: 0.72rem;
+  height: 0.72rem;
+}
+
+.formBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 0.75rem 0.85rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.fieldLabel {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+}
+
+.fieldInput {
+  display: block;
+  padding: 0.58rem 0.68rem;
+  border-radius: 0.6rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface-alt);
+  font-size: 1rem;
+  color: var(--kit-color-text-primary);
+}
+
+.toggleList {
+  display: flex;
+  flex-direction: column;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.62rem 0.85rem;
+  border-bottom: 1px solid var(--kit-color-border-subtle);
+}
+
+.toggleRow:last-child {
+  border-bottom: none;
+}
+
+.toggleLabel {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--kit-color-text-primary);
+}
+
+.toggleOn,
+.toggleOff {
+  position: relative;
+  width: 2.35rem;
+  height: 1.35rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--kit-color-border);
+}
+
+.toggleOn {
+  background: var(--kit-color-primary);
+}
+
+.toggleKnob {
+  position: absolute;
+  top: 0.14rem;
+  left: 0.14rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 12%);
+}
+
+.toggleOn .toggleKnob {
+  left: calc(100% - 1.19rem);
+}
+
+.cardFooter {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding: 0.58rem 0.75rem;
+  border-top: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+.footerButtonSecondary,
+.footerButtonPrimary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2rem;
+  padding: 0.38rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.footerButtonSecondary {
+  border: 1px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+  color: var(--kit-color-text-primary);
+}
+
+.footerButtonPrimary {
+  background: var(--kit-color-primary);
+  color: #fff;
+}

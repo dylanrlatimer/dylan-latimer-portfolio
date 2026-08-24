@@ -1,0 +1,254 @@
+.inner {
+  height: 100%;
+  overflow: hidden;
+  background: var(--kit-color-bg);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1rem 1.1rem 1.15rem;
+}
+
+.pageHeader {
+  margin-bottom: 0.15rem;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--kit-color-text-primary);
+}
+
+.pageDescription {
+  margin: 0.25rem 0 0;
+  font-size: 0.68rem;
+  line-height: 1.4;
+  color: var(--kit-color-text-muted);
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 0.95rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+  box-shadow: 0 1px 0 rgb(0 0 0 / 4%);
+}
+
+.cardHeader {
+  padding: 0.7rem 0.8rem;
+  border-bottom: 2px solid var(--kit-color-border-subtle);
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--kit-color-text-primary);
+}
+
+.cardDescription {
+  margin: 0.18rem 0 0;
+  font-size: 0.66rem;
+  line-height: 1.4;
+  color: var(--kit-color-text-muted);
+}
+
+.cardBody {
+  padding: 0.75rem 0.8rem 0.8rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 0.6rem;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.fieldLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--kit-color-text-subtle);
+}
+
+.readOnly {
+  margin-left: 0.25rem;
+  font-size: 0.58rem;
+  font-weight: 500;
+  color: var(--kit-color-text-muted);
+}
+
+.fieldHint {
+  font-size: 0.62rem;
+  line-height: 1.4;
+  color: var(--kit-color-text-muted);
+}
+
+.input,
+.inputReadOnly {
+  display: flex;
+  align-items: center;
+  height: 2rem;
+  padding: 0 0.58rem;
+  border-radius: 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--kit-color-text-primary);
+}
+
+.input {
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface-alt);
+}
+
+.inputReadOnly {
+  background: color-mix(in srgb, var(--kit-color-surface-alt) 70%, var(--kit-color-surface));
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.55rem;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.85rem;
+  padding: 0 0.68rem;
+  border-radius: 999px;
+  background: var(--kit-color-primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #ffffff;
+  box-shadow: var(--kit-shadow-card);
+}
+
+.avatarRow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.avatarWrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatarCircle {
+  width: 3.2rem;
+  height: 3.2rem;
+  border-radius: 999px;
+  border: 3px solid var(--kit-color-surface-alt);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 6%);
+}
+
+.cameraButton {
+  position: absolute;
+  right: -0.14rem;
+  bottom: -0.14rem;
+  display: flex;
+  width: 1.25rem;
+  height: 1.25rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+  color: var(--kit-color-text-muted);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
+}
+
+.cameraIcon {
+  width: 0.62rem;
+  height: 0.62rem;
+}
+
+.avatarActions {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.avatarButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.75rem;
+  padding: 0 0.6rem;
+  border-radius: 0.6rem;
+  outline: 2px solid var(--kit-color-border-subtle);
+  outline-offset: -2px;
+  background: var(--kit-color-surface);
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+  white-space: nowrap;
+}
+
+.ghostButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.75rem;
+  padding: 0 0.6rem;
+  border-radius: 0.6rem;
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--kit-color-text-muted);
+  white-space: nowrap;
+}
+
+.rowCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  padding: 0.75rem 0.8rem;
+  border-radius: 0.95rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+  box-shadow: 0 1px 0 rgb(0 0 0 / 4%);
+}
+
+.rowCopy {
+  min-width: 0;
+}
+
+.destructiveButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.26rem;
+  height: 1.75rem;
+  padding: 0 0.6rem;
+  border-radius: 0.6rem;
+  outline: 2px solid var(--kit-color-border-subtle);
+  outline-offset: -2px;
+  background: var(--kit-color-surface);
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: #dc2626;
+  white-space: nowrap;
+}
+
+.destructiveIcon {
+  width: 0.65rem;
+  height: 0.65rem;
+}

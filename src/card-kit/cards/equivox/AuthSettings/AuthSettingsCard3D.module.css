@@ -1,0 +1,220 @@
+.surface {
+  padding: 1.35rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 1.2rem;
+  align-items: stretch;
+}
+
+.sidebar {
+  min-width: 0;
+}
+
+.sidebarCard {
+  height: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.sidebarTitle {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--kit-color-text-primary);
+}
+
+.navList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.navItem,
+.navItemActive {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--kit-color-text-muted);
+  text-align: left;
+  padding: 0.72rem 0.85rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.navItemActive {
+  background: var(--kit-color-surface-alt);
+  color: var(--kit-color-text-primary);
+  font-weight: 600;
+}
+
+.content {
+  min-width: 0;
+}
+
+.settingsCard {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cardHeader {
+  padding: 1.05rem 1.3rem 0.88rem;
+  background: var(--kit-color-surface-alt);
+  border-bottom: 3px solid var(--kit-color-border);
+}
+
+.cardTitle {
+  margin: 0 0 0.45rem;
+  font-size: 1.34rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--kit-color-text-primary);
+}
+
+.cardSubtitle {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--kit-color-text-muted);
+}
+
+.fieldsSection {
+  padding: 1.2rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+}
+
+.inputGroup {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.input,
+.inputDisabled {
+  height: 40px;
+  border-radius: 8px;
+  border: 3px solid var(--kit-color-border);
+  background: var(--kit-color-surface-alt);
+  padding: 0 0.85rem;
+  display: flex;
+  align-items: center;
+  font-size: 0.87rem;
+}
+
+.input {
+  flex: 1;
+  color: var(--kit-color-text-primary);
+}
+
+.inputDisabled {
+  color: var(--kit-color-text-muted);
+  opacity: 0.75;
+}
+
+.updateButton {
+  --gbw: 3px;
+  --r: 9px;
+
+  min-width: 112px;
+  pointer-events: none;
+}
+
+.updateButtonInner {
+  padding: 0.5rem 0.8rem;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.actionsSection {
+  padding: 1rem 1.3rem 1.2rem;
+  border-top: 3px solid var(--kit-color-border);
+}
+
+.signOutButton {
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.86rem;
+  padding: 0.68rem 1.2rem;
+  pointer-events: none;
+}
+
+.dangerSection {
+  padding: 0 1.3rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.dangerSectionTitle {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--kit-color-text-muted);
+  letter-spacing: 0.01em;
+}
+
+.dangerItem {
+  border: 3px solid var(--kit-color-border);
+  border-radius: 10px;
+  background: var(--kit-color-surface-alt);
+  padding: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+
+.dangerCopy {
+  min-width: 0;
+}
+
+.dangerTitle {
+  margin: 0 0 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--kit-color-text-primary);
+}
+
+.dangerDescription {
+  margin: 0;
+  font-size: 0.79rem;
+  line-height: 1.45;
+  color: var(--kit-color-text-subtle);
+}
+
+.dangerButton {
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 0.62rem 0.9rem;
+  white-space: nowrap;
+  pointer-events: none;
+}

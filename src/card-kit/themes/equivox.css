@@ -1,0 +1,47 @@
+.cardKitRoot[data-theme='equivox'] {
+  --kit-color-bg: #1a1d24;
+  --kit-color-surface: #22262e;
+  --kit-color-surface-alt: #2a2f38;
+  --kit-color-surface-hover: #333842;
+  --kit-color-surface-deep: #131a26;
+  --kit-color-border: #3a4150;
+  --kit-color-border-deep: #1e2a38;
+  --kit-color-text-primary: #e6e9ef;
+  --kit-color-text-subtle: #b0b6c2;
+  --kit-color-text-muted: #8a919e;
+  --kit-color-text-hover: #e6e9ef;
+  --kit-color-primary: #ffb800;
+  --kit-color-primary-1: #ffd600;
+  --kit-color-primary-2: #ffa800;
+
+  --kit-gold-gradient: linear-gradient(110deg, #ffd600 0%, #ffb300 34%, #ffa800 50%, #ffd600 66%, #ffb300 100%);
+  --kit-gradient-primary: linear-gradient(90deg, var(--kit-color-primary-1), var(--kit-color-primary-2));
+  --kit-gradient-username: linear-gradient(90deg, #ffd600, #ffa800);
+  --kit-color-primary-accent: linear-gradient(100deg, #ffd600, #ffa800 50%, #ffd600);
+
+  --kit-shadow-card: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --kit-shadow-elevated: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --kit-shadow-floating-card:
+    0 16px 32px -12px rgba(0, 0, 0, 0.35),
+    0 8px 16px -8px rgba(0, 0, 0, 0.25),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+
+  --kit-card-scale-tablet-multiplier: 0.95;
+  --kit-card-scale-mobile-multiplier: 0.78;
+
+  --kit-border-thin: 1px;
+  --kit-border-regular: 2px;
+  --kit-border-thick: 3px;
+
+  --kit-radius-s: 6px;
+  --kit-radius-m: 10px;
+  --kit-radius-l: 12px;
+  --kit-radius-xl: 20px;
+  --kit-radius-pill: 9999px;
+
+  --kit-threadline-width: 1px;
+
+  --kit-miniature-aspect: 4 / 3;
+  --kit-miniature-max-width: 536px;
+  --kit-miniature-max-height: 402px;
+}

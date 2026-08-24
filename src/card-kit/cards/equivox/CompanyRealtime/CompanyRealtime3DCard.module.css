@@ -1,0 +1,169 @@
+.inner {
+  padding: 1rem;
+}
+
+.header {
+  padding: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.companyRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 3px solid var(--kit-color-border);
+  background: var(--kit-gradient-username);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.nameSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.ticker {
+  font-size: 1.35rem;
+  font-weight: 800;
+  background: var(--kit-gradient-username);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.companyName {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+  margin: 0;
+}
+
+.heroRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.priceFlash {
+  padding: 0 4px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1.5rem;
+  position: relative;
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+.stockUp {
+  color: #4caf50;
+}
+
+.stockDown {
+  color: #ef5350;
+}
+
+.up {
+  animation: flashGreen 0.4s ease;
+}
+
+.down {
+  animation: flashRed 0.4s ease;
+}
+
+@keyframes flashGreen {
+  0% {
+    background-color: rgba(76, 175, 80, 0.4);
+    transform: scale(1.05);
+  }
+  100% {
+    background-color: transparent;
+    transform: scale(1);
+  }
+}
+
+@keyframes flashRed {
+  0% {
+    background-color: rgba(239, 83, 80, 0.4);
+    transform: scale(1.05);
+  }
+  100% {
+    background-color: transparent;
+    transform: scale(1);
+  }
+}
+
+.kpiStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.65rem 0 0;
+  border-top: 3px solid var(--kit-color-border);
+}
+
+.kpiItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.kpiLabel {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  color: var(--kit-color-text-subtle);
+  letter-spacing: 0.4px;
+  font-weight: 500;
+}
+
+.kpiValue {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+}
+
+.chartSection {
+  padding: 0.9rem;
+}
+
+.sectionTitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: var(--kit-color-text-subtle);
+}
+
+.chartContainer {
+  height: 180px;
+  border: 3px solid var(--kit-color-border);
+  border-radius: 10px;
+  background: radial-gradient(120% 100% at 50% 0%, rgba(255, 214, 0, 0.08), rgba(255, 214, 0, 0));
+  overflow: hidden;
+}
+
+.chartSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.chartLine {
+  stroke: #ffd600;
+  stroke-width: 3;
+  fill: none;
+}
+
+.percentFlash {
+  font-size: 1rem;
+}

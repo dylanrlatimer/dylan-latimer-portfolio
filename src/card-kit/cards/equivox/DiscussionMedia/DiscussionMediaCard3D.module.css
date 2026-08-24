@@ -1,0 +1,60 @@
+.ghostPost {
+  gap: 0.5rem;
+  margin-top: 0.1rem;
+}
+
+.ghostLine {
+  height: 0.65em;
+  border-radius: 4px;
+  background: var(--kit-color-text-muted);
+}
+
+.mediaContainer {
+  margin-top: 0.8rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.mediaGrid {
+  display: grid;
+  gap: 0.25rem;
+  width: 100%;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 200px 200px;
+}
+
+.mediaItem {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--kit-color-border);
+}
+
+.mediaPlaceholder {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.58);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlayContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlayText {
+  color: white;
+  font-size: 1.55rem;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}

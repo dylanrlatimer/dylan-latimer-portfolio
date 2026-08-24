@@ -1,0 +1,386 @@
+/* Shared post surface styles for TimelinePosts card-kit mocks. */
+/* Use --kit-* inside card-kit; fall back to --color-* for miniature token bridge. */
+
+.inner {
+  padding: 1rem;
+}
+
+.topTitleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.85rem;
+  padding: 0 1rem;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--kit-color-text-primary, var(--color-text-primary));
+}
+
+.headerIcons {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.notifications {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3px solid var(--kit-color-border, var(--color-border));
+  background: var(--kit-color-surface-alt, var(--color-surface-alt));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notificationsIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--kit-color-text-primary, var(--color-text-primary));
+}
+
+.notificationBadge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(20%, -20%);
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background-color: var(--kit-color-primary, var(--color-primary));
+  color: #171717;
+  font-size: 11px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileAvatarWrapper {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3px solid var(--kit-color-border, var(--color-border));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.profileAvatar {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+}
+
+.feedViewport {
+  height: 440px;
+  border-radius: 16px;
+  border: 3px solid var(--kit-color-border, var(--color-border));
+  background: linear-gradient(180deg, rgba(255, 214, 0, 0.05), rgba(255, 214, 0, 0));
+  overflow: hidden;
+}
+
+.feedPadding {
+  height: 100%;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.feedTrack {
+  --scroll-distance: 0px;
+  --scroll-duration: 16s;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+}
+
+.feedTrackAnimate {
+  animation: timelineScroll var(--scroll-duration) linear infinite;
+}
+
+@keyframes timelineScroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, calc(-1 * var(--scroll-distance)), 0);
+  }
+}
+
+.feedCycle {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.postWrap {
+  flex: 0 0 auto;
+}
+
+.postCard {
+  border: 3px solid var(--kit-color-border, var(--color-border));
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.95rem;
+  pointer-events: none;
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.avatarWrapper {
+  flex: 0 0 34px;
+  margin-top: 0.1rem;
+}
+
+.avatar {
+  border-radius: 9999px;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.usernameRow {
+  font-size: 0.96rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.timestampRow {
+  font-size: 0.82rem;
+  color: var(--kit-color-text-subtle, var(--color-text-subtle));
+}
+
+.timestamp {
+  font-size: 0.82rem;
+}
+
+.ghostPost {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ghostLine {
+  height: 0.62em;
+  max-width: 100%;
+  border-radius: 4px;
+  background: var(--kit-color-text-muted, var(--color-text-muted));
+  opacity: 0.35;
+}
+
+.proposalTitleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.proposalTitle {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--kit-color-text-primary, var(--color-text-primary));
+}
+
+.mediaContainer {
+  margin-top: 0.1rem;
+}
+
+.mediaGrid {
+  width: 100%;
+  display: grid;
+  gap: 0.25rem;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 92px 92px;
+}
+
+.mediaGrid[data-count='1'] {
+  grid-template-columns: 1fr;
+  grid-template-rows: 162px;
+}
+
+.mediaGrid[data-count='2'] {
+  grid-template-rows: 115px;
+}
+
+.mediaGrid[data-count='3'] .mediaItem:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.mediaItem {
+  position: relative;
+  border-radius: 12px;
+  border: 3px solid var(--kit-color-border, var(--color-border));
+  background: var(--kit-color-surface-alt, var(--color-surface-alt));
+  overflow: hidden;
+}
+
+.mediaPlaceholder {
+  width: 100%;
+  height: 100%;
+}
+
+.mediaOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.58);
+  backdrop-filter: blur(2px);
+}
+
+.mediaOverlayContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mediaOverlayText {
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.pollWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.15rem;
+}
+
+.pollOptionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.pollOption {
+  position: relative;
+  width: 100%;
+  border: 3px solid var(--kit-color-border, var(--color-border));
+  border-radius: 12px;
+  background: var(--kit-color-surface-alt, var(--color-surface-alt));
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  overflow: hidden;
+  cursor: default;
+}
+
+.pollOptionSelected {
+  border-color: var(--kit-color-primary, var(--color-primary));
+}
+
+.pollOptionShowResults {
+  padding-bottom: 0.8rem;
+}
+
+.pollOptionContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.pollOptionText {
+  color: var(--kit-color-text-primary, var(--color-text-primary));
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.2;
+  flex: 1;
+}
+
+.pollPercentage {
+  color: var(--kit-color-text-primary, var(--color-text-primary));
+  font-size: 0.78rem;
+  font-weight: 700;
+  min-width: fit-content;
+}
+
+.fillBar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  border-radius: 0 0 10px 10px;
+  background: var(--kit-color-border, var(--color-border));
+  overflow: hidden;
+}
+
+.fillProgress {
+  height: 100%;
+  border-radius: 0 0 10px 10px;
+  background: var(--kit-color-primary, var(--color-primary));
+}
+
+.pollVoteCount {
+  color: var(--kit-color-text-muted, var(--color-text-muted));
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+  margin-top: 0.15rem;
+}
+
+.iconButton {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 34px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 3px solid var(--kit-color-border, var(--color-border)) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  color: var(--kit-color-text-muted, var(--color-text-muted));
+  font-size: 0.95rem;
+  cursor: default;
+  pointer-events: none;
+}
+
+.iconButton span {
+  min-width: 1.6ch;
+  display: inline-block;
+  text-align: center;
+}
+
+.buttonIcon {
+  flex-shrink: 0;
+}

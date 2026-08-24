@@ -1,0 +1,63 @@
+.content {
+  padding: 1rem 0.95rem 1.1rem;
+  background: var(--kit-color-bg);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.pageHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 3px solid var(--kit-color-border-subtle);
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--kit-color-text-primary);
+}
+
+.filterBar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.filterPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.filterChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.resultCount {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--kit-color-text-muted);
+}
+
+.sellerGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}

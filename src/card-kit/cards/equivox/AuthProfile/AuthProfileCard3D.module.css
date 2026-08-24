@@ -1,0 +1,165 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.2rem;
+}
+
+.profileHeaderCard {
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.identityRow {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.profileAvatar {
+  border-radius: 9999px;
+}
+
+.identityText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.username {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.displayName {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--kit-color-text-primary);
+  font-weight: 500;
+}
+
+.bio {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  color: var(--kit-color-text-subtle);
+}
+
+.statsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.statPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: 3px solid var(--kit-color-border);
+  border-radius: 999px;
+  background: var(--kit-color-surface-alt);
+  padding: 0.36rem 0.62rem;
+  color: var(--kit-color-text-muted);
+  font-size: 0.8rem;
+}
+
+.statPill strong {
+  color: var(--kit-color-text-primary);
+  font-size: 0.82rem;
+}
+
+.tabAndPosts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.tabRow {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.tabButton {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--kit-color-text-muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.45rem 1.05rem;
+  pointer-events: none;
+}
+
+.tabActive {
+  background: var(--kit-color-surface-alt);
+  color: var(--kit-color-text-primary);
+  border-color: var(--kit-color-border);
+}
+
+.postsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.postCard {
+  padding: 0.85rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.58rem;
+}
+
+.postHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.62rem;
+}
+
+.postAvatar {
+  border-radius: 9999px;
+}
+
+.postMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+}
+
+.postTime {
+  color: var(--kit-color-text-subtle);
+  font-size: 0.82rem;
+}
+
+.ghostPost {
+  gap: 0.34rem;
+}
+
+.ghostLine {
+  height: 0.58em;
+  border-radius: 4px;
+  background: var(--kit-color-text-muted);
+}
+
+.postActions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 0.12rem;
+}
+
+.postAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--kit-color-text-muted);
+  font-size: 0.82rem;
+  pointer-events: none;
+}
+
+.shareIcon {
+  flex-shrink: 0;
+}

@@ -1,0 +1,13 @@
+/* Base scoping for all card-kit mocks. Themes attach via data-theme on .cardKitRoot. */
+
+.cardKitRoot {
+  box-sizing: border-box;
+  font-family: inherit;
+  -webkit-font-smoothing: antialiased;
+}
+
+.cardKitRoot *,
+.cardKitRoot *::before,
+.cardKitRoot *::after {
+  box-sizing: border-box;
+}

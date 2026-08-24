@@ -1,0 +1,296 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.progressBar {
+  position: relative;
+  display: flex;
+  border-radius: 12px;
+  background-color: var(--kit-color-surface);
+  height: 3rem;
+  overflow: hidden;
+  border: 3px solid var(--kit-color-border);
+  box-shadow: var(--kit-shadow-card);
+}
+
+.progressFill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: var(--kit-gradient-username);
+  z-index: 1;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+}
+
+.phaseLabel {
+  position: relative;
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--kit-color-text-muted);
+  z-index: 2;
+  pointer-events: none;
+  padding: 0 0.5rem;
+  padding-right: calc(0.5rem + 12px);
+  white-space: nowrap;
+}
+
+.phaseLabel.hasSeparator::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3px;
+  height: calc(100% + 12px);
+  background: rgba(255, 255, 255, 0.15);
+  z-index: 3;
+  transform: skewX(-15deg);
+}
+
+.phaseLabel.active {
+  color: var(--kit-color-text-primary);
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.generalIdeaCard {
+  padding: 1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.creatorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.creatorAvatar {
+  border-radius: 9999px;
+}
+
+.creatorInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.creatorLabel {
+  font-size: 0.74rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.creatorName {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.metaInfo {
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+}
+
+.metaLabel {
+  font-size: 0.72rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.tickerLink,
+.metaValue {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.metaDivider {
+  width: 3px;
+  height: 28px;
+  background: var(--kit-color-border);
+}
+
+.ideaSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.ghostStack {
+  gap: 0.5rem;
+}
+
+.ghostLine {
+  height: 0.6em;
+  border-radius: 4px;
+  background: var(--kit-color-text-muted);
+}
+
+.readMore {
+  width: fit-content;
+  font-size: 0.86rem;
+  font-weight: 600;
+  border: 0;
+  padding: 0;
+  background: var(--kit-gradient-username);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  cursor: default;
+}
+
+.topRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.supportCard {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.supportHeader {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.supportTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.supportCount {
+  color: var(--kit-color-text-muted);
+  font-size: 0.9rem;
+}
+
+.progressWrap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.progressTrack {
+  height: 10px;
+  width: 100%;
+  background: #1f2839;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 3px solid var(--kit-color-border);
+}
+
+.progressBarInner {
+  height: 100%;
+  background: var(--kit-color-primary-accent);
+  border-radius: 999px;
+}
+
+.progressPct {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.875rem;
+  color: var(--kit-color-text-muted);
+}
+
+.buttonStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.buttonText {
+  color: #2c3444;
+}
+
+.buttonIconSupport,
+.buttonIcon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.buttonIconSupport {
+  color: #2c3444;
+}
+
+.mockButton {
+  cursor: default;
+}
+
+.inlineLink {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--kit-color-text-muted);
+  text-align: center;
+  padding: 0;
+  cursor: default;
+  font-size: 0.875rem;
+}
+
+.companyCard {
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.companyHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.companyLogo {
+  flex-shrink: 0;
+}
+
+.companyInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.companyTicker {
+  font-size: 1.08rem;
+  font-weight: 800;
+  width: fit-content;
+}
+
+.companyName {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.companyMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 3px solid var(--kit-color-border);
+}
+
+.metaRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}

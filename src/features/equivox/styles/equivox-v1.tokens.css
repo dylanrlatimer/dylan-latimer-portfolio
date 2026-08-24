@@ -1,0 +1,56 @@
+/**
+ * Equivox v1 portfolio page tokens — dark shell with amber accent.
+ * Scoped via data attributes (PageShell uses CSS modules, so class names are hashed).
+ */
+
+[data-page-shell][data-variant='equivox'],
+[data-page-shell][data-feature-project='equivox'] {
+  --bg-primary: #0b0d10;
+  --bg-secondary: #0e1115;
+  --bg-elevated: #0f1217;
+
+  --border-subtle: #1e2228;
+
+  --text-primary: #e6e9ef;
+  --text-secondary: #9aa4b2;
+  --text-tertiary: #6b7280;
+
+  --bg: var(--bg-primary);
+  --fg: var(--text-primary);
+  --muted: var(--text-secondary);
+  --muted-2: var(--text-tertiary);
+  --card: var(--bg-elevated);
+  --border: var(--border-subtle);
+
+  --accent-primary: #ffb300;
+  --accent-hover: #ffa800;
+  --accent-button: #c97a00;
+  --accent-button-hover: #a86800;
+  --accent-glow: rgba(255, 168, 0, 0.2);
+  --accent-alpha-05: rgba(255, 168, 0, 0.05);
+  --accent-alpha-10: rgba(255, 168, 0, 0.1);
+  --accent-alpha-20: rgba(255, 168, 0, 0.2);
+  --accent-alpha-30: rgba(255, 179, 0, 0.55);
+
+  --accent: var(--accent-primary);
+  --accent-contrast: #1b2026;
+  --link: var(--accent-primary);
+
+  --accent-gradient-1: #ffd600;
+  --accent-gradient-2: #ffb300;
+  --accent-gradient-3: #ffa800;
+  --accent-gradient-4: #ffd600;
+  --accent-gradient-5: #ffb300;
+
+  --button-gradient-start: #ffd600;
+  --button-gradient-mid: #ffb300;
+  --button-gradient-end: #c97a00;
+  --button-shadow-glow: rgba(255, 168, 0, 0.2);
+  --button-shadow-glow-hover: rgba(255, 168, 0, 0.32);
+
+  --accent-shimmer-gradient: linear-gradient(110deg, #ffd600 0%, #ffb300 34%, #ffa800 50%, #ffd600 66%, #ffb300 100%);
+
+  --equivox-gold-gradient: linear-gradient(110deg, #ffd600 0%, #ffb300 34%, #ffa800 50%, #ffd600 66%, #ffb300 100%);
+  --equivox-timeline-track: rgba(255, 179, 0, 0.2);
+  --equivox-timeline-core: #8b95a5;
+}

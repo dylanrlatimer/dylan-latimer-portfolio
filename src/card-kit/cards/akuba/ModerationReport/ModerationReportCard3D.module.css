@@ -1,0 +1,135 @@
+.inner {
+  display: flex;
+  min-height: 100%;
+  padding: 0;
+  background: var(--kit-color-surface);
+  overflow: hidden;
+}
+
+.modal {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: 100%;
+  flex-direction: column;
+  padding: 2.05rem 1.95rem 1.85rem;
+  background: var(--kit-color-surface);
+}
+
+.closeButton {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  color: var(--kit-color-text-muted);
+}
+
+.closeIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.header {
+  margin-bottom: 1.45rem;
+  padding-right: 2.15rem;
+}
+
+.heading {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--kit-color-primary);
+}
+
+.description {
+  margin: 0.55rem 0 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: var(--kit-color-text-muted);
+}
+
+.form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+}
+
+.fieldLabel {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--kit-color-text-subtle);
+}
+
+.select {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  min-height: 2.65rem;
+  padding: 0.62rem 0.78rem;
+  border-radius: 0.8rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+.selectValue {
+  min-width: 0;
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--kit-color-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.selectChevron {
+  width: 0.95rem;
+  height: 0.95rem;
+  flex-shrink: 0;
+  color: var(--kit-color-text-muted);
+}
+
+.textarea {
+  min-height: 6.25rem;
+  padding: 0.68rem 0.78rem;
+  border-radius: 0.8rem;
+  border: 2px solid var(--kit-color-border-subtle);
+  background: var(--kit-color-surface);
+}
+
+.textareaValue {
+  display: block;
+  font-size: 0.93rem;
+  line-height: 1.45;
+  color: var(--kit-color-text-primary);
+}
+
+.submitButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 2.8rem;
+  margin-top: auto;
+  padding: 0.62rem 0.95rem;
+  border-radius: 999px;
+  background: var(--kit-color-primary);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  box-shadow: var(--kit-shadow-card);
+}

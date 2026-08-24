@@ -1,0 +1,205 @@
+.section {
+  position: relative;
+  padding: 80px 0;
+}
+
+.heading {
+  font-family: var(--v2-font-display);
+  font-size: var(--v2-fs-h2);
+  font-weight: 800;
+  letter-spacing: var(--v2-tracking-h2);
+  line-height: var(--v2-lh-h2);
+  color: var(--v2-text-primary);
+  text-align: center;
+  margin: 0 0 48px;
+  font-variation-settings: 'wdth' 100;
+}
+
+/* ---- Form ---- */
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  max-width: 600px;
+  margin: 0 auto 24px;
+  width: 100%;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-label);
+  font-weight: 400;
+  letter-spacing: var(--v2-tracking-label);
+  text-transform: uppercase;
+  color: var(--v2-text-secondary);
+  line-height: var(--v2-lh-label);
+}
+
+.labelOptional {
+  color: color-mix(in srgb, var(--v2-text-secondary) 60%, transparent);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* Bottom-border-only inputs */
+.input,
+.textarea,
+.select {
+  display: block;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--v2-border);
+  border-radius: 0;
+  padding: 10px 0;
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-body);
+  font-weight: 400;
+  line-height: var(--v2-lh-body);
+  color: var(--v2-text-primary);
+  outline: none;
+  transition: border-color 0.15s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--v2-text-secondary);
+  opacity: 0.5;
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  border-bottom-color: var(--v2-accent);
+}
+
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus,
+.input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--v2-bg) inset;
+  box-shadow: 0 0 0 1000px var(--v2-bg) inset;
+  -webkit-text-fill-color: var(--v2-text-primary);
+  caret-color: var(--v2-text-primary);
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23989898' stroke-width='1.5' stroke-linecap='square'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 4px center;
+  padding-right: 28px;
+}
+
+.select option {
+  background-color: #0b0b0b;
+  color: var(--v2-text-primary);
+}
+
+/* ---- Submit button ---- */
+
+.submitBtn {
+  display: block;
+  width: 100%;
+  padding: 14px 24px;
+  background-color: var(--v2-accent);
+  color: var(--v2-accent-text);
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-label);
+  font-weight: 400;
+  letter-spacing: var(--v2-tracking-label);
+  text-transform: uppercase;
+  line-height: var(--v2-lh-label);
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ---- Success state ---- */
+
+.successBox {
+  border: 1px solid var(--v2-border);
+  background: rgba(34, 108, 255, 0.06);
+}
+
+.successIcon {
+  background: rgba(34, 108, 255, 0.15);
+  color: var(--v2-accent);
+  animation: contactSuccessScale 0.4s ease-out;
+}
+
+.successHeading {
+  font-family: var(--v2-font-display);
+  font-size: var(--v2-fs-h3);
+  font-weight: 700;
+  color: var(--v2-text-primary);
+  animation: contactSuccessFadeUp 0.5s ease-out 0.1s both;
+  outline: none;
+  font-variation-settings: 'wdth' 100;
+}
+
+.successHeading:focus-visible {
+  outline: 2px solid var(--v2-accent);
+  outline-offset: 4px;
+}
+
+.successCopy {
+  font-family: var(--v2-font-mono);
+  font-size: var(--v2-fs-body);
+  line-height: var(--v2-lh-body);
+  color: var(--v2-text-secondary);
+  animation: contactSuccessFadeUp 0.5s ease-out 0.2s both;
+}
+
+@keyframes contactSuccessScale {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes contactSuccessFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 120px 0;
+  }
+}

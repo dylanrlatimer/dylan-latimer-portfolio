@@ -1,0 +1,23 @@
+.flag {
+  display: inline-flex;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.flag_sm {
+  width: 14px;
+  height: 14px;
+}
+
+.flag_md {
+  width: 16px;
+  height: 16px;
+}
+
+.flagImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

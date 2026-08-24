@@ -1,0 +1,36 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.line {
+  --target-width: 100%;
+  --index: 1;
+  box-sizing: border-box;
+  align-self: flex-start;
+  max-width: 100%;
+  width: 0;
+  overflow: hidden;
+  height: 0.47rem;
+  border-radius: 2px;
+  background: var(--kit-color-text-muted);
+  opacity: 0.35;
+}
+
+:global([data-animate-in='true']) .line {
+  animation: ghostWriteIn 0.4s ease-out forwards;
+  animation-delay: calc(0.3s + (var(--index) * 0.15s));
+}
+
+@keyframes ghostWriteIn {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: var(--target-width);
+  }
+}

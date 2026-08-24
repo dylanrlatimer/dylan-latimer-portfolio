@@ -1,0 +1,28 @@
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  z-index: 9999;
+  width: max-content;
+  max-width: min(28rem, calc(100vw - 2rem));
+  padding: 0.875rem 1.25rem;
+  border-radius: var(--radius-s);
+  background-color: color-mix(in srgb, var(--error) 18%, var(--bg-elevated));
+  border: 1px solid color-mix(in srgb, var(--error) 50%, transparent);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--error) 15%, transparent),
+    var(--shadow-2);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-normal);
+  opacity: 0;
+  transform: translateX(-50%) translateY(0.75rem);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}

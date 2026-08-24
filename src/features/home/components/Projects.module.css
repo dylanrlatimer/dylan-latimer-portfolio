@@ -1,0 +1,36 @@
+.section {
+  position: relative;
+  padding: var(--space-10) 0 var(--space-8);
+}
+
+.header {
+  margin-bottom: var(--space-6);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: var(--space-12) 0 var(--space-10);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding: var(--space-16) 0 var(--space-12);
+  }
+}

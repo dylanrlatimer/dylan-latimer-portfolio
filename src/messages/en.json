@@ -1,0 +1,3568 @@
+{
+  "Metadata": {
+    "defaultTitle": "Dylan Latimer | Full-Stack Developer",
+    "defaultDescription": "Full-stack developer specializing in React, Next.js, and Supabase. Available for freelance work.",
+    "keywords": ["full-stack developer", "web developer", "react", "nextjs", "typescript", "supabase", "freelance", "web development"],
+    "ogTitle": "Hire Dylan Latimer — Full-Stack Developer",
+    "ogImageAlt": "Dylan Latimer - Full-Stack Developer",
+    "projects": {
+      "title": "Projects",
+      "description": "Solo full-stack overviews of Equivox and Akuba, covering the major systems behind each product."
+    },
+    "equivox": {
+      "landing": {
+        "title": "Equivox v1.0",
+        "description": "Equivox is a social platform for retail investors pushing change in public companies. The product is changing direction, so this page is a snapshot of the major systems I built in v1."
+      },
+      "features": {
+        "proposals": {
+          "title": "Proposals | Equivox v1.0",
+          "description": "A community driven 4-phase proposal system to push for change in public companies."
+        },
+        "discussions": {
+          "title": "Discussions | Equivox v1.0",
+          "description": "Reddit-esque posts with media, polls, likes and infinitely nestable threads."
+        },
+        "market-data": {
+          "title": "Market Data | Equivox v1.0",
+          "description": "Company pages with realtime stock charts, news, posts, earnings, filings, ownership and more."
+        },
+        "holdings": {
+          "title": "Holdings | Equivox v1.0",
+          "description": "Ability to connect brokerage for various features"
+        },
+        "timeline": {
+          "title": "Timeline | Equivox v1.0",
+          "description": "A paginated feed for discussions and proposals, with a post composer."
+        },
+        "auth-admin": {
+          "title": "Auth & Admin | Equivox v1.0",
+          "description": "Secure authentication, profiles and admin section for moderation"
+        }
+      }
+    },
+    "akuba": {
+      "landing": {
+        "title": "Akuba",
+        "description": "Akuba is a curated marketplace directory for African products and sellers across Canada. Buyers browse and reach sellers through external contact methods. This page walks through the major systems delivered in the build."
+      },
+      "features": {
+        "homepage": {
+          "title": "Homepage | Akuba",
+          "description": "Admin-curated featured content and category entry on the public homepage."
+        },
+        "search": {
+          "title": "Search | Akuba",
+          "description": "Product and seller keyword search with a shared filter layer."
+        },
+        "listings": {
+          "title": "Listings | Akuba",
+          "description": "Product pages, seller storefronts, and buyer favorites."
+        },
+        "seller-application": {
+          "title": "Seller Applications | Akuba",
+          "description": "Seller intake, admin review, and application status tracking."
+        },
+        "seller-dashboard": {
+          "title": "Seller Dashboard | Akuba",
+          "description": "Seller profile, listing builder, and image uploads."
+        },
+        "admin-curation": {
+          "title": "Admin Curation | Akuba",
+          "description": "Homepage, category, and market editing without deploys."
+        },
+        "moderation": {
+          "title": "Moderation | Akuba",
+          "description": "User reports and admin enforcement on live listings."
+        },
+        "auth-identity": {
+          "title": "Auth & Identity | Akuba",
+          "description": "Action-gated auth, buyer settings, and seller application entry."
+        }
+      }
+    }
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "heading": "404 | Page Not Found"
+  },
+  "Common": {
+    "breadcrumbAriaLabel": "Breadcrumb",
+    "portfolio": "Portfolio",
+    "projects": "Projects",
+    "equivox": "Equivox",
+    "akuba": "Akuba",
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "githubAriaLabel": "GitHub profile (opens in new tab)",
+      "linkedinAriaLabel": "LinkedIn profile (opens in new tab)"
+    },
+    "errorToastPrefix": "Error:",
+    "backToEquivox": "Back to Equivox v1.0",
+    "backToAkuba": "Back to Akuba",
+    "featureNavHeaderAriaLabel": "Equivox v1 feature pages — header",
+    "featureNavFooterAriaLabel": "Equivox v1 feature pages — footer",
+    "akubaFeatureNavHeaderAriaLabel": "Akuba feature pages — header",
+    "akubaFeatureNavFooterAriaLabel": "Akuba feature pages — footer",
+    "previous": "Previous: {title}",
+    "next": "Next: {title}",
+    "liveProductLink": "View live product",
+    "liveProductAriaLabel": "View live product — opens {host} in a new tab"
+  },
+  "Navigation": {
+    "ariaLabel": "Main navigation",
+    "logoAriaLabel": "Dylan Latimer - Home",
+    "available": "Available",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "items": {
+      "home": {
+        "label": "Home",
+        "ariaLabel": "Go to home"
+      },
+      "stack": {
+        "label": "Stack",
+        "ariaLabel": "Go to tech stack and GitHub activity"
+      },
+      "projects": {
+        "label": "Projects",
+        "ariaLabel": "Portfolio projects"
+      },
+      "contact": {
+        "label": "Contact",
+        "ariaLabel": "Go to Contact section"
+      }
+    }
+  },
+  "LocaleSwitcher": {
+    "ariaLabel": "Select language",
+    "label": "Language",
+    "locales": {
+      "en": "English",
+      "fr": "Français"
+    }
+  },
+  "Footer": {
+    "info": "Info",
+    "copyright": "© {year} Dylan Latimer",
+    "rightsReserved": "All rights reserved.",
+    "site": "Site",
+    "work": "Case studies",
+    "language": "Language",
+    "home": "Home",
+    "stack": "Stack",
+    "projects": "Projects",
+    "contact": "Contact",
+    "equivox": "Equivox",
+    "akuba": "Akuba"
+  },
+  "HomePage": {
+    "Hero": {
+      "eyebrow": "Full-Stack Developer",
+      "title": "Dylan Latimer",
+      "description": "Full stack web developer specializing in React/Next.js and Supabase/Firebase. Solo built and deployed a social platform with a feed, profiles, realtime market data, brokerage integration, automated moderation, admin tooling, and much more.",
+      "workWithMe": "Work with me",
+      "workWithMeAriaLabel": "Hire me - go to contact form",
+      "resume": "Resume",
+      "resumeAriaLabel": "Open resume PDF in a new tab",
+      "portraitAlt": "Portrait photo of Dylan Latimer, full-stack developer"
+    },
+    "Stack": {
+      "ariaLabel": "Tech stack and GitHub activity"
+    },
+    "TechStackCarousel": {
+      "heading": "Tech Stack",
+      "srOnlyDescription": "Tools and frameworks: {list}.",
+      "technologies": {
+        "html5": "HTML5",
+        "css3": "CSS3",
+        "javascript": "JavaScript",
+        "typescript": "TypeScript",
+        "react": "React",
+        "nextjs": "Next.js",
+        "flutter": "Flutter",
+        "nodejs": "Node.js",
+        "tailwind": "Tailwind",
+        "redux": "Redux",
+        "supabase": "Supabase",
+        "firebase": "Firebase",
+        "vercel": "Vercel",
+        "aws": "AWS",
+        "docker": "Docker",
+        "github": "GitHub"
+      }
+    },
+    "GitHub": {
+      "heading": "GitHub activity",
+      "yearGroupAriaLabel": "Contribution calendar year",
+      "years": {
+        "2024": "2024",
+        "2025": "2025",
+        "2026": "2026",
+        "last": "Last year"
+      },
+      "totalCountLastYearPattern": "COUNT contributions in the last year",
+      "totalCountInYearPattern": "COUNT contributions in YEAR",
+      "legend": {
+        "less": "Less",
+        "more": "More"
+      },
+      "tooltip": "{count, plural, one {# contribution} other {# contributions}} on {date}"
+    },
+    "Projects": {
+      "heading": "Projects",
+      "description": "Solo full-stack work on two shipped products. Each overview covers the major systems behind the build."
+    },
+    "Equivox": {
+      "eyebrow": "Featured Project",
+      "title": "Equivox",
+      "tagline": "A platform for retail investors to organize, discuss, and push for change.",
+      "intro": "I fully built and designed Equivox from scratch shortly after meeting my cofounder, turning his vision into a fully launched MVP in less than 100 days. With NextJS on the frontend, Supabase on the backend, dozens of pages and features with complex state management and API integrations, I broke down a large vision into a concrete, easy to use platform.",
+      "previewsSrOnly": "Decorative Equivox UI previews accompany each feature below; they are skipped in screen reader navigation—each feature is described in the text beside the preview.",
+      "features": {
+        "proposals": {
+          "title": "Community Proposals",
+          "description": "The core feature that sets Equivox apart. A comprehensive 4-phase proposal workflow that enables retail investors to coordinate and drive real change in companies they own.",
+          "bullets": [
+            "Support phase with community backing and engagement tracking",
+            "Collaborative drafting with AI assistance for proposal refinement",
+            "Signature collection with ownership verification requirements",
+            "Automated phase transitions and submission workflows"
+          ]
+        },
+        "research": {
+          "title": "Stock Research & Analysis",
+          "description": "Comprehensive company research tools powered by real-time financial data and AI analysis, giving investors the insights they need to make informed decisions.",
+          "bullets": [
+            "Real-time market data and interactive charts via Lightweight Charts",
+            "AI-powered company issue analysis for risks & opportunities",
+            "SEC filings, earnings estimates, and financial statements",
+            "News aggregation and market movers tracking",
+            "Ownership breakdown and company fundamentals"
+          ]
+        },
+        "discussions": {
+          "title": "Social Platform & Discussions",
+          "description": "A full-featured social platform designed to foster community engagement and meaningful discussions around shareholder activism and investment strategies.",
+          "bullets": [
+            "Threaded discussions with nested replies",
+            "Rich text editing with Lexical editor for formatted content",
+            "Polling system for community decisions and consensus building",
+            "Multi-media posts with images and videos",
+            "Likes system and real-time notifications"
+          ]
+        },
+        "holdings": {
+          "title": "Holdings & Verification",
+          "description": "Secure brokerage integration and ownership verification system that ensures proposal eligibility and will soon enable weighted voting based on actual share ownership.",
+          "bullets": [
+            "Plaid integration for secure, encrypted brokerage connections",
+            "Manual proof of ownership uploads for alternative verification",
+            "Real-time holdings tracking for various features",
+            "Watchlist functionality and ownership-based proposal eligibility"
+          ]
+        }
+      },
+      "discussProject": "Discuss your project",
+      "moreAbout": "More about Equivox"
+    },
+    "Contact": {
+      "heading": "Contact Me",
+      "successHeading": "Message sent!",
+      "successCopy": "I'll get back to you within 24–48 hours.",
+      "formAriaLabel": "Contact form",
+      "loadingSrOnly": "Loading form…",
+      "fields": {
+        "name": {
+          "label": "Name"
+        },
+        "email": {
+          "label": "Email"
+        },
+        "company": {
+          "label": "Company / Team",
+          "optional": "(Optional)"
+        },
+        "project": {
+          "label": "What are you building?"
+        },
+        "timeline": {
+          "label": "Timeline",
+          "placeholder": "Select timeline",
+          "options": {
+            "asap": "ASAP",
+            "this_month": "This month",
+            "this_quarter": "This quarter",
+            "flexible": "Flexible"
+          }
+        }
+      },
+      "submit": "Send",
+      "submitting": "Sending..."
+    }
+  },
+  "ProjectsPage": {
+    "Hero": {
+      "title": "Projects",
+      "description": "Solo full-stack work on two shipped products. Each overview covers the major systems behind the build."
+    },
+    "Grid": {
+      "ariaLabel": "Portfolio projects"
+    },
+    "Card": {
+      "systemsCount": "{count} systems",
+      "viewOverview": "View overview",
+      "viewOverviewAriaLabel": "{label} — view project overview"
+    },
+    "Projects": {
+      "equivox": {
+        "title": "Equivox",
+        "version": "v1.0",
+        "tagline": "Shareholder activism",
+        "summary": "Social platform for retail investors pushing change at public companies. Feed, shareholder proposals, market data, discussions, and brokerage-backed ownership verification.",
+        "coverAlt": "Equivox marketing site hero showing Transform Outcomes headline"
+      },
+      "akuba": {
+        "title": "Akuba",
+        "tagline": "African marketplace",
+        "summary": "Bilingual marketplace with seller applications, admin-curated storefronts, and unified search across products and seller pages. Auth, listings, seller dashboard, and moderation.",
+        "coverAlt": "Akuba brand banner with marketplace UI mockup"
+      }
+    }
+  },
+  "Errors": {
+    "generic": "Something went wrong.",
+    "validation": {
+      "invalidRequest": "Invalid request.",
+      "nameRequired": "Name is required",
+      "emailInvalid": "Invalid email address",
+      "projectRequired": "Project description is required",
+      "timelineRequired": "Timeline is required"
+    },
+    "rateLimit": "Too many requests. Please try again later.",
+    "serverMisconfigured": "Server misconfigured",
+    "failedToSaveSubmission": "Failed to save submission",
+    "githubContributionsFetchFailed": "Fetching GitHub contribution data failed ({status})"
+  },
+  "EquivoxV1": {
+    "Hero": {
+      "breadcrumbProjects": "Projects",
+      "breadcrumbEquivox": "Equivox",
+      "titlePrefix": "Equivox",
+      "titleVersion": "v1.0",
+      "role": "Solo Full-Stack Developer",
+      "description": "Equivox is a social platform for retail investors pushing change in public companies. The product is changing direction, so this page is a snapshot of the major systems I built in v1.",
+      "liveProductLink": "View live product"
+    },
+    "FeaturesSection": {
+      "systemIndexLabel": "System Index",
+      "systemsCount": "{count} systems",
+      "heading": "Major Systems"
+    },
+    "features": {
+      "proposals": {
+        "title": "Proposals",
+        "summary": "A community driven 4-phase proposal system to push for change in public companies.",
+        "tabletIntro": "Equivox's core differentiating feature is its proposal system: a structured way for an idea to evolve into a formal company proposal through community support.\n\nThe lifecycle is split into four phases: support, drafting, signatures, submission."
+      },
+      "discussions": {
+        "title": "Discussions",
+        "summary": "Reddit-esque posts with media, polls, likes and infinitely nestable threads.",
+        "tabletIntro": "Equivox aims to increase investor influence, so a natural feature was discussions. We wanted a Twitter-esque feed with Reddit-esque threads, where people could discuss company issues and solutions and hash out ideas. These discussions could then be funneled into our proposal feature."
+      },
+      "market-data": {
+        "title": "Market Data",
+        "summary": "Company pages with realtime stock charts, news, posts, earnings, filings, ownership and more.",
+        "tabletIntro": "Big finance platforms all have charts and moving red/green numbers, so Equivox leaned into market data too. \n\nThe feature set shows up on stock pages, watchlists, custom AI features, a realtime gainers/losers panel, and a realtime stock carousel."
+      },
+      "holdings": {
+        "title": "Holdings",
+        "summary": "Ability to connect brokerage for various features",
+        "tabletIntro": "Users could link brokerages through Plaid so Equivox could line up verified positions with proposal mechanics (support weight, signature eligibility, etc). The idea was to add concrete weight behind proposals and open letters. Privacy and trust risks mean this feature is not carrying forward in Equivox v2.0."
+      },
+      "timeline": {
+        "title": "Timeline",
+        "summary": "A paginated feed for discussions and proposals, with a post composer.",
+        "tabletIntro": "The feed page, or timeline, is Equivox's home page, the piece most likely to stay similar in v2.\n\nIt combines discussions, proposals, pagination, composition, a realtime stock panel, and async image moderation in one place."
+      },
+      "auth-admin": {
+        "title": "Auth & Admin",
+        "summary": "Secure authentication, profiles and admin section for moderation",
+        "tabletIntro": "Authentication is the backbone of Equivox. It includes sign-in and sign-up, Google OAuth, email verification, guarded routing, settings, public profiles, and an internal admin area for media moderation, proposal review, and lightweight debugging tools."
+      }
+    }
+  },
+  "EquivoxV1Pages": {
+    "proposals": {
+      "hero": {
+        "title": "Proposals",
+        "intro": [
+          "Equivox's core differentiating feature is its proposal system: a structured way for an idea to evolve into a formal company proposal through community support."
+        ]
+      },
+      "sections": {
+        "support": {
+          "title": "Support",
+          "paragraphs": [
+            "The proposal flow starts in Support. Users can support a proposal once they verify they own shares in the target company. We gated this for credibility, adding real ownership weight behind momentum.",
+            "Verification can happen through brokerage connection or a dedicated Proof of Ownership upload page. To avoid aggressive early friction, users can postpone verification until Signatures, only completing it once a proposal has meaningful traction.",
+            "When the creator-defined support goal is reached, the proposal automatically advances to the next phase through async backend state transitions."
+          ]
+        },
+        "drafting": {
+          "title": "Drafting",
+          "paragraphs": [
+            "The second phase is collaborative Drafting, where users co-author the proposal letter that will be sent to the company. An initial AI draft is generated from the proposal title/body and supporting web context.",
+            "Anyone can create a draft, and anyone can fork an existing draft. Draft titles act as concise summaries of what changed, so iterations can be compared quickly.",
+            "Draft cards include upvote/downvote controls. At the end of the Drafting timer, the top-voted draft is selected as the final letter. To improve momentum, drafting is also enabled during Support while backing builds."
+          ]
+        },
+        "signatures-submission": {
+          "title": "Signatures & Submission",
+          "paragraphs": [
+            "These phases were intentionally less sophisticated at the time because platform traction was low. If a proposal showed clear momentum, the plan was to harden these flows quickly.",
+            "Signatures were designed as symbolic, non-binding endorsements where supporters could draw or type their signature. The final letter would include named supporters to humanize demand and demonstrate backing.",
+            "Submission was designed as a response/status tracker for company communication. That tracking layer was scoped but not fully implemented in v1."
+          ]
+        }
+      }
+    },
+    "discussions": {
+      "hero": {
+        "title": "Discussions",
+        "intro": [
+          "Equivox aims to increase investor influence, so a natural feature was discussions. We wanted a Twitter-esque feed with Reddit-esque threads, where people could discuss company issues/solutions and hash out ideas. These discussions could then be funneled into our proposal feature."
+        ]
+      },
+      "sections": {
+        "posts": {
+          "title": "Discussion Posts",
+          "paragraphs": ["Posts follow common social media patterns:"],
+          "list": [
+            "Post header (profile picture, name, timestamp)",
+            "Post body with rich text",
+            "Action bar (likes / sharing)",
+            "Owner edit page",
+            "Recursive threading / composer",
+            "Optional polling",
+            "Optional media (image/video)"
+          ]
+        },
+        "threads": {
+          "title": "Threads",
+          "paragraphs": [
+            "Equivox threads are inspired by Reddit, replies nest recursively and can grow arbitrarily deep. This seemed more fitting than flat comments.",
+            "Each thread supports likes, and authors can edit or soft delete their own comments. Threads can be collapsed and expanded for readability. The page first renders skeleton loading states while post and thread data loads, then hydrates into the full discussion tree.",
+            "A top-level composer starts new threads, and inline reply composers appear throughout the tree. Discussions and replies both support rich text. Engagement actions are auth-gated, so logged-out users are prompted to log in before participating."
+          ]
+        },
+        "media": {
+          "title": "Media",
+          "paragraphs": [
+            "Discussions can include optional image and video attachments, processed asynchronously through a moderation pipeline. A worker hosted on Railway integrates AWS Rekognition to classify and gate media before it is broadly visible.",
+            "Each media item is tracked with a status: pending, processing, ready, failed, blocked, or review. Public viewers only see media after it reaches ready. Post owners can still view their own media regardless of status.",
+            "Multi-attachment posts use an Instagram-style grid, and selecting media opens a custom fullscreen modal. Delivery uses signed URLs for access control."
+          ]
+        },
+        "polling": {
+          "title": "Polling",
+          "paragraphs": [
+            "Discussion posts can optionally include polls. On create, options are normalized and validated (trimmed, deduplicated, minimum two options), and votes are switchable.",
+            "After voting, the UI enters results mode with percentages and total vote count, while preserving the user's selected option. Voting is optimistic, so the interface updates immediately and server state reconciles in the background."
+          ]
+        }
+      }
+    },
+    "market-data": {
+      "hero": {
+        "title": "Market Data",
+        "intro": [
+          "Big finance platforms all have charts and moving red/green numbers, so Equivox leaned into market data too. In hindsight this diluted product focus, but technically the system architecture was solid and reusable across the app."
+        ]
+      },
+      "sections": {
+        "stock-pages": {
+          "title": "Stock Pages",
+          "paragraphs": [
+            "Company pages were a centralized page with tab-based navigation and conditional layout behavior. If one card failed, the grid could reflow to preserve symmetry instead of leaving broken spacing.",
+            "Overview tab:",
+            "Other tabs:"
+          ],
+          "lists": [
+            [
+              "Price chart with timeframe selectors (cache on page exit, invalidate every 5 minutes)",
+              "Latest news card",
+              "Top 5 Issues card (custom AI feature)",
+              "Ownership card (Institutional % vs Retail %)"
+            ],
+            [
+              "Posts: feed-style list of stock-tagged posts (e.g. $TSLA routes into /company/TSLA posts tab)",
+              "News: stock-specific news feed",
+              "Earnings: reported/expected results, beat or miss, and upcoming dates",
+              "Filings: SEC filing list with direct links"
+            ]
+          ]
+        },
+        "stock-panel-carousel": {
+          "title": "Stock Panel & Carousel",
+          "paragraphs": [
+            "The stock panel on the feed page listed S&P 500 top gainers and losers with mini charts and day-scoped percentage change. Percent deltas were realtime, while the gainers/losers set refreshed hourly.",
+            "Wishlisted stocks have their own panel section. Since the panel sits to the right of the feed, market news appeared below it to keep the column visually balanced.",
+            "The stock carousel reused the same data model in a compressed format and was mounted on multiple pages below the global header."
+          ]
+        },
+        "realtime-strategy": {
+          "title": "Realtime Strategy",
+          "paragraphs": [
+            "Our market data provider only allowed one live websocket, so I built a small relay service. The relay keeps that single upstream connection to the provider. Every Equivox client opens its own websocket to the relay instead of talking to the provider directly.",
+            "Each client tells the relay which tickers it wants. If a bunch of people open Tesla at once, they all subscribe to TSLA on their relay connection. The relay still only needs one matching subscription upstream. When a trade comes in for TSLA, the relay forwards that update to every client that asked for TSLA.",
+            "The relay subscribes to a symbol upstream when at least one client still needs it. It unsubscribes upstream when no clients need it anymore. That respects the one-socket limit and still gives the app live prices."
+          ]
+        }
+      }
+    },
+    "holdings": {
+      "hero": {
+        "title": "Holdings",
+        "intro": [
+          "Users could link brokerages through Plaid so Equivox could line up verified positions with proposal mechanics (support weight, signature eligibility, etc). The idea was to add concrete weight behind proposals and open letters. In hindsight the product upside did not outweigh the privacy, trust, and \"why does this app need my brokerage?\" cost, so this whole feature is not carrying forward in Equivox v2.0. Brokerage connection is obviously read-only."
+        ]
+      },
+      "sections": {
+        "brokerage-verification-flow": {
+          "title": "Brokerage verification flow",
+          "paragraphs": [
+            "The Holdings page is simple: connect accounts, see linked institutions, and refresh verified holdings as a list of tickers with a verified flag. Brokerage connection (read-only) happens through Plaid's hosted portal in another tab, the remainder of the flow happens securely on our backend. This is vague, but the system is still in production so I am hesitant to leak hyperspecific details. This will be open sourced once I fully sunset the feature.",
+            "After a successful link with Plaid, we sync. Positions are read from the broker connection and normalized into Equivox's holdings record so the product can mark you as a current holder for tickers we recognize. We do not store anything from brokerage connections, only a simple TRUE/FALSE value for whether a user is a holder for a given ticker. Brokerage connection can be unlinked at any time."
+          ]
+        },
+        "proof-of-ownership": {
+          "title": "Proof of Ownership",
+          "paragraphs": [
+            "For those who are uncomfortable with connecting their brokerage: you can manually upload an image of stock purchases or any relevant document, with any sensitive information cropped out / blurred out. This will load into the admin section, in which we can approve you manually."
+          ]
+        }
+      }
+    },
+    "timeline": {
+      "hero": {
+        "title": "Timeline",
+        "intro": []
+      },
+      "sections": {
+        "feed": {
+          "title": "Feed",
+          "paragraphs": [
+            "The timeline mixes discussion and proposal posts into one feed sorted by creation date. It supports infinite scroll, internally paginated in batches of ten posts to keep loading smooth under normal scrolling behavior.",
+            "Feed posts support rich text and media. Posts with media still in moderation are hidden from public view until processing completes.",
+            "Image moderation is asynchronous. Video moderation follows a separate path and was not fully automated in v1, so it still required manual admin approval."
+          ]
+        },
+        "composer-media": {
+          "title": "Composer & Media",
+          "paragraphs": [
+            "Discussion composition is inline: users type and post directly from the timeline, without a dedicated page or modal.",
+            "Proposal composition starts from a button and opens a multi-step modal:",
+            "Media uploads begin with `pending` status. A dedicated service continuously polls and claims pending items in order, then sends them through AWS Rekognition for NSFW detection. Status is updated when processing completes.",
+            "Failures are handled explicitly, with rollback logic for most error paths to keep data and UX consistent."
+          ],
+          "list": ["Ticker search", "Proposal title & body", "Settings: supporter goal, drafting time, collection time"]
+        }
+      }
+    },
+    "auth-admin": {
+      "hero": {
+        "title": "Auth & Admin",
+        "intro": ["Authentication is the backbone of Equivox, as it is for most platforms."]
+      },
+      "sections": {
+        "sign-in-sign-up": {
+          "title": "Sign in / Sign up",
+          "paragraphs": [
+            "Email sign-up collects email, username, and password. Usernames are checked for availability and length. The server emails a six-digit code (SES), you enter it in a modal, and the backend creates the Supabase user and profile.",
+            "Google uses Supabase OAuth. The callback checks origin, exchanges the code, ensures profile rows exist for new OAuth users, then sends you to the feed. You can of course sign in with OAuth on an account that was created with email."
+          ]
+        },
+        "profile": {
+          "title": "Profile",
+          "paragraphs": [
+            "Profiles are public pages displaying avatar, handle, optional display name and bio. Avatars are deterministic gradients calculated off user ID.",
+            "If it is your page, you can edit settings in a modal and upload a new avatar. Below profile info are two tabs, listing posts (discussion and proposal, infinite scroll) and your comments."
+          ]
+        },
+        "admin-panel": {
+          "title": "Admin Panel",
+          "paragraphs": [
+            "Evidently an admin only route, this section of the app is not incredibly sophisticated as it's only for me to do some debugging stuff and moderation.",
+            "Its main use is media review (with previews: accept, block, delete). It also has a proposal review section for completed proposals, although any actual communication with public companies will be manual. Finally, there are some debug sections for viewing market data connections or manual invocation of various serverside flows."
+          ]
+        },
+        "settings": {
+          "title": "Settings",
+          "paragraphs": [
+            "Settings are relatively simple at the moment, a user may change his username and delete his account. Since our userbase was low, I did not immediately take the time to build password reset flows and whatnot, but such things were definitely on the list."
+          ]
+        }
+      }
+    }
+  },
+  "Akuba": {
+    "Hero": {
+      "breadcrumbProjects": "Projects",
+      "breadcrumbAkuba": "Akuba",
+      "title": "Akuba",
+      "role": "Freelance Full-Stack Developer",
+      "description": "Akuba is a curated marketplace directory for African products and sellers across Canada. Buyers browse and reach sellers through external contact methods. This page walks through the major systems delivered in the build.",
+      "liveProductLink": "View live product"
+    },
+    "FeaturesSection": {
+      "systemIndexLabel": "System Index",
+      "systemsCount": "{count} systems",
+      "heading": "Major Systems"
+    },
+    "features": {
+      "homepage": {
+        "title": "Homepage",
+        "summary": "Admin-curated featured content and category entry on the public homepage.",
+        "tabletIntro": "The homepage is editorial, not algorithmic: admins pick featured sellers and products and set category order from the storefront panel.\n\nFeatured carousels and a category teaser grid feed into the wider bilingual catalog."
+      },
+      "search": {
+        "title": "Search",
+        "summary": "Product and seller keyword search with a shared filter layer.",
+        "tabletIntro": "Search runs from the header on one results route with a Products/Sellers scope switch.\n\nProduct results reuse the same URL-synced filters as category browse, storefront grids, and favorites; seller search is narrower, with market filter only."
+      },
+      "listings": {
+        "title": "Listings",
+        "summary": "Product pages, seller storefronts, and buyer favorites.",
+        "tabletIntro": "Listings covers where browse ends: product contact handoff, storefront identity and catalog, and saved products for signed-in buyers.\n\nContact methods are configured once in seller tools and reused on the storefront and product page."
+      },
+      "seller-application": {
+        "title": "Seller Applications",
+        "summary": "Seller intake, admin review, and application status tracking.",
+        "tabletIntro": "Seller approval gates public visibility, not dashboard access. A single submit creates the pending profile and application record in one transaction.\n\nAdmins review in a split inbox; sellers track status from the dashboard while pending or after rejection."
+      },
+      "seller-dashboard": {
+        "title": "Seller Dashboard",
+        "summary": "Seller profile, listing builder, and image uploads.",
+        "tabletIntro": "The dashboard opens on application, not approval, so sellers can build profile, contact methods, and a full catalog while pending.\n\nPlain visibility status labels make clear what will go live once the seller is approved."
+      },
+      "admin-curation": {
+        "title": "Admin Curation",
+        "summary": "Homepage, category, and market editing without deploys.",
+        "tabletIntro": "Admins control featured ordering, bilingual taxonomy, and regional markets from the dashboard.\n\nThe tooling is flat-permission and sized for a one-person admin team: edit, reorder, toggle, save."
+      },
+      "moderation": {
+        "title": "Moderation",
+        "summary": "User reports and admin enforcement on live listings.",
+        "tabletIntro": "Listings go live on seller approval, so moderation is reactive: something is already public when a report comes in.\n\nBuyers flag from the content they are viewing; admins triage and enforce from a split inbox."
+      },
+      "auth-identity": {
+        "title": "Auth & Identity",
+        "summary": "Action-gated auth, buyer settings, and seller application entry.",
+        "tabletIntro": "Auth gates identity to actions, not catalog browse. Accounts unlock favorites, reviews, reporting, and seller application entry.\n\nSign-in arrives via modal when an action requires it, or via a full page for bookmarked protected routes."
+      }
+    }
+  },
+  "AkubaPages": {
+    "homepage": {
+      "hero": {
+        "title": "Homepage",
+        "intro": ["The homepage is a simple curated page with featured products/sellers and manageable stats."]
+      },
+      "sections": {
+        "featured-content": {
+          "title": "Featured Content",
+          "paragraphs": [
+            "Featured sellers and products are hand-picked in admin storefront curation. Each carousel only includes listings that already pass the same public visibility gates as search and category browse: approved seller, visible listing, clear moderation, active category."
+          ]
+        },
+        "shop-by-category": {
+          "title": "Shop by Category",
+          "paragraphs": [
+            "This is a simple paginated grid page that shows bilingual category cards. Their order can be determined by the admin dashboard's storefront section. Each card has the potential to have image sliders if an admin chooses to provide multiple pictures."
+          ]
+        }
+      }
+    },
+    "search": {
+      "hero": {
+        "title": "Search",
+        "intro": [
+          "Search handles product keyword lookup and seller name lookup from the header, on a single results route with a products/sellers scope switch."
+        ]
+      },
+      "sections": {
+        "product-search": {
+          "title": "Product Search",
+          "paragraphs": [
+            "Product search runs against listing titles on the server. It handles exact matches, partial input, and typos reasonably well through Postgres full-text search and fuzzy matching, with a relevance score deciding default result order.",
+            "Results only include publicly visible listings: approved seller, visible product, clear moderation, active category. Same gates as homepage featured content and category browse. The results page reuses the standard product card grid.",
+            "Buyers can stack the shared product filters and switch sort to price. Search defaults to relevance, other product grids default to price. When no market filter is active, the buyer's selected header market soft-prioritizes local sellers in the result order without hiding everyone else."
+          ]
+        },
+        "seller-search": {
+          "title": "Seller Search",
+          "paragraphs": [
+            "Seller search matches approved shops by business name and description, with extra typo tolerance on the business name. Results use the same seller cards as the seller directory, with live product count and review average attached.",
+            "The filter surface is lighter than products: market only. Buyers can hard-filter to one region, or leave market open and let the header selection soft-prioritize local matches. Empty states distinguish a bad query from a query that matched nothing under an active market filter."
+          ]
+        },
+        "filtering": {
+          "title": "Filtering",
+          "paragraphs": [
+            "Product filters are shared across search, category pages, seller storefront grids, and favorites. Filter state lives in the URL and updates optimistically on the client while navigation catches up, so toggling category, price, availability, origin, or market does not feel laggy.",
+            "Active selections show as removable chips, with a clear-all path when a combination returns nothing. Category is hidden on category browse, where the page already fixes taxonomy. Search alone adds a Relevance sort option.",
+            "Price covers min/max bounds and pricing type (fixed vs contact for price). Origin is a searchable country picker. Desktop exposes one control per dimension;, whereas mobile collapses the full form into a modal."
+          ]
+        }
+      }
+    },
+    "listings": {
+      "hero": {
+        "title": "Listings",
+        "intro": [
+          "Listings are a catch-all word for product pages, seller storefronts, favorites page, etc. Most of these pages have a shared \"grid layout\" for cards, which has filters, pagination and ghost loading."
+        ]
+      },
+      "sections": {
+        "product-page": {
+          "title": "Product Page",
+          "paragraphs": [
+            "This is a standard product page as you'd expect from a marketplace listing, with a \u201cContact Seller\u201d CTA rather than purchase actions. Product pages have an image gallery, product info, a description and reviews. Reviews are seller-scoped, rather than product-scoped."
+          ]
+        },
+        "seller-storefront": {
+          "title": "Seller Storefront",
+          "paragraphs": [
+            "The storefront is the seller's public shop: banner and logo identity, market location, inline contact methods, and reviews above the catalog. Contact values match the dashboard configuration, emphasizing the primary contact method. The catalog follows our same shared grid layout, with its built-in features."
+          ]
+        },
+        "my-favorites": {
+          "title": "Favorites",
+          "paragraphs": [
+            "Favorites are currently one of the main reasons to create a buyer account. Signed-in visitors favorite directly on listing cards. The heart toggles (save buttons) update optimistically across the platform."
+          ]
+        }
+      }
+    },
+    "seller-application": {
+      "hero": {
+        "title": "Seller Applications",
+        "intro": [
+          "Akuba only accepts serious verified sellers. That is why to become one, you must fill out an application form. Whilst an application is being processed, the seller is free to set up his profile and products in the dashboard. Once accepted, rejected or suspended, the seller will recieve a notification by email. Dashboard access is not tied to approval state, but public product/seller page visibility is."
+        ]
+      },
+      "sections": {
+        "become-a-seller": {
+          "title": "Become a Seller",
+          "paragraphs": [
+            "The apply flow is a three-step form asking various information about your store, nothing sensitive. Some available information can prepopulate the form to improve UX. Step navigiation is permissive, full validation runs on submit and sends the seller back to the first step that fails.",
+            "Business Info captures category, operating model, product sourcing, and compliance attestations (food safety where relevant, photo ownership, marketplace rules). Documents requires at least one sample product image and accepts an optional logo. Files upload through signed URLs and block submit while any upload is still in flight."
+          ]
+        },
+        "application-review": {
+          "title": "Application Review",
+          "paragraphs": [
+            "Admin Applications is a split inbox like Moderation: filterable list on the left, full application on the right. Tabs cover pending, approved, rejected, and withdrawn states, with search across applicant and business names.",
+            "Detail view surfaces contact info, business answers, compliance responses, and sample product images for vetting. Market assignment happens here before approval, but if left unassigned sellers can set it themselves. Products inherit the seller's market. Review ends with an optional note to the applicant, along with action buttons."
+          ]
+        },
+        "application-status": {
+          "title": "Application Status",
+          "paragraphs": [
+            "The dashboard Application section is only available while a seller is pending or rejected. Approved sellers are routed away from it automatically.",
+            "Pending state shows a review-in-progress callout above a read-only copy of what was submitted, nudging sellers toward profile and catalog prep while they wait. Rejected state surfaces the admin review note when one was left, plus a path to re-apply. The section disappears once a seller is approved."
+          ]
+        }
+      }
+    },
+    "seller-dashboard": {
+      "hero": {
+        "title": "Seller Dashboard",
+        "intro": [
+          "Akuba's seller dashboard is a fully custom page where sellers manage their storefront and products. Sellers have immediate access to their dashboards upon submitting their seller application form, in which they can track their status and will be notified of the approval decision through email."
+        ]
+      },
+      "sections": {
+        "profile": {
+          "title": "Profile Section",
+          "paragraphs": [
+            "The dashboard's profile section is where sellers configure their storefront information and images, along with their contact methods. Again, the marketplace is a listing directory, so payments happen externally through contact methods.",
+            "The dashboard is fully custom with unsaved changes warnings, localized error handling, image compression/optimization, ghost loading, custom components, etc. Very few unecessary packages were used in this platform."
+          ]
+        },
+        "product-builder": {
+          "title": "Product Builder",
+          "paragraphs": [
+            "The dashboard's product section is a two-pane workspace, double sidebars baby! In all seriousness, this did seem to be the most efficient way of handling this. In case you're wondering, all dashboards and sections are indeed mobile responsive, it's just slightly more convoluted with tabs and the hamburger menu, but it's fairly intuitive.",
+            "It's a pretty standard builder that benefits from everything I said before: unsaved changes warnings, error handling, etc etc. You can make all your products without being approved yet. You and any admin can access your public pages (product/store), but they will only be available to users once you are approved. These verifications all happen on the server, there is no bypassing. In fact, nearly everything goes through the server in this platform. I had 6 weeks to build Akuba, I opted for verbose predictable defensive code at the cost of perhaps more optimal performant code."
+          ]
+        },
+        "image-pipeline": {
+          "title": "Image Pipeline",
+          "paragraphs": [
+            "One morning late into development, I opened Supabase and saw that I'd used all my egress for the Free Plan. This had never happened to me before, and I realized my images were horribly unoptimized. Some images were stored in Supabase at up to 5MB, which is insane.",
+            "So, I did a global rework of all the image handling for the entire platform, making sure all uploaded images are compressed and optimized within reason. I managed to bring file sizes down considerably, ranging in the low KB to a few hundred KB for most images.",
+            "Images in private buckets (which is almost everything) are only accessible via server-issued signed URLs, where the server can enforce auth, ownership, rate limiting and whatnot."
+          ]
+        }
+      }
+    },
+    "admin-curation": {
+      "hero": {
+        "title": "Admin Curation",
+        "intro": [
+          "My client wanted the homepage to be manually curated. Seeing as the app does not use a CMS, I built an admin section where he can manage featured sellers and products, along with stat and section visibility."
+        ]
+      },
+      "sections": {
+        "storefront": {
+          "title": "Storefront",
+          "paragraphs": [
+            "The admin dashboard's storefront section is the homepage's control panel. Admins can control category order in grids and headers, which categories are primary, which stats should be visible, stat values, and featured listings.",
+            "Featured products and sellers use a drag and drop editor for ordering and lookup, and save when ready. Stats and trust indicators have toggleable visibility to avoid boasting stats we don't currently have, but know will be implemented in the future (such as payments and delivery)."
+          ]
+        },
+        "categories": {
+          "title": "Categories",
+          "paragraphs": [
+            "This is a straightforward builder to create or deactivate categories. To avoid the many complexities of dynamically translated user-generated content, categories have explicit English/French input fields for title and description. This is indeed not very scalable if we want to add more languages, but I believe it's an adequate solution for the current scale and scope of the project.",
+            "Categories are soft deleted by deactivating, in which products from a deactivated category are still listed on seller pages, but not discoverable in buyer-facing browse. New products evidently cannot be created under a hidden category."
+          ]
+        },
+        "markets": {
+          "title": "Markets",
+          "paragraphs": [
+            "Buyers pick a market (city/region) from the header. Browse results and featured content prioritizes sellers and products in that market. Purchases happen externally, so having sellers that are relevant and local to where you live is important.",
+            "Admins create markets with bilingual names, similar to the categories, and can set a default market for the platform. Simply said, markets are region-scoped soft filters."
+          ]
+        }
+      }
+    },
+    "moderation": {
+      "hero": {
+        "title": "Moderation",
+        "intro": [
+          "Akuba has a moderation system where users can report products, sellers and reviews. They can provide extra details in the submission modal, and admins can review and take action directly from admin dashboard report inbox."
+        ]
+      },
+      "sections": {
+        "report-intake": {
+          "title": "Report Intake",
+          "paragraphs": [
+            "All user-generated content has a little three dots somewhere with a dropdown of options such as: edit, delete, report. Users cannot report their own content. Upon reporting, you can select a number of reasons such as category and pricing issues, fraud, misleading, etc. If a user files numerous times on their own open report, the earlier one is superseded as not to allow the admin moderation inbox to fill with duplicates."
+          ]
+        },
+        "moderation-inbox": {
+          "title": "Moderation Inbox",
+          "paragraphs": [
+            "This is a straightforward inbox with a side panel of reports (filtered by panel tab), with report content on the right. An admin may see the report information, as well as the direct information of what is being reported. Admins can take action directly in this editor, dismissing/resolving the issue, or hiding the reported item. A reported seller may be hidden then suspended, for instance."
+          ]
+        }
+      }
+    },
+    "auth-identity": {
+      "hero": {
+        "title": "Auth & Identity",
+        "intro": []
+      },
+      "sections": {
+        "sign-in-register": {
+          "title": "Sign In & Register",
+          "paragraphs": [
+            "Authentication currently covers:",
+            "Accessing auth-gated pages redirects to the auth page, whereas attempting an auth action on a public page simply opens an auth modal. Auth-gated pages are handled at the middleware level."
+          ],
+          "list": ["Login", "Registration", "Google sign-in", "Forgot password flow"]
+        },
+        "account-settings": {
+          "title": "Account Settings",
+          "paragraphs": [
+            "User settings are pretty straightforward, a user can modify his display name and profile image for reviews, as well as change his password. If you've signed up with Google, your profile image will automatically be synced to your Google account's profile image."
+          ]
+        }
+      }
+    }
+  },
+  "CardKit": {
+    "demo": {
+      "kit-demo": {
+        "label": "Kit Demo",
+        "KitDemoCard3D": {
+          "title": "Card Kit Demo",
+          "subtitle": "Reference card for the portable mock workflow",
+          "badge": "demo",
+          "panelTitle": "Mock panel",
+          "input": {
+            "label": "Status",
+            "value": "Ready for preview"
+          },
+          "primaryAction": "Primary action",
+          "secondaryAction": "Secondary"
+        }
+      }
+    },
+    "equivox": {
+      "holdings-plaid": {
+        "label": "Holdings — Plaid",
+        "mockData": {
+          "PLAID_INSTITUTIONS": [
+            {
+              "name": "Fidelity",
+              "subtitle": "Multiple available"
+            },
+            {
+              "name": "Charles Schwab",
+              "subtitle": "www.schwab.com"
+            },
+            {
+              "name": "Interactive Brokers",
+              "subtitle": "www.interactivebrokers.com"
+            },
+            {
+              "name": "Robinhood",
+              "subtitle": "www.robinhood.com"
+            },
+            {
+              "name": "Wealthsimple",
+              "subtitle": "www.wealthsimple.com"
+            }
+          ]
+        },
+        "HoldingsPlaidCard3D": {
+          "title": "Select your institution",
+          "searchInput": "fidelity"
+        }
+      },
+      "holdings-proof": {
+        "label": "Holdings — Proof of Ownership",
+        "mockData": {
+          "RECENT_PROOFS": [
+            {
+              "ticker": "AAPL",
+              "submittedAt": "Today, 10:42 AM",
+              "status": "under review"
+            },
+            {
+              "ticker": "NVDA",
+              "submittedAt": "2d ago",
+              "status": "verified"
+            },
+            {
+              "ticker": "TSLA",
+              "submittedAt": "5d ago",
+              "status": "needs update"
+            }
+          ],
+          "PROOF_KPI": {
+            "verified": 18,
+            "pending": 3
+          },
+          "PROOF_FORM_DEFAULTS": {
+            "ticker": "AAPL"
+          }
+        },
+        "HoldingsProofOfOwnershipCard3D": {
+          "title": "Proof of Ownership",
+          "subtitle": "Upload clear evidence of your holdings to unlock verified trust indicators.",
+          "kpiPills": {
+            "verified": "verified",
+            "pending": "pending"
+          },
+          "submitPanel": {
+            "title": "Submit New Proof",
+            "tickerLabel": "Ticker",
+            "uploadText": "Click or drag an image here",
+            "checklist": ["✓ Name visible", "✓ Ticker visible", "✓ Share count visible"],
+            "submitButton": "Submit Proof"
+          },
+          "timelinePanel": {
+            "title": "Verification Timeline",
+            "tickerPrefix": "$",
+            "helpCard": {
+              "title": "Proof Tips",
+              "text": "Crop account balances if needed. Keep your name, ticker, and share quantity readable."
+            }
+          }
+        }
+      },
+      "timeline-posts": {
+        "label": "Timeline — Feed",
+        "mockData": {
+          "TIMELINE_MOCK_POSTS": [
+            {
+              "username": "alpha_investor",
+              "timeAgo": "2h ago",
+              "type": "discussion",
+              "likeCount": 24,
+              "replyCount": 6
+            },
+            {
+              "username": "media_breakdown",
+              "timeAgo": "5h ago",
+              "type": "discussion",
+              "mediaCount": 4,
+              "likeCount": 64,
+              "replyCount": 21
+            },
+            {
+              "username": "polling_quant",
+              "timeAgo": "3d ago",
+              "type": "discussion",
+              "pollOptions": [
+                {
+                  "label": "Quarterly buybacks + hold",
+                  "votes": 47
+                },
+                {
+                  "label": "Dividend raise only",
+                  "votes": 29
+                },
+                {
+                  "label": "Reinvest fully into R&D",
+                  "votes": 18
+                }
+              ],
+              "likeCount": 88,
+              "replyCount": 0
+            },
+            {
+              "username": "combo_sampler",
+              "timeAgo": "12h ago",
+              "type": "discussion",
+              "mediaCount": 3,
+              "pollOptions": [
+                {
+                  "label": "More coverage of earnings",
+                  "votes": 31
+                },
+                {
+                  "label": "More focus on filings",
+                  "votes": 27
+                },
+                {
+                  "label": "Mix it up across themes",
+                  "votes": 22
+                }
+              ],
+              "likeCount": 41,
+              "replyCount": 9
+            },
+            {
+              "username": "proposal_builder",
+              "timeAgo": "1d ago",
+              "type": "proposal",
+              "title": "Standardize risk disclosures for new listings",
+              "likeCount": 15,
+              "replyCount": 3
+            },
+            {
+              "username": "long_term_holder",
+              "timeAgo": "1d ago",
+              "type": "discussion",
+              "mediaCount": 2,
+              "likeCount": 5,
+              "replyCount": 1
+            },
+            {
+              "username": "value_trader",
+              "timeAgo": "20h ago",
+              "type": "discussion",
+              "likeCount": 2,
+              "replyCount": 4
+            },
+            {
+              "username": "threadline_persist",
+              "timeAgo": "3d ago",
+              "type": "proposal",
+              "title": "Add a watchlist analytics panel for sector moves",
+              "likeCount": 9,
+              "replyCount": 2
+            },
+            {
+              "username": "ghost_gains",
+              "timeAgo": "8h ago",
+              "type": "discussion",
+              "mediaCount": 5,
+              "likeCount": 33,
+              "replyCount": 7
+            },
+            {
+              "username": "reply_ready",
+              "timeAgo": "6h ago",
+              "type": "discussion",
+              "pollOptions": [
+                {
+                  "label": "Optimize alerts for volatility",
+                  "votes": 26
+                },
+                {
+                  "label": "Add weekly digest emails",
+                  "votes": 19
+                },
+                {
+                  "label": "Let users pin topics to the feed",
+                  "votes": 14
+                }
+              ],
+              "likeCount": 12,
+              "replyCount": 8
+            }
+          ],
+          "TIMELINE_FEED_CONSTANTS": {
+            "notificationBadgeCount": 3
+          }
+        },
+        "TimelinePostsCard3D": {
+          "title": "Timeline",
+          "notificationsTitle": "Notifications (mock)"
+        },
+        "PostCard": {
+          "usernamePrefix": "@",
+          "shareButton": "Share",
+          "mediaOverlayPrefix": "+",
+          "pollVoteCount": {
+            "singular": "vote",
+            "plural": "votes"
+          }
+        }
+      },
+      "company-realtime": {
+        "label": "Market Data — Realtime",
+        "mockData": {
+          "REALTIME_COMPANY": {
+            "ticker": "NVDA",
+            "name": "NVIDIA Corporation",
+            "logoLetter": "N"
+          },
+          "REALTIME_KPIS": [
+            {
+              "label": "Market Cap",
+              "value": "$2.99T"
+            },
+            {
+              "label": "P/E",
+              "value": "67.40"
+            },
+            {
+              "label": "52W",
+              "value": "$153 / $62"
+            }
+          ],
+          "REALTIME_TICK_LOOP": [
+            {
+              "price": 121.37,
+              "percent": 0.82
+            },
+            {
+              "price": 121.89,
+              "percent": 1.24
+            },
+            {
+              "price": 121.52,
+              "percent": 0.95
+            },
+            {
+              "price": 120.98,
+              "percent": 0.41
+            },
+            {
+              "price": 121.15,
+              "percent": 0.58
+            },
+            {
+              "price": 121.94,
+              "percent": 1.31
+            },
+            {
+              "price": 121.48,
+              "percent": 0.91
+            },
+            {
+              "price": 121.02,
+              "percent": 0.47
+            }
+          ]
+        },
+        "CompanyRealtime3DCard": {
+          "tickerPrefix": "$",
+          "chartSectionTitle": "Live"
+        }
+      },
+      "company-page": {
+        "label": "Market Data — Stock Page",
+        "mockData": {
+          "COMPANY_PAGE_INFO": {
+            "ticker": "NVDA",
+            "name": "NVIDIA Corporation",
+            "logoLetter": "N",
+            "price": "$121.37"
+          },
+          "COMPANY_PAGE_KPIS": [
+            {
+              "label": "Market Cap",
+              "value": "$2.99T"
+            },
+            {
+              "label": "P/E Ratio",
+              "value": "67.40"
+            },
+            {
+              "label": "52W High / Low",
+              "value": "$153.13 / $62.12"
+            },
+            {
+              "label": "Next Earnings",
+              "value": "May 28"
+            }
+          ],
+          "COMPANY_PAGE_TABS": ["Overview", "Posts", "News", "Earnings", "Filings"],
+          "COMPANY_PAGE_TIMEFRAMES": ["1D", "5D", "1M", "6M", "1Y", "Max"],
+          "COMPANY_PAGE_NEWS": [
+            "NVIDIA expands Blackwell roadmap in enterprise partnerships",
+            "Analysts raise growth outlook after guidance update",
+            "Data center demand remains resilient into next quarter"
+          ],
+          "COMPANY_PAGE_OWNERSHIP": [
+            {
+              "type": "Retail Ownership",
+              "percentage": "36.8%",
+              "description": "Individual investors and retail traders"
+            },
+            {
+              "type": "Institutional/Insider Ownership",
+              "percentage": "63.2%",
+              "description": "Funds, pensions, and institutional holders"
+            }
+          ]
+        },
+        "CompanyPageSections": {
+          "CompanyHeaderMock": {
+            "tickerPrefix": "$",
+            "priceLabel": "Price",
+            "watchlistButton": "Add to Watchlist"
+          },
+          "TabsMock": {
+            "activeTab": "Overview"
+          },
+          "ChartMock": {
+            "title": "Price Chart"
+          },
+          "Top5IssuesEmptyMock": {
+            "title": "Key Risks & Opportunities",
+            "emptyStateTitle": "Ready to analyze NVIDIA?",
+            "emptyStateDescription": "Get AI-powered insights on the top risks and opportunities facing this company.",
+            "analyzeButton": "Analyze Company"
+          },
+          "LatestNewsMock": {
+            "title": "Latest News",
+            "viewAllButton": "View All →",
+            "source": "YAHOO",
+            "timeAgo": "3h ago"
+          },
+          "OwnershipMock": {
+            "title": "Ownership Breakdown"
+          }
+        }
+      },
+      "company-stock-panel": {
+        "label": "Market Data — Stock Panel",
+        "mockData": {
+          "STOCK_PANEL_TOP_GAINERS": [
+            {
+              "symbol": "IOVA",
+              "percent": 12.01
+            },
+            {
+              "symbol": "EMAT",
+              "percent": 14.69
+            },
+            {
+              "symbol": "IOT",
+              "percent": 19.54
+            },
+            {
+              "symbol": "AVAV",
+              "percent": 4.19
+            }
+          ],
+          "STOCK_PANEL_TOP_LOSERS": [
+            {
+              "symbol": "LITE",
+              "percent": -14.19
+            },
+            {
+              "symbol": "MEOH",
+              "percent": -12.66
+            },
+            {
+              "symbol": "BE",
+              "percent": -15.5
+            },
+            {
+              "symbol": "APLD",
+              "percent": -10.5
+            }
+          ],
+          "STOCK_PANEL_TOOLTIP": "Top gainers and losers (S&P 500 only at the moment) updated every 1 hour"
+        },
+        "StockPanelSections": {
+          "StockPanelSection": {
+            "titles": ["Top Gainers", "Top Losers"]
+          }
+        },
+        "CompanyStockPanel3DCard": {
+          "title": "Markets at a Glance"
+        }
+      },
+      "proposal-support": {
+        "label": "Proposals — Support",
+        "mockData": {
+          "PROPOSAL_SUPPORT_STATS": {
+            "current": 8462,
+            "goal": 12000,
+            "percent": 71
+          },
+          "PROPOSAL_SUPPORT_COMPANY": {
+            "ticker": "MSFT",
+            "name": "Microsoft Corporation",
+            "sector": "Technology",
+            "industry": "Semiconductors"
+          }
+        },
+        "ProposalSupportSections": {
+          "PhaseBarMock": {
+            "phases": ["Support", "Drafting", "Signatures", "Submitted"]
+          },
+          "GeneralIdeaCardMock": {
+            "createdByLabel": "Created by",
+            "creatorUsername": "@proposal_architect",
+            "companyLabel": "Company",
+            "ticker": "$MSFT",
+            "createdLabel": "Created",
+            "createdValue": "2 days ago",
+            "sectionTitle": "General Idea",
+            "readMore": "Read more"
+          },
+          "SupportCardMock": {
+            "title": "Back this proposal",
+            "supportersLabel": "supporters",
+            "supportButton": "Support",
+            "verifyHoldingsButton": "Verify holdings",
+            "shareButton": "Share",
+            "viewAllSupporters": "View all supporters"
+          },
+          "CompanyCardMock": {
+            "tickerPrefix": "$",
+            "seeMore": "See more",
+            "sectorLabel": "Sector",
+            "industryLabel": "Industry"
+          }
+        }
+      },
+      "proposal-drafting": {
+        "label": "Proposals — Drafting",
+        "mockData": {
+          "PROPOSAL_DRAFTING_DRAFTS": [
+            {
+              "author": "macro_builder",
+              "votes": 613,
+              "createdAt": "5h ago",
+              "title": "Prioritize capital allocation + buyback cadence",
+              "isTop": true
+            },
+            {
+              "author": "thesis_operator",
+              "votes": 402,
+              "createdAt": "2h ago",
+              "title": "Alternative timeline with staged execution milestones"
+            }
+          ]
+        },
+        "ProposalDraftingCard3D": {
+          "title": "Drafting",
+          "timer": {
+            "icon": "⏳",
+            "label": "Ends in",
+            "time": "10:42:19"
+          },
+          "subtitle": "Refine the proposal while it's gathering support. The highest-voted draft is selected at the deadline.",
+          "sortByLabel": "Sort by",
+          "sortByValue": "Top Rated",
+          "composeButton": "Compose Draft"
+        },
+        "ProposalDraftingSections": {
+          "DraftCardMock": {
+            "draftedByLabel": "Drafted by",
+            "votesLabel": "Votes",
+            "createdLabel": "Created",
+            "topDraftBadge": "Top Draft",
+            "readMore": "Read more",
+            "voteUp": "▲",
+            "voteDown": "▼",
+            "createVariation": "Create variation"
+          }
+        }
+      },
+      "proposal-signatures": {
+        "label": "Proposals — Signatures & Submission",
+        "mockData": {
+          "PROPOSAL_SUBMISSION_METRICS": [
+            {
+              "label": "Company response",
+              "value": "Pending"
+            },
+            {
+              "label": "Supporters watching",
+              "value": "3,124"
+            },
+            {
+              "label": "Updates posted",
+              "value": "2"
+            }
+          ],
+          "PROPOSAL_SUBMISSION_TIMELINE": [
+            {
+              "title": "Submission package sent",
+              "time": "Yesterday"
+            },
+            {
+              "title": "Acknowledgement requested",
+              "time": "18h ago"
+            },
+            {
+              "title": "Community update drafted",
+              "time": "4h ago"
+            }
+          ]
+        },
+        "ProposalSignaturesSections": {
+          "SubmissionStatusMock": {
+            "title": "Your proposal is being submitted by Equivox",
+            "submittedLabel": "Submitted",
+            "submittedValue": "1 day ago",
+            "statusIcon": "✓",
+            "statusText": "Sent to company"
+          },
+          "SubmittedDraftMock": {
+            "titlePrefix": "Proposal for",
+            "ticker": "$MSFT"
+          },
+          "FollowUpDashboardMock": {
+            "title": "Submission Tracker",
+            "badge": "Live follow-up",
+            "emailChainTitle": "Email chain"
+          }
+        }
+      },
+      "discussion-page": {
+        "label": "Discussions — Post Page",
+        "mockData": {
+          "DISCUSSION_PAGE_THREADS": [
+            {
+              "username": "long_term_holder",
+              "timeAgo": "1 day ago",
+              "likeCount": 5,
+              "hasReplies": true
+            },
+            {
+              "username": "value_trader",
+              "timeAgo": "20h ago",
+              "likeCount": 2,
+              "hasReplies": false
+            }
+          ]
+        },
+        "DiscussionPageCard3D": {
+          "postUsername": "@mock_investor",
+          "postTimeAgo": "2 days ago",
+          "likeCount": "24",
+          "replyCount": "2",
+          "startThreadButton": "Start a thread",
+          "shareButton": "Share"
+        },
+        "DiscussionPageSections": {
+          "MockThreadNode": {
+            "usernamePrefix": "@",
+            "replyAction": "Reply",
+            "collapseAction": "Collapse",
+            "firstAction": "First",
+            "nestedReply": {
+              "username": "@another_user",
+              "timeAgo": "16h ago"
+            }
+          }
+        }
+      },
+      "discussion-threads": {
+        "label": "Discussions — Threads",
+        "mockData": {
+          "DISCUSSION_THREADS_TREE": [
+            {
+              "username": "depth_maxxer",
+              "timeAgo": "8h ago",
+              "likeCount": 29,
+              "replies": [
+                {
+                  "username": "cap_table_zen",
+                  "timeAgo": "7h ago",
+                  "likeCount": 12,
+                  "replies": [
+                    {
+                      "username": "recursive_alpha",
+                      "timeAgo": "6h ago",
+                      "likeCount": 6,
+                      "replies": [
+                        {
+                          "username": "nested_reply_1",
+                          "timeAgo": "5h ago",
+                          "likeCount": 4,
+                          "showComposer": true,
+                          "replies": [
+                            {
+                              "username": "and_so_on",
+                              "timeAgo": "4h ago",
+                              "likeCount": 2
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "username": "side_branch",
+                      "timeAgo": "5h ago",
+                      "likeCount": 3
+                    }
+                  ]
+                },
+                {
+                  "username": "threadline_persist",
+                  "timeAgo": "3h ago",
+                  "likeCount": 8
+                }
+              ]
+            }
+          ]
+        },
+        "DiscussionThreadsSections": {
+          "ReplyComposerMock": {
+            "placeholder": "Write your reply...",
+            "formatToggle": "Aa",
+            "cancelButton": "Cancel",
+            "submitButton": "Submit"
+          },
+          "MockThreadNode": {
+            "usernamePrefix": "@",
+            "replyAction": "Reply",
+            "collapseAction": "Collapse",
+            "rootAction": "Root"
+          }
+        }
+      },
+      "discussion-media": {
+        "label": "Discussions — Media",
+        "DiscussionMediaCard3D": {
+          "username": "@media_breakdown",
+          "timeAgo": "5 days ago",
+          "mediaOverlayPrefix": "+",
+          "mediaOverlayCount": 3,
+          "likeCount": "64",
+          "replyCount": "21",
+          "shareButton": "Share"
+        }
+      },
+      "discussion-polling": {
+        "label": "Discussions — Polling",
+        "mockData": {
+          "DISCUSSION_POLLING_OPTIONS": [
+            {
+              "label": "Quarterly buybacks + hold",
+              "votes": 47
+            },
+            {
+              "label": "Dividend raise only",
+              "votes": 29
+            },
+            {
+              "label": "Reinvest fully into R&D",
+              "votes": 18
+            }
+          ]
+        },
+        "DiscussionPollingCard3D": {
+          "username": "@polling_quant",
+          "timeAgo": "3 days ago",
+          "totalVotes": 94,
+          "voteCountLabel": "votes",
+          "likeCount": "88",
+          "replyCount": "0",
+          "shareButton": "Share"
+        }
+      },
+      "timeline-composer": {
+        "label": "Timeline — Composer",
+        "mockData": {
+          "TIMELINE_COMPOSER_POLL_OPTIONS": ["Tighter filing coverage", "More earnings deep-dives", "Both equally"]
+        },
+        "TimelineComposerCard3D": {
+          "title": "Timeline composer",
+          "draftBadge": "Draft",
+          "pollButton": "Poll",
+          "proposalButton": "Proposal",
+          "charMeta": "1845 left",
+          "postButton": "Post"
+        },
+        "TimelineComposerSections": {
+          "DraftTextMock": {
+            "lines": [
+              "Watching semis into next week. Seeing unusual options flow on two names.",
+              "Curious if sentiment is running ahead of fundamentals here..."
+            ]
+          },
+          "PollComposerMock": {
+            "title": "Poll",
+            "addOption": "+ Add option",
+            "optionsMeta": "3/6 options",
+            "removeOption": "x"
+          }
+        }
+      },
+      "auth-sign-up": {
+        "label": "Auth — Sign Up",
+        "AuthSignUpSections": {
+          "AuthSignUpFormMock": {
+            "title": "Create your account",
+            "subtitle": "Join Equivox in minutes.",
+            "tabs": {
+              "logIn": "Log In",
+              "signUp": "Sign Up"
+            },
+            "oauthButton": "Sign up with Google",
+            "divider": "or",
+            "fields": {
+              "email": {
+                "label": "Email",
+                "value": "you@example.com"
+              },
+              "username": {
+                "label": "Username",
+                "value": "alpha_investor"
+              },
+              "password": {
+                "label": "Password",
+                "value": "Create a strong password"
+              }
+            },
+            "submitButton": "Create account",
+            "tosNote": "By signing up, you agree to our",
+            "tosLinks": ["Terms of Service", "Privacy Policy"],
+            "tosConjunction": "and"
+          }
+        }
+      },
+      "auth-profile": {
+        "label": "Auth — Profile",
+        "mockData": {
+          "AUTH_PROFILE_USER": {
+            "username": "alpha_investor",
+            "displayName": "John Doe",
+            "bio": "Long-horizon investor focused on semis, infra software, and compounding businesses."
+          },
+          "AUTH_PROFILE_POSTS": [
+            {
+              "username": "alpha_investor",
+              "timeAgo": "2h ago",
+              "likes": 24,
+              "replies": 6
+            },
+            {
+              "username": "alpha_investor",
+              "timeAgo": "1d ago",
+              "likes": 58,
+              "replies": 14
+            },
+            {
+              "username": "alpha_investor",
+              "timeAgo": "3d ago",
+              "likes": 12,
+              "replies": 3
+            }
+          ]
+        },
+        "AuthProfileCard3D": {
+          "usernamePrefix": "@",
+          "stats": [
+            {
+              "count": "143",
+              "label": "posts"
+            },
+            {
+              "count": "1.2k",
+              "label": "followers"
+            },
+            {
+              "count": "219",
+              "label": "following"
+            }
+          ],
+          "tabs": ["Posts", "Comments"]
+        },
+        "AuthProfileSections": {
+          "ProfilePostCard": {
+            "usernamePrefix": "@",
+            "shareButton": "Share"
+          }
+        }
+      },
+      "auth-admin": {
+        "label": "Auth — Admin",
+        "mockData": {
+          "AUTH_ADMIN_MEDIA_ITEMS": [
+            {
+              "type": "image",
+              "status": "pending",
+              "user": "alpha_investor"
+            },
+            {
+              "type": "video",
+              "status": "review",
+              "user": "media_breakdown"
+            },
+            {
+              "type": "image",
+              "status": "failed",
+              "user": "reply_ready"
+            }
+          ],
+          "AUTH_ADMIN_STATS": [
+            {
+              "label": "Pending",
+              "value": "6"
+            },
+            {
+              "label": "Review",
+              "value": "3"
+            },
+            {
+              "label": "Failed",
+              "value": "2"
+            },
+            {
+              "label": "Blocked",
+              "value": "1"
+            }
+          ]
+        },
+        "AuthAdminSections": {
+          "AuthAdminSidebarMock": {
+            "title": "Admin",
+            "nav": [
+              {
+                "label": "Media",
+                "badge": "12"
+              },
+              {
+                "label": "Proposals"
+              },
+              {
+                "label": "Finnhub Relay"
+              },
+              {
+                "label": "Edge Functions"
+              },
+              {
+                "label": "Proof of Ownership"
+              },
+              {
+                "label": "Pending Tickers"
+              }
+            ]
+          },
+          "AuthAdminContentMock": {
+            "title": "Media Moderation",
+            "subtitle": "Review and manage queued media before it appears publicly.",
+            "mediaMetaPrefix": "@",
+            "actions": ["Accept", "Block", "Delete"],
+            "finnhubRelay": {
+              "title": "Finnhub Relay",
+              "status": "Connected",
+              "meta": "Clients: 14 • Unique tickers: 37",
+              "button": "Request Snapshot"
+            },
+            "edgeFunctions": {
+              "title": "Edge Functions",
+              "status": "Ready",
+              "functionName": "stockPanel_getMarketMovers",
+              "functionMode": "default",
+              "button": "Invoke"
+            }
+          }
+        }
+      },
+      "auth-settings": {
+        "label": "Auth — Settings",
+        "AuthSettingsCard3D": {
+          "sidebarTitle": "Settings",
+          "nav": ["Account", "Security", "Privacy", "Notifications", "Connected Apps"],
+          "accountSettings": {
+            "title": "Account Settings",
+            "subtitle": "Manage your account information and preferences",
+            "fields": {
+              "username": {
+                "label": "Username",
+                "value": "alpha_investor",
+                "updateButton": "Update"
+              },
+              "email": {
+                "label": "Email",
+                "value": "alpha@equivox.com"
+              }
+            },
+            "signOutButton": "Sign Out",
+            "dangerZone": {
+              "title": "Danger Zone",
+              "deleteAccount": {
+                "title": "Delete Account",
+                "description": "Permanently delete your account and all associated data. This action cannot be undone.",
+                "button": "Delete Account"
+              }
+            }
+          }
+        }
+      },
+      "proposals-teaser": {
+        "label": "Proposals Teaser",
+        "ProposalsTeaserCardMini": {
+          "phases": ["Support", "Drafting", "Signatures", "Submitted"],
+          "title": "Enhance Board Diversity & Transparency",
+          "username": "@JohnDoe",
+          "timestamp": "2 days ago",
+          "ticker": "$AAPL",
+          "supportCount": "12 / 50 supporters",
+          "progressPercent": "24%",
+          "supportTitle": "Back this proposal",
+          "supportButton": "Support",
+          "verifyHoldingsButton": "Verify holdings",
+          "shareButton": "Share"
+        }
+      },
+      "discussions-teaser": {
+        "label": "Discussions Teaser",
+        "DiscussionsTeaserCardMini": {
+          "title": "Should we prioritize dividend increases or stock buybacks?",
+          "username": "@investor",
+          "timestamp": "3 days ago",
+          "likeCount": "24",
+          "replyCount": "8",
+          "shareButton": "Share",
+          "startThreadButton": "Start a thread",
+          "threads": [
+            {
+              "username": "@trader",
+              "timeAgo": "2h ago"
+            },
+            {
+              "username": "@quant",
+              "timeAgo": "1h ago"
+            },
+            {
+              "username": "@analyst",
+              "timeAgo": "5h ago"
+            }
+          ]
+        }
+      },
+      "market-data-teaser": {
+        "label": "Market Data Teaser",
+        "MarketDataTeaserCardMini": {
+          "chartTitle": "Price Chart",
+          "timeframes": ["1D", "5D", "1M", "6M"],
+          "activeTimeframe": "1M"
+        }
+      },
+      "holdings-teaser": {
+        "label": "Holdings Teaser",
+        "HoldingsTeaserCardMini": {
+          "title": "Select your institution",
+          "searchInput": "fidelity",
+          "institutions": [
+            {
+              "name": "Fidelity",
+              "subtitle": "Multiple available"
+            },
+            {
+              "name": "Charles Schwab",
+              "subtitle": "www.schwab.com"
+            },
+            {
+              "name": "Interactive Brokers",
+              "subtitle": "www.interactivebrokers.com"
+            },
+            {
+              "name": "Robinhood",
+              "subtitle": "www.robinhood.com"
+            },
+            {
+              "name": "Wealthsimple",
+              "subtitle": "www.wealthsimple.com"
+            }
+          ]
+        }
+      }
+    },
+    "akuba": {
+      "homepage-featured": {
+        "label": "Homepage — Featured",
+        "mockData": {
+          "FEATURED_SELLERS": {
+            "items": [
+              {
+                "businessName": "Adwoa's Kitchen",
+                "market": "Toronto, ON",
+                "productCount": "24",
+                "rating": "4.8 (12)"
+              },
+              {
+                "businessName": "Kente & Co.",
+                "market": "Montreal, QC",
+                "productCount": "18",
+                "rating": "4.9 (8)"
+              },
+              {
+                "businessName": "Mama Fatou Spices",
+                "market": "Ottawa, ON",
+                "productCount": "31",
+                "rating": "5.0 (6)"
+              },
+              {
+                "businessName": "Baobab Beauty",
+                "market": "Calgary, AB",
+                "productCount": "15",
+                "rating": "4.7 (9)"
+              },
+              {
+                "businessName": "Savanna Home",
+                "market": "Vancouver, BC",
+                "productCount": "22",
+                "rating": "4.6 (11)"
+              }
+            ]
+          },
+          "FEATURED_PRODUCTS": {
+            "items": [
+              {
+                "title": "Shea Butter Balm",
+                "price": "$18.00"
+              },
+              {
+                "title": "Jollof Spice Blend",
+                "price": "$12.50"
+              },
+              {
+                "title": "Woven Market Tote",
+                "price": "$34.00"
+              },
+              {
+                "title": "Hibiscus Tea Mix",
+                "price": "$9.75"
+              },
+              {
+                "title": "Kente Table Runner",
+                "price": "$42.00"
+              },
+              {
+                "title": "Black Soap Bar",
+                "price": "$8.00"
+              },
+              {
+                "title": "Palm Oil (1L)",
+                "price": "$16.00"
+              },
+              {
+                "title": "Beaded Earrings",
+                "price": "$22.00"
+              }
+            ]
+          }
+        },
+        "HomepageFeaturedSections": {
+          "FeaturedSellersSectionMock": {
+            "sectionTitle": "Featured Sellers",
+            "sectionLink": "All Sellers"
+          },
+          "FeaturedProductsSectionMock": {
+            "sectionTitle": "Featured Products",
+            "sectionLink": "All Products"
+          },
+          "MockSellerCard": {
+            "productCountSuffix": "+ products",
+            "cta": "Visit Store"
+          },
+          "MockProductCard": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "homepage-categories": {
+        "label": "Homepage — Categories",
+        "mockData": {
+          "CATEGORIES_PAGE_TITLE": "Categories",
+          "MOCK_CATEGORIES": {
+            "items": [
+              {
+                "name": "African Groceries",
+                "description": "Staples, grains, and pantry essentials from across the continent."
+              },
+              {
+                "name": "Spices & Ingredients",
+                "description": "Bold blends, peppers, and seasonings for everyday cooking."
+              },
+              {
+                "name": "Prepared Food",
+                "description": "Ready-to-enjoy dishes and homemade favourites."
+              },
+              {
+                "name": "African Arts & Crafts",
+                "description": "Handmade décor, textiles, and artisan pieces."
+              },
+              {
+                "name": "Beauty & Wellness",
+                "description": "Natural skincare, hair care, and self-care products."
+              },
+              {
+                "name": "Fashion & Accessories",
+                "description": "Clothing, jewellery, and accessories with African flair."
+              }
+            ]
+          }
+        },
+        "HomepageCategoriesSections": {
+          "CategoryBreadcrumbMock": {
+            "home": "Home",
+            "current": "Categories"
+          },
+          "CategoriesPageMock": {
+            "pageTitle": "Categories"
+          }
+        }
+      },
+      "search-products": {
+        "label": "Search — Products",
+        "mockData": {
+          "SEARCH_QUERY": "shea butter",
+          "RESULT_COUNT": "24",
+          "FILTER_PILLS": ["Category", "Price", "Availability", "Origin", "Market"],
+          "SORT_LABEL": "Relevance",
+          "ACTIVE_CHIP": "Beauty & Wellness",
+          "SEARCH_PRODUCTS": {
+            "items": [
+              {
+                "title": "Shea Butter Balm",
+                "price": "$18.00"
+              },
+              {
+                "title": "Raw Shea Butter",
+                "price": "$14.50"
+              },
+              {
+                "title": "Shea Body Cream",
+                "price": "$22.00"
+              },
+              {
+                "title": "Shea Lip Balm",
+                "price": "$6.00"
+              },
+              {
+                "title": "Shea Hair Oil",
+                "price": "$16.75"
+              },
+              {
+                "title": "Shea Soap Bar",
+                "price": "$8.00"
+              },
+              {
+                "title": "Shea Hand Lotion",
+                "price": "$12.00"
+              },
+              {
+                "title": "Shea Face Mask",
+                "price": "$19.50"
+              }
+            ]
+          }
+        },
+        "SearchProductsSections": {
+          "SearchProductsPageMock": {
+            "pageTitlePrefix": "Search results for",
+            "pageTitleQuery": "shea butter",
+            "resultCountSuffix": "results"
+          }
+        },
+        "SearchMocks": {
+          "MockProductTile": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "search-sellers": {
+        "label": "Search — Sellers",
+        "mockData": {
+          "SEARCH_QUERY": "adwoa",
+          "RESULT_COUNT": "6",
+          "MARKET_FILTER_LABEL": "Market",
+          "ACTIVE_CHIP": "Greater Toronto Area",
+          "SEARCH_SELLERS": {
+            "items": [
+              {
+                "businessName": "Adwoa's Kitchen",
+                "market": "Toronto, ON",
+                "productCount": "24",
+                "rating": "4.8 (12)"
+              },
+              {
+                "businessName": "Adwoa Naturals",
+                "market": "Mississauga, ON",
+                "productCount": "11",
+                "rating": "4.9 (5)"
+              },
+              {
+                "businessName": "Adwoa's Pantry",
+                "market": "Brampton, ON",
+                "productCount": "19",
+                "rating": "5.0 (3)"
+              },
+              {
+                "businessName": "Adwoa Home Goods",
+                "market": "Scarborough, ON",
+                "productCount": "8",
+                "rating": "4.6 (7)"
+              },
+              {
+                "businessName": "Adwoa's Market",
+                "market": "Markham, ON",
+                "productCount": "14",
+                "rating": "4.5 (4)"
+              },
+              {
+                "businessName": "Adwoa Essentials",
+                "market": "Oakville, ON",
+                "productCount": "9",
+                "rating": "4.8 (6)"
+              }
+            ]
+          }
+        },
+        "SearchSellersSections": {
+          "SearchSellersPageMock": {
+            "pageTitlePrefix": "Sellers matching",
+            "pageTitleQuery": "adwoa",
+            "resultCountSuffix": "sellers"
+          }
+        },
+        "SearchMocks": {
+          "MockSellerTile": {
+            "productCountSuffix": "+ products",
+            "cta": "Visit Store"
+          }
+        }
+      },
+      "search-filters": {
+        "label": "Search — Filters",
+        "mockData": {
+          "CATEGORIES": {
+            "items": [
+              {
+                "name": "Beauty & Wellness",
+                "selected": true
+              },
+              {
+                "name": "Food & Pantry",
+                "selected": false
+              },
+              {
+                "name": "Home & Living",
+                "selected": false
+              },
+              {
+                "name": "Fashion & Accessories",
+                "selected": false
+              }
+            ]
+          },
+          "AVAILABILITY": {
+            "items": [
+              {
+                "label": "Available",
+                "checked": true
+              },
+              {
+                "label": "Low stock",
+                "checked": true
+              },
+              {
+                "label": "Temporarily unavailable",
+                "checked": true
+              }
+            ]
+          },
+          "SELECTED_ORIGIN": {
+            "name": "Ghana",
+            "flag": "🇬🇭"
+          },
+          "ORIGIN_OPTIONS": {
+            "items": [
+              {
+                "name": "Ghana",
+                "flag": "🇬🇭",
+                "selected": true
+              },
+              {
+                "name": "Nigeria",
+                "flag": "🇳🇬",
+                "selected": false
+              },
+              {
+                "name": "Senegal",
+                "flag": "🇸🇳",
+                "selected": false
+              },
+              {
+                "name": "Côte d'Ivoire",
+                "flag": "🇨🇮",
+                "selected": false
+              }
+            ]
+          },
+          "MARKETS": {
+            "items": [
+              {
+                "name": "All Markets",
+                "selected": false
+              },
+              {
+                "name": "Greater Toronto Area",
+                "selected": true
+              },
+              {
+                "name": "Ottawa-Gatineau",
+                "selected": false
+              },
+              {
+                "name": "Montreal",
+                "selected": false
+              }
+            ]
+          },
+          "SORT_OPTIONS": {
+            "items": [
+              {
+                "label": "Relevance",
+                "selected": true
+              },
+              {
+                "label": "Price: Low to High",
+                "selected": false
+              },
+              {
+                "label": "Price: High to Low",
+                "selected": false
+              }
+            ]
+          }
+        },
+        "SearchFiltersSections": {
+          "SearchFiltersModalMock": {
+            "headerTitle": "Filters",
+            "footerReset": "Reset",
+            "footerSave": "Save"
+          },
+          "CategoryPanel": {
+            "sectionTitle": "Category"
+          },
+          "PricePanel": {
+            "sectionTitle": "Price",
+            "minPriceLabel": "Min price",
+            "minPricePlaceholder": "0",
+            "maxPriceLabel": "Max price",
+            "maxPricePlaceholder": "0",
+            "pricingTypeLabel": "Pricing type",
+            "fixedPrice": "Fixed price",
+            "contactForPrice": "Contact for price"
+          },
+          "AvailabilityPanel": {
+            "sectionTitle": "Availability"
+          },
+          "OriginPanel": {
+            "sectionTitle": "Origin",
+            "searchPlaceholder": "Search country"
+          },
+          "MarketPanel": {
+            "sectionTitle": "Market"
+          },
+          "SortPanel": {
+            "sectionTitle": "Sort"
+          }
+        }
+      },
+      "listings-product": {
+        "label": "Listings — Product Page",
+        "mockData": {
+          "BREADCRUMB": ["Home", "Categories", "Beauty & Wellness"],
+          "MOCK_PRODUCT": {
+            "title": "Shea Butter Balm",
+            "price": "$18.00",
+            "currency": "CAD",
+            "category": "Beauty & Wellness",
+            "description": "Rich, unrefined shea butter balm handcrafted in Ghana. Melts on contact for deep moisture — ideal for dry skin, lips, and hands. No added fragrances or preservatives.",
+            "origin": "Ghana",
+            "originFlag": "🇬🇭",
+            "size": "250g",
+            "availability": "Available",
+            "market": "Greater Toronto Area",
+            "seller": {
+              "name": "Adwoa Naturals",
+              "rating": "4.8",
+              "reviewCount": "24"
+            }
+          },
+          "MOCK_REVIEWS": {
+            "items": [
+              {
+                "name": "Sarah M.",
+                "date": "Jan 12, 2026",
+                "rating": "5",
+                "body": "Absolutely love this balm — absorbs quickly and keeps my skin soft all day. I use it on my hands every night before bed and wake up without any dryness, even in the middle of winter. The texture is rich but not greasy, and a little goes a long way. Will definitely reorder and have already recommended it to friends looking for something natural."
+              },
+              {
+                "name": "James O.",
+                "date": "Dec 28, 2025",
+                "rating": "5",
+                "body": "Authentic quality and fast shipping. The texture is perfect — not greasy at all, which was my main concern. I have sensitive skin and this has been gentle enough for daily use on my face and elbows. Packaging arrived intact and the seller included a thoughtful note. Already planning my next order from Adwoa Naturals."
+              },
+              {
+                "name": "Amara K.",
+                "date": "Nov 3, 2025",
+                "rating": "4",
+                "body": "Great product from a trusted seller. Slightly smaller jar than expected but the quality makes up for it. The scent is very subtle and natural, and it layers well under other skincare. Took about a week of regular use to see the full effect on dry patches, but the results have been worth it."
+              }
+            ]
+          }
+        },
+        "ListingsProductPageSections": {
+          "ListingsProductPageMock": {
+            "contactButton": "Contact Seller",
+            "reviewsSuffix": "reviews",
+            "detailsTitle": "Details",
+            "detailLabels": {
+              "category": "Category",
+              "origin": "Origin",
+              "size": "Size",
+              "availability": "Availability",
+              "market": "Market"
+            },
+            "aboutTitle": "About this product",
+            "productDetailsTitle": "Product details",
+            "sellerReviewsTitle": "Seller reviews",
+            "writeReviewButton": "Write a Review",
+            "readMore": "Read more"
+          }
+        }
+      },
+      "listings-seller": {
+        "label": "Listings — Seller Storefront",
+        "mockData": {
+          "MOCK_SELLER": {
+            "businessName": "Adwoa Naturals",
+            "market": "Greater Toronto Area",
+            "rating": "4.8",
+            "reviewCount": "24",
+            "productCount": "24",
+            "description": "Adwoa Naturals brings authentic Ghanaian skincare and wellness products to the Greater Toronto Area. Every item is sourced directly from trusted producers and handcrafted in small batches. We focus on unrefined ingredients, sustainable packaging, and fair partnerships with makers back home.",
+            "contactMethods": [
+              {
+                "label": "Email",
+                "value": "hello@adwoanaturals.com",
+                "isPrimary": true
+              },
+              {
+                "label": "Phone",
+                "value": "+1 (416) 555-0142",
+                "isPrimary": false
+              }
+            ]
+          },
+          "FILTER_PILLS": ["Category", "Price", "Availability", "Origin", "Market"],
+          "SORT_LABEL": "Relevance",
+          "MOCK_PRODUCTS": {
+            "items": [
+              {
+                "title": "Shea Butter Balm",
+                "price": "$18.00"
+              },
+              {
+                "title": "Raw Shea Butter",
+                "price": "$14.50"
+              },
+              {
+                "title": "Shea Body Cream",
+                "price": "$22.00"
+              },
+              {
+                "title": "Shea Lip Balm",
+                "price": "$6.00"
+              },
+              {
+                "title": "Shea Hair Oil",
+                "price": "$16.75"
+              },
+              {
+                "title": "Shea Soap Bar",
+                "price": "$8.00"
+              },
+              {
+                "title": "Black Soap",
+                "price": "$9.50"
+              },
+              {
+                "title": "Moringa Oil",
+                "price": "$19.00"
+              }
+            ]
+          },
+          "MOCK_REVIEWS": {
+            "items": [
+              {
+                "name": "Sarah M.",
+                "date": "Jan 12, 2026",
+                "rating": "5",
+                "body": "Absolutely love shopping here — the shea butter balm absorbs quickly and keeps my skin soft all day. I use it on my hands every night before bed and wake up without any dryness, even in the middle of winter. Fast shipping and thoughtful packaging every time."
+              },
+              {
+                "name": "James O.",
+                "date": "Dec 28, 2025",
+                "rating": "5",
+                "body": "Authentic quality and great communication from Adwoa. The texture of everything I have tried is perfect — not greasy at all, which was my main concern. I have sensitive skin and these products have been gentle enough for daily use."
+              },
+              {
+                "name": "Amara K.",
+                "date": "Nov 3, 2025",
+                "rating": "4",
+                "body": "Great shop from a trusted seller. Slightly smaller jars than expected on one item but the quality makes up for it. The scent is very subtle and natural, and everything layers well under other skincare."
+              }
+            ]
+          }
+        },
+        "ListingsSellerPageSections": {
+          "ListingsSellerPageMock": {
+            "reviewsSuffix": "reviews",
+            "readMore": "Read more",
+            "primaryBadge": "Primary",
+            "sellerReviewsTitle": "Seller reviews",
+            "writeReviewButton": "Write a Review",
+            "productsTitle": "Products",
+            "listingsCountSuffix": "listings"
+          }
+        },
+        "SearchMocks": {
+          "MockProductTile": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "listings-favorites": {
+        "label": "Listings — My Favorites",
+        "mockData": {
+          "FILTER_PILLS": ["Category", "Price", "Availability", "Origin", "Market"],
+          "SORT_LABEL": "Sort",
+          "ACTIVE_CHIP": "Beauty & Wellness",
+          "PRODUCT_COUNT": "12",
+          "FAVORITE_PRODUCTS": {
+            "items": [
+              {
+                "title": "Shea Butter Balm",
+                "price": "$18.00"
+              },
+              {
+                "title": "Raw Shea Butter",
+                "price": "$14.50"
+              },
+              {
+                "title": "Shea Body Cream",
+                "price": "$22.00"
+              },
+              {
+                "title": "Shea Lip Balm",
+                "price": "$6.00"
+              },
+              {
+                "title": "Shea Hair Oil",
+                "price": "$16.75"
+              },
+              {
+                "title": "Shea Soap Bar",
+                "price": "$8.00"
+              },
+              {
+                "title": "Shea Hand Lotion",
+                "price": "$12.00"
+              },
+              {
+                "title": "Shea Face Mask",
+                "price": "$19.50"
+              }
+            ]
+          }
+        },
+        "ListingsFavoritesPageSections": {
+          "ListingsFavoritesPageMock": {
+            "pageTitle": "My Favorites",
+            "listingTitle": "Saved products",
+            "productCountSuffix": "products"
+          }
+        },
+        "SearchMocks": {
+          "MockProductTile": {
+            "productMeta": "Ghana · Medium",
+            "currency": "CAD"
+          }
+        }
+      },
+      "seller-application-form": {
+        "label": "Seller Application — Form",
+        "mockData": {
+          "FORM_META": {
+            "title": "Become a Seller",
+            "tagline": "Join Akuba and reach buyers across Canada."
+          },
+          "STEPS": {
+            "items": [
+              {
+                "label": "Personal Details",
+                "fields": [
+                  {
+                    "label": "Full Name",
+                    "value": "Adwoa Mensah"
+                  },
+                  {
+                    "label": "Business Name",
+                    "value": "Adwoa Naturals"
+                  },
+                  {
+                    "label": "Phone Number",
+                    "value": "+1 416 555 0142"
+                  },
+                  {
+                    "label": "Email Address",
+                    "value": "hello@adwoanaturals.com"
+                  },
+                  {
+                    "label": "City",
+                    "value": "Toronto"
+                  },
+                  {
+                    "label": "Province",
+                    "value": "Ontario"
+                  },
+                  {
+                    "label": "Preferred Language",
+                    "value": "English",
+                    "options": ["English", "French"]
+                  }
+                ]
+              },
+              {
+                "label": "Business Info",
+                "fields": [
+                  {
+                    "label": "What products or services do you sell?",
+                    "value": "Handmade shea butter balms, body creams, and natural skincare."
+                  },
+                  {
+                    "label": "Which category best describes your business?",
+                    "value": "Beauty & Wellness"
+                  },
+                  {
+                    "label": "Is your business…",
+                    "value": "Home Business"
+                  },
+                  {
+                    "label": "How long have you been operating?",
+                    "value": "2 years"
+                  }
+                ]
+              },
+              {
+                "label": "Documents",
+                "fields": [
+                  {
+                    "label": "Profile photo or logo",
+                    "optional": true
+                  },
+                  {
+                    "label": "Sample product images"
+                  },
+                  {
+                    "label": "Social media or website",
+                    "value": "instagram.com/adwoanaturals",
+                    "optional": true
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "SellerApplicationFormSections": {
+          "ApplyProgress": {
+            "stepPrefix": "Step",
+            "stepConnector": "of"
+          },
+          "MockField": {
+            "optional": "(optional)",
+            "required": "*"
+          },
+          "StepOne": {
+            "provincePlaceholder": "Select a province"
+          },
+          "StepTwo": {
+            "businessTypeOptions": ["Physical Store", "Home Business", "Online Only"],
+            "categoryPlaceholder": "Select a category",
+            "productsPlaceholder": "Tell us what you sell…"
+          },
+          "StepThree": {
+            "profilePhotoLabel": "Profile photo or logo",
+            "optional": "(optional)",
+            "photoAdded": "Photo added",
+            "uploadHint": "Drag & drop or upload",
+            "sampleImagesLabel": "Sample product images",
+            "required": "*",
+            "addTile": "+",
+            "socialPlaceholder": "https://instagram.com/yourshop"
+          },
+          "SellerApplicationFormMock": {
+            "back": "Back",
+            "continue": "Continue",
+            "submitApplication": "Submit Application"
+          }
+        }
+      },
+      "seller-application-review": {
+        "label": "Seller Application — Review",
+        "mockData": {
+          "FILTER_TABS": ["Pending", "Approved", "Rejected", "All"],
+          "MOCK_APPLICATIONS": {
+            "items": [
+              {
+                "businessName": "Adwoa Naturals",
+                "fullName": "Adwoa Mensah",
+                "city": "Toronto",
+                "province": "ON",
+                "date": "Jan 12"
+              },
+              {
+                "businessName": "Kente & Co.",
+                "fullName": "Kwame Asante",
+                "city": "Ottawa",
+                "province": "ON",
+                "date": "Jan 10"
+              },
+              {
+                "businessName": "Maple Roots Apothecary",
+                "fullName": "Sarah Chen",
+                "city": "Vancouver",
+                "province": "BC",
+                "date": "Jan 8"
+              },
+              {
+                "businessName": "Baobab Crafts",
+                "fullName": "Amara Diallo",
+                "city": "Montreal",
+                "province": "QC",
+                "date": "Jan 5"
+              }
+            ]
+          },
+          "MOCK_DETAIL": {
+            "businessName": "Adwoa Naturals",
+            "fullName": "Adwoa Mensah",
+            "status": "Pending review",
+            "city": "Toronto",
+            "province": "Ontario",
+            "appliedDate": "January 12, 2026",
+            "email": "hello@adwoanaturals.com",
+            "phone": "+1 416 555 0142",
+            "website": "instagram.com/adwoanaturals",
+            "market": "Greater Toronto Area",
+            "businessType": "Home Business",
+            "operatingDuration": "2 years",
+            "productsOrServices": "Handmade shea butter balms, body creams, and natural skincare.",
+            "productDescription": "Small-batch skincare made with unrefined shea butter sourced from Ghana.",
+            "productSources": ["Homemade", "Imported", "Locally sourced"],
+            "foodSafety": "Yes",
+            "photosAuthentic": "Yes"
+          }
+        },
+        "SellerApplicationReviewSections": {
+          "ApplicationListSidebar": {
+            "sidebarTitle": "Applications",
+            "sidebarCount": "4 applications",
+            "searchPlaceholder": "Search applications…"
+          },
+          "ApplicationDetailMock": {
+            "contactSectionTitle": "Contact",
+            "contactLabels": {
+              "email": "Email Address",
+              "phone": "Phone Number",
+              "website": "Social media or website"
+            },
+            "marketSectionTitle": "Market assignment",
+            "marketSectionHint": "Assign this seller to a service area. Products inherit the seller's market.",
+            "marketLabel": "Market",
+            "marketCurrentPrefix": "Current:",
+            "businessSectionTitle": "Business",
+            "applicationSectionTitle": "Application",
+            "describeProductsLabel": "Describe your products",
+            "productSourcesLabel": "Where do your products come from?",
+            "complianceSectionTitle": "Compliance",
+            "foodSafetyLabel": "Food Safety Compliance",
+            "photosAuthenticLabel": "Photos Authentic & Owned",
+            "sampleImagesTitle": "Sample product images",
+            "reviewDecisionTitle": "Review Decision",
+            "noteLabel": "Note to applicant (optional)",
+            "notePlaceholder": "Leave a note for the applicant explaining your decision…",
+            "suspend": "Suspend",
+            "reject": "Reject",
+            "approve": "Approve"
+          }
+        }
+      },
+      "seller-application-status": {
+        "label": "Seller Application — Status",
+        "mockData": {
+          "MOCK_APPLICATION": {
+            "title": "Application",
+            "description": "Track the status of your seller application.",
+            "statusLabel": "Pending approval",
+            "pendingTitle": "Pending approval",
+            "pendingBody": "Your application is being reviewed. We will notify you once a decision has been made.",
+            "businessName": "Adwoa Naturals",
+            "fullName": "Adwoa Mensah",
+            "city": "Toronto",
+            "province": "Ontario",
+            "submittedDate": "January 12, 2026",
+            "businessType": "Home Business",
+            "operatingDuration": "2 years",
+            "productsOrServices": "Handmade shea butter balms, body creams, and natural skincare.",
+            "productDescription": "Small-batch skincare made with unrefined shea butter sourced from Ghana.",
+            "productSources": ["Homemade", "Imported", "Locally sourced"]
+          }
+        },
+        "SellerApplicationStatusSections": {
+          "SellerApplicationStatusMock": {
+            "submittedPrefix": "Submitted",
+            "businessTypeLabel": "Is your business…",
+            "operatingDurationLabel": "How long have you been operating?",
+            "productsLabel": "What products or services do you sell?",
+            "describeProductsLabel": "Describe your products",
+            "productSourcesLabel": "Where do your products come from?"
+          }
+        }
+      },
+      "seller-dashboard-profile": {
+        "label": "Seller Dashboard — Profile",
+        "mockData": {
+          "MOCK_SIDEBAR": {
+            "dashboardLabel": "Seller Dashboard",
+            "businessName": "Adwoa Naturals",
+            "statusLabel": "Pending approval",
+            "navItems": [
+              {
+                "label": "Profile",
+                "active": true
+              },
+              {
+                "label": "Products",
+                "active": false
+              },
+              {
+                "label": "Application",
+                "active": false
+              }
+            ]
+          },
+          "MOCK_PROFILE": {
+            "title": "Seller Profile",
+            "description": "Manage your public-facing seller profile.",
+            "businessName": "Adwoa Naturals",
+            "descriptionText": "Handmade shea butter balms, body creams, and natural skincare crafted in small batches.",
+            "market": "Greater Toronto Area",
+            "pendingTitle": "Pending approval",
+            "pendingBody": "Your seller account is under review. Your profile and products will be visible to buyers once approved.",
+            "viewApplicationStatus": "View application status"
+          },
+          "MOCK_CONTACTS": {
+            "items": [
+              {
+                "type": "Email",
+                "value": "hello@adwoanaturals.com",
+                "isPrimary": true
+              },
+              {
+                "type": "Phone",
+                "value": "+1 416 555 0142",
+                "isPrimary": false
+              },
+              {
+                "type": "Instagram",
+                "value": "@adwoanaturals",
+                "isPrimary": false
+              }
+            ]
+          }
+        },
+        "SellerDashboardProfileSections": {
+          "SellerDashboardProfileMock": {
+            "share": "Share",
+            "viewLivePage": "View live page",
+            "sellerBannerTitle": "Seller Banner",
+            "bannerHint": "JPG, PNG, or WEBP. Wide landscape recommended.",
+            "changeLogo": "Change logo",
+            "removeBanner": "Remove banner",
+            "changeBanner": "Change banner",
+            "businessNameLabel": "Business name",
+            "descriptionLabel": "Description",
+            "optional": "(optional)",
+            "marketLabel": "Market",
+            "saveChanges": "Save changes",
+            "contactsTitle": "Contact Methods",
+            "contactsDescription": "How buyers can reach you outside the platform.",
+            "addMethod": "Add Method",
+            "primaryBadge": "Primary",
+            "setPrimary": "Set primary"
+          }
+        }
+      },
+      "seller-dashboard-products": {
+        "label": "Seller Dashboard — Product Builder",
+        "mockData": {
+          "BUILDER_META": {
+            "title": "New Listing",
+            "subtitle": "Add a product to your store. Buyers will be able to discover and contact you about it."
+          },
+          "MOCK_PRODUCTS": {
+            "items": [
+              {
+                "title": "Raw Shea Butter",
+                "category": "Beauty & Wellness",
+                "price": "14.50",
+                "status": "Visible"
+              },
+              {
+                "title": "Body Cream",
+                "category": "Beauty & Wellness",
+                "price": "22.00",
+                "status": "Visible"
+              },
+              {
+                "title": "African Black Soap",
+                "category": "Bath & Body",
+                "price": "9.50",
+                "status": "Visible"
+              },
+              {
+                "title": "Shea Lip Balm",
+                "category": "Beauty & Wellness",
+                "price": "6.00",
+                "status": "Visible"
+              }
+            ]
+          },
+          "LISTING_COUNT": "4 listings",
+          "FORM_FIELDS": {
+            "items": [
+              {
+                "label": "Title",
+                "value": "Shea Butter Balm"
+              },
+              {
+                "label": "Category",
+                "value": "Beauty & Wellness"
+              },
+              {
+                "label": "Price (CAD)",
+                "value": "18.00"
+              },
+              {
+                "label": "Description",
+                "value": "Rich, unrefined shea butter balm handcrafted in small batches. Melts on contact for deep moisture."
+              },
+              {
+                "label": "Country of origin",
+                "value": "Ghana"
+              },
+              {
+                "label": "Size",
+                "value": "250g"
+              }
+            ]
+          },
+          "AVAILABILITY_OPTIONS": {
+            "items": [
+              {
+                "label": "Available",
+                "description": "Ready to buy"
+              },
+              {
+                "label": "Low stock",
+                "description": "Limited quantity"
+              },
+              {
+                "label": "Temporarily unavailable",
+                "description": "Not available right now"
+              }
+            ]
+          }
+        },
+        "SellerDashboardProductsSections": {
+          "ProductListPanelMock": {
+            "listTitle": "Products",
+            "addButton": "New",
+            "searchPlaceholder": "Search products…",
+            "visibleStatus": "Visible"
+          },
+          "ProductBuilderForm": {
+            "productInfoTitle": "Product Info",
+            "titleLabel": "Title",
+            "titlePlaceholder": "e.g. Handmade shea butter moisturizer",
+            "categoryLabel": "Category",
+            "categoryPlaceholder": "Select a category",
+            "pricingTitle": "Pricing",
+            "fixedPriceLabel": "Fixed price",
+            "fixedPriceDesc": "Set a listed price in CAD",
+            "contactForPriceLabel": "Contact for price",
+            "contactForPriceDesc": "Buyers contact you to confirm",
+            "priceLabel": "Price (CAD)",
+            "pricePlaceholder": "0.00",
+            "detailsTitle": "Details",
+            "detailsHint": "Give buyers more context about your product.",
+            "descriptionLabel": "Description",
+            "descriptionPlaceholder": "Describe your product — what it is, how it is made...",
+            "optional": "(optional)",
+            "originLabel": "Country of origin",
+            "originPlaceholder": "Search country",
+            "sizeLabel": "Size",
+            "sizePlaceholder": "e.g. 500g, One size, Large",
+            "availabilityLabel": "Availability",
+            "imagesTitle": "Images",
+            "imagesHint": "Add photos of your product. Use the star to choose the image shown in listings.",
+            "primaryBadge": "Primary",
+            "imageDropLabel": "Drag and drop or click to add product photos",
+            "visibilityTitle": "List publicly",
+            "visibilityOn": "This listing will be visible once your account is approved.",
+            "visibilityOff": "This listing will be saved but hidden from buyers."
+          },
+          "ProductBuilderPanelMock": {
+            "cancel": "Cancel",
+            "createListing": "Create listing"
+          }
+        }
+      },
+      "seller-dashboard-images": {
+        "label": "Seller Dashboard — Image Pipeline",
+        "mockData": {
+          "COPY": {
+            "title": "Images",
+            "hint": "Add photos of your product. Use the star to choose the image shown in listings and first in the gallery.",
+            "addMore": "Add more",
+            "primary": "Primary"
+          }
+        },
+        "SellerDashboardImagesSections": {
+          "ProductImagesManagerMock": {}
+        }
+      },
+      "admin-storefront": {
+        "label": "Admin — Storefront",
+        "mockData": {
+          "STOREFRONT_SIDEBAR": {
+            "title": "Storefront",
+            "description": "Manage categories and featured homepage content"
+          },
+          "STOREFRONT_VIEWS": {
+            "items": [
+              {
+                "label": "Category Order"
+              },
+              {
+                "label": "Header Order"
+              },
+              {
+                "label": "Featured Products"
+              },
+              {
+                "label": "Featured Sellers"
+              },
+              {
+                "label": "Stats"
+              },
+              {
+                "label": "Trust Indicators"
+              },
+              {
+                "label": "Why Choose Akuba"
+              }
+            ]
+          },
+          "MOCK_CATEGORIES": {
+            "items": [
+              {
+                "name": "Beauty & Wellness",
+                "slug": "beauty-wellness"
+              },
+              {
+                "name": "Food & Drink",
+                "slug": "food-drink"
+              },
+              {
+                "name": "Fashion",
+                "slug": "fashion"
+              }
+            ]
+          },
+          "MOCK_HEADER_HIDDEN": {
+            "items": [
+              {
+                "name": "Home & Living"
+              }
+            ]
+          },
+          "MOCK_FEATURED_PRODUCTS": {
+            "items": [
+              {
+                "title": "Shea Butter Balm",
+                "meta": "Amara's Pantry · Beauty & Wellness"
+              },
+              {
+                "title": "Raw Shea Butter",
+                "meta": "Amara's Pantry · Beauty & Wellness"
+              }
+            ]
+          },
+          "MOCK_FEATURED_SELLERS": {
+            "items": [
+              {
+                "name": "Amara's Pantry",
+                "location": "Toronto, ON",
+                "status": "Approved",
+                "products": "12"
+              },
+              {
+                "name": "Kente Collective",
+                "location": "Montreal, QC",
+                "status": "Approved",
+                "products": "8"
+              }
+            ]
+          },
+          "MOCK_STATS": {
+            "title": "Homepage Stats",
+            "description": "Vendor and product counts in the homepage statistics bar.",
+            "vendorCount": "48",
+            "productCount": "1200"
+          },
+          "MOCK_TRUST_INDICATORS": {
+            "title": "Hero Trust Indicators",
+            "description": "Trust indicators below the hero section buttons.",
+            "items": [
+              {
+                "label": "Verified Vendors",
+                "on": true
+              },
+              {
+                "label": "Local Pickup",
+                "on": true
+              },
+              {
+                "label": "Delivery Available",
+                "on": false
+              },
+              {
+                "label": "Secure Payment",
+                "on": false
+              }
+            ]
+          },
+          "MOCK_WHY_CHOOSE": {
+            "title": "Why Choose Akuba Items",
+            "description": "Items in the Why Choose Akuba homepage section.",
+            "items": [
+              {
+                "label": "Support African Businesses",
+                "on": true
+              },
+              {
+                "label": "Authentic & Quality Products",
+                "on": true
+              },
+              {
+                "label": "Direct Connection with Sellers",
+                "on": true
+              },
+              {
+                "label": "Pickup & Delivery Options",
+                "on": true
+              }
+            ]
+          },
+          "VIEW_COPY": {
+            "categoryOrder": {
+              "title": "Category Order",
+              "description": "Controls homepage grid, browse pages, and mobile menu order.",
+              "count": "8 categories"
+            },
+            "headerOrder": {
+              "title": "Header Order",
+              "description": "Choose which categories appear in the desktop header bar.",
+              "shownTitle": "Shown in header",
+              "shownHint": "These categories appear in the desktop header navigation bar.",
+              "hiddenTitle": "Not shown in header"
+            },
+            "featuredProducts": {
+              "title": "Featured Products",
+              "description": "Products shown in the homepage featured section.",
+              "add": "Add"
+            },
+            "featuredSellers": {
+              "title": "Featured Sellers",
+              "description": "Sellers shown in the homepage featured section.",
+              "add": "Add"
+            }
+          }
+        },
+        "AdminDashboardStorefrontSections": {
+          "CardFooter": {
+            "reset": "Reset",
+            "saveChanges": "Save Changes",
+            "save": "Save"
+          },
+          "HeaderOrderPanel": {
+            "addToHeader": "Add"
+          },
+          "FeaturedSellersPanel": {
+            "productsSuffix": "products"
+          },
+          "StatsPanel": {
+            "vendorCountLabel": "Vendor count",
+            "productCountLabel": "Product count"
+          }
+        }
+      },
+      "admin-categories": {
+        "label": "Admin — Categories",
+        "mockData": {
+          "BUILDER_META": {
+            "title": "New category",
+            "subtitle": "Add a marketplace category with bilingual names, descriptions, and a URL-safe slug. Cover image uploads when you save."
+          },
+          "MOCK_CATEGORIES": {
+            "items": [
+              {
+                "name": "Food & Beverages",
+                "slug": "food-beverages",
+                "isActive": true,
+                "productCount": "42"
+              },
+              {
+                "name": "Beauty & Wellness",
+                "slug": "beauty-wellness",
+                "isActive": true,
+                "productCount": "28"
+              },
+              {
+                "name": "Home & Living",
+                "slug": "home-living",
+                "isActive": true,
+                "productCount": "15"
+              },
+              {
+                "name": "Fashion",
+                "slug": "fashion",
+                "isActive": false,
+                "productCount": "8"
+              },
+              {
+                "name": "Arts & Crafts",
+                "slug": "arts-crafts",
+                "isActive": true,
+                "productCount": "11"
+              }
+            ]
+          },
+          "LISTING_COUNT": "5 categories",
+          "FORM_FIELDS": {
+            "items": [
+              {
+                "label": "Name (English)",
+                "value": "Specialty Teas"
+              },
+              {
+                "label": "Name (French)",
+                "value": "Thés spécialisés"
+              },
+              {
+                "label": "Description (English)",
+                "value": "Premium loose-leaf teas and herbal blends sourced from across Africa."
+              },
+              {
+                "label": "Description (French)",
+                "value": "Thés en vrac premium et infusions herbales provenant de toute l'Afrique."
+              },
+              {
+                "label": "Slug",
+                "value": "specialty-teas"
+              },
+              {
+                "title": "Visibility",
+                "hintOn": "Visible to buyers and available for new products.",
+                "hintOff": "Hidden from buyers. Existing products stay linked to this category."
+              }
+            ]
+          }
+        },
+        "AdminDashboardCategoriesSections": {
+          "CategoryListPanelMock": {
+            "listTitle": "Categories",
+            "addButton": "New",
+            "searchPlaceholder": "Search categories…",
+            "activeStatus": "Active",
+            "inactiveStatus": "Inactive",
+            "productsSuffix": "products"
+          },
+          "CategoryBuilderForm": {
+            "coverImageTitle": "Cover image",
+            "coverImageHint": "Shown on the homepage category grid. 4:3 recommended.",
+            "coverDropLabel": "Drag and drop or click to upload",
+            "namesTitle": "Names",
+            "nameEnLabel": "Name (English)",
+            "nameEnPlaceholder": "e.g. Food & Beverages",
+            "nameFrLabel": "Name (French)",
+            "nameFrPlaceholder": "e.g. Aliments et boissons",
+            "descriptionsTitle": "Descriptions",
+            "descriptionEnLabel": "Description (English)",
+            "descriptionEnPlaceholder": "e.g. Staples, snacks, drinks and more",
+            "descriptionFrLabel": "Description (French)",
+            "descriptionFrPlaceholder": "e.g. Produits de base, collations, boissons et plus encore",
+            "urlTitle": "URL",
+            "slugLabel": "Slug",
+            "slugPlaceholder": "e.g. food-beverages",
+            "slugHint": "Lowercase letters, numbers, and hyphens only",
+            "visibilityTitle": "Visibility",
+            "optional": "(optional)",
+            "required": "*"
+          },
+          "CategoryBuilderPanelMock": {
+            "cancel": "Cancel",
+            "create": "Create"
+          }
+        }
+      },
+      "admin-markets": {
+        "label": "Admin — Markets",
+        "mockData": {
+          "BUILDER_META": {
+            "title": "New market",
+            "subtitle": "Add a service area with bilingual names and a URL-safe slug."
+          },
+          "MOCK_MARKETS": {
+            "items": [
+              {
+                "name": "Ottawa–Gatineau",
+                "slug": "ottawa-gatineau",
+                "isActive": true,
+                "isDefault": true,
+                "sellerCount": "24"
+              },
+              {
+                "name": "Toronto GTA",
+                "slug": "toronto-gta",
+                "isActive": true,
+                "isDefault": false,
+                "sellerCount": "56"
+              },
+              {
+                "name": "Montreal",
+                "slug": "montreal",
+                "isActive": true,
+                "isDefault": false,
+                "sellerCount": "38"
+              },
+              {
+                "name": "Vancouver",
+                "slug": "vancouver",
+                "isActive": false,
+                "isDefault": false,
+                "sellerCount": "12"
+              }
+            ]
+          },
+          "LISTING_COUNT": "4 markets",
+          "FORM_FIELDS": {
+            "items": [
+              {
+                "label": "Name (English)",
+                "value": "Calgary"
+              },
+              {
+                "label": "Name (French)",
+                "value": "Calgary"
+              },
+              {
+                "label": "Slug",
+                "value": "calgary"
+              },
+              {
+                "label": "Region label",
+                "value": "AB"
+              },
+              {
+                "title": "Visibility",
+                "hintOn": "Available in the public market selector.",
+                "hintOff": "Hidden from the public market selector."
+              },
+              {
+                "title": "Default market",
+                "hintOn": "Used when no market is selected or the saved choice is invalid.",
+                "hintOff": "Used when no market is selected or the saved choice is invalid."
+              }
+            ]
+          }
+        },
+        "AdminDashboardMarketsSections": {
+          "MarketListPanelMock": {
+            "listTitle": "Markets",
+            "addButton": "New",
+            "searchPlaceholder": "Search markets…",
+            "activeStatus": "Active",
+            "inactiveStatus": "Inactive",
+            "defaultLabel": "Default",
+            "sellersSuffix": "sellers"
+          },
+          "MarketBuilderForm": {
+            "namesTitle": "Names",
+            "nameEnLabel": "Name (English)",
+            "nameEnPlaceholder": "e.g. Ottawa–Gatineau",
+            "nameFrLabel": "Name (French)",
+            "nameFrPlaceholder": "e.g. Ottawa–Gatineau",
+            "detailsTitle": "Details",
+            "slugLabel": "Slug",
+            "slugPlaceholder": "e.g. ottawa-gatineau",
+            "slugHint": "Lowercase letters, numbers, and hyphens only",
+            "regionLabel": "Region label",
+            "regionPlaceholder": "e.g. ON/QC",
+            "regionHint": "Optional, e.g. ON/QC, Ontario, GTA",
+            "visibilityTitle": "Visibility",
+            "visibilityOn": "Available in the public market selector.",
+            "visibilityOff": "Hidden from the public market selector.",
+            "defaultMarketTitle": "Default market",
+            "defaultMarketHint": "Used when no market is selected or the saved choice is invalid.",
+            "optional": "(optional)",
+            "required": "*"
+          },
+          "MarketBuilderPanelMock": {
+            "cancel": "Cancel",
+            "create": "Create"
+          }
+        }
+      },
+      "moderation-report": {
+        "label": "Moderation — Report Intake",
+        "mockData": {
+          "REPORT_COPY": {
+            "heading": "Report listing",
+            "description": "Tell us what is wrong. Reports are reviewed by our team.",
+            "reason": "Reason",
+            "selectedReason": "Misleading or inaccurate",
+            "detailsOptional": "Details (optional)",
+            "details": "The listing photos don't match the actual item.",
+            "submitReport": "Submit report"
+          }
+        },
+        "ModerationReportSections": {
+          "ReportModalMock": {}
+        }
+      },
+      "moderation-inbox": {
+        "label": "Moderation — Inbox",
+        "mockData": {
+          "COPY": {
+            "title": "Moderation",
+            "listingCount": "4 reports",
+            "searchPlaceholder": "Search reports…",
+            "decision": "Decision",
+            "dismiss": "Dismiss",
+            "resolve": "Resolve",
+            "hideProduct": "Hide product",
+            "viewListing": "View listing",
+            "sections": {
+              "report": "Report",
+              "target": "Target",
+              "reason": "Reason",
+              "comment": "Comment",
+              "seller": "Seller",
+              "category": "Category",
+              "price": "Price",
+              "currentState": "Current state"
+            },
+            "status": {
+              "pending": "Pending"
+            }
+          },
+          "FILTER_TABS": {
+            "items": [
+              {
+                "label": "Pending",
+                "active": true
+              },
+              {
+                "label": "Resolved",
+                "active": false
+              },
+              {
+                "label": "Dismissed",
+                "active": false
+              },
+              {
+                "label": "All",
+                "active": false
+              }
+            ]
+          },
+          "MOCK_REPORTS": {
+            "items": [
+              {
+                "title": "Handwoven Basket Set",
+                "reason": "Misleading or inaccurate",
+                "reporter": "Alex M.",
+                "date": "Aug 3",
+                "targetState": "Public"
+              },
+              {
+                "title": "Maple Grove Pottery",
+                "reason": "Seller contact or behavior issue",
+                "reporter": "Anonymous",
+                "date": "Aug 2",
+                "targetState": "Approved"
+              },
+              {
+                "title": "Review on Cedar & Stone",
+                "reason": "Offensive or abusive",
+                "reporter": "Jordan K.",
+                "date": "Aug 1",
+                "targetState": "Visible"
+              },
+              {
+                "title": "Shea Butter Balm",
+                "reason": "Wrong category",
+                "reporter": "Sam T.",
+                "date": "Jul 30",
+                "targetState": "Public"
+              }
+            ]
+          },
+          "SELECTED_DETAIL": {
+            "title": "Handwoven Basket Set",
+            "reason": "Misleading or inaccurate",
+            "status": "Pending",
+            "reporter": "Alex M.",
+            "date": "August 3, 2026",
+            "targetState": "Public",
+            "comment": "The listing photos don't match the actual item.",
+            "target": {
+              "seller": "Artisan Co-op",
+              "category": "Home & Living",
+              "price": "$45.00 CAD",
+              "currentState": "Public"
+            }
+          }
+        },
+        "ModerationInboxSections": {
+          "ModerationListPanelMock": {},
+          "ModerationDetailPanelMock": {}
+        }
+      },
+      "auth-flow": {
+        "label": "Auth — Sign In & Register",
+        "mockData": {
+          "AUTH_COPY": {
+            "title": "Welcome back",
+            "tabs": {
+              "login": "Login",
+              "register": "Register"
+            },
+            "google": "Continue with Google",
+            "dividerOr": "or",
+            "email": {
+              "label": "Email",
+              "placeholder": "you@example.com"
+            },
+            "password": {
+              "label": "Password",
+              "placeholder": "Your password",
+              "forgot": "Forgot password?"
+            },
+            "submit": "Log in"
+          }
+        },
+        "AuthenticationFlowSections": {
+          "AuthenticationFlowMock": {}
+        }
+      },
+      "auth-settings": {
+        "label": "Auth — Account Settings",
+        "mockData": {
+          "SETTINGS_COPY": {
+            "pageTitle": "Settings",
+            "pageDescription": "Manage your profile and sign-in details.",
+            "profile": {
+              "title": "Profile",
+              "description": "Your account identity on Akuba.",
+              "email": "amara.okonkwo@gmail.com",
+              "readOnly": "(read-only)",
+              "emailHint": "Your sign-in email cannot be changed here.",
+              "displayName": "Amara Okonkwo",
+              "displayNamePlaceholder": "No display name set",
+              "saveChanges": "Save changes"
+            },
+            "avatar": {
+              "title": "Avatar",
+              "description": "Your profile photo across Akuba.",
+              "fileRequirements": "JPG, PNG, or WEBP. Max 5 MB.",
+              "providerNote": "Using your Google profile photo until you upload a custom image.",
+              "uploadPhoto": "Upload photo",
+              "remove": "Remove"
+            },
+            "password": {
+              "title": "Password",
+              "description": "Change your account password.",
+              "changePassword": "Change password"
+            },
+            "session": {
+              "title": "Session",
+              "description": "Sign out of your account on this device.",
+              "signOut": "Sign out"
+            }
+          }
+        },
+        "AuthenticationSettingsSections": {
+          "AuthenticationSettingsMock": {
+            "emailLabel": "Email",
+            "displayNameLabel": "Display name"
+          }
+        }
+      }
+    }
+  }
+}

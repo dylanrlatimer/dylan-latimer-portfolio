@@ -1,0 +1,10 @@
+.cardMount {
+  position: relative;
+  width: 100%;
+}
+
+.cardMount :global(.cardKitRoot) {
+  font-family: var(--font-sans, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif);
+  font-size: 16px;
+  line-height: 1.5;
+}

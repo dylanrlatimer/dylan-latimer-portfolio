@@ -1,0 +1,81 @@
+/**
+ * Akuba v1 portfolio page tokens — warm cream marketplace palette.
+ * Scoped via data attributes (PageShell uses CSS modules, so class names are hashed).
+ */
+
+[data-page-shell][data-variant='akuba'],
+[data-page-shell][data-feature-project='akuba'] {
+  --bg-primary: #fbf7f2;
+  --bg-secondary: #f5eadf;
+  --bg-elevated: #ffffff;
+
+  --border-subtle: #e8d8c9;
+
+  --text-primary: #1b2026;
+  --text-secondary: #5f554d;
+  --text-tertiary: #8a7b70;
+
+  --accent-primary: #ab653e;
+  --accent-hover: #714a28;
+  --accent-button: #ab653e;
+  --accent-button-hover: #714a28;
+  --accent-glow: rgba(171, 101, 62, 0.2);
+  --accent-alpha-05: rgba(196, 118, 58, 0.05);
+  --accent-alpha-10: rgba(196, 118, 58, 0.1);
+  --accent-alpha-20: rgba(196, 118, 58, 0.2);
+  --accent-alpha-30: rgba(196, 118, 58, 0.3);
+
+  --bg: var(--bg-primary);
+  --fg: var(--text-primary);
+  --muted: var(--text-secondary);
+  --muted-2: var(--text-tertiary);
+  --card: var(--bg-elevated);
+  --border: var(--border-subtle);
+  --accent: var(--accent-primary);
+  --accent-contrast: #ffffff;
+  --link: var(--accent-primary);
+
+  /* Accent gradients — chevrons, timeline dots */
+  --accent-gradient-1: #c4763a;
+  --accent-gradient-2: #ab653e;
+  --accent-gradient-3: #714a28;
+  --accent-gradient-4: #c4763a;
+  --accent-gradient-5: #ab653e;
+
+  /* Primary button — warm terracotta, no blue */
+  --button-gradient-start: #c4763a;
+  --button-gradient-mid: #ab653e;
+  --button-gradient-end: #714a28;
+  --button-shadow-glow: rgba(171, 101, 62, 0.22);
+  --button-shadow-glow-hover: rgba(171, 101, 62, 0.32);
+
+  /* Tailwind semantic color overrides */
+  --color-background: #fbf7f2;
+  --color-foreground: #1b2026;
+  --color-muted-foreground: #5f554d;
+  --color-card: #ffffff;
+  --color-border: #e8d8c9;
+  --color-accent: #ab653e;
+
+  --shadow-1: 0 1px 2px rgba(27, 32, 38, 0.06), 0 8px 24px rgba(27, 32, 38, 0.08);
+  --shadow-2: 0 2px 10px rgba(27, 32, 38, 0.08), 0 24px 60px rgba(27, 32, 38, 0.12);
+
+  --font-display: 'Biko', var(--font-sans);
+
+  /* Nav link shimmer — terracotta only, no yellow-bronze */
+  --accent-shimmer-gradient: linear-gradient(110deg, #ab653e 0%, #8f5634 30%, #714a28 50%, #8f5634 70%, #ab653e 100%);
+
+  /* Timeline rail — reused by shared ProgressLine component */
+  --equivox-gold-gradient: linear-gradient(110deg, #c4763a 0%, #ab653e 34%, #714a28 50%, #c4763a 66%, #ab653e 100%);
+  --equivox-timeline-rail-width: 20px;
+  --equivox-timeline-track: rgba(113, 74, 40, 0.2);
+  --equivox-timeline-core: #a8998f;
+}
+
+/* Light pages — footer still uses v2 token names; map to Akuba contrast */
+[data-page-shell][data-variant='akuba'] footer,
+[data-page-shell][data-feature-project='akuba'] footer {
+  --v2-text-primary: var(--text-primary);
+  --v2-text-secondary: var(--text-secondary);
+  --v2-border: var(--border-subtle);
+}

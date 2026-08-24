@@ -1,0 +1,94 @@
+.root {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  --tp-spot-x: 50%;
+  --tp-spot-w: 120%;
+  --tp-spot-h: 60%;
+  --tp-spot-y: -5%;
+}
+
+.glow {
+  position: absolute;
+  inset: 0;
+  filter: blur(var(--tp-spot-blur));
+  opacity: var(--tp-spot-opacity);
+}
+
+.gridReveal {
+  position: absolute;
+  inset: 0;
+  background-image: var(--shell-grid-image);
+  background-size: var(--shell-grid-size);
+  background-repeat: repeat;
+  background-position: 0 0;
+  mask-image: radial-gradient(
+    ellipse var(--tp-spot-w) var(--tp-spot-h) at var(--tp-spot-x) var(--tp-spot-y),
+    black 0%,
+    rgba(0, 0, 0, var(--tp-grid-mask-mid)) 45%,
+    transparent var(--tp-grid-mask-fade, 70%)
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse var(--tp-spot-w) var(--tp-spot-h) at var(--tp-spot-x) var(--tp-spot-y),
+    black 0%,
+    rgba(0, 0, 0, var(--tp-grid-mask-mid)) 45%,
+    transparent var(--tp-grid-mask-fade, 70%)
+  );
+}
+
+.variantPrimary {
+  --tp-spot-blur: 40px;
+  --tp-spot-opacity: 0.92;
+  --tp-grid-mask-mid: 0.45;
+}
+
+.variantPrimary .glow {
+  background: radial-gradient(
+    ellipse var(--tp-spot-w) var(--tp-spot-h) at var(--tp-spot-x) var(--tp-spot-y),
+    rgba(14, 165, 233, 0.3) 0%,
+    rgba(14, 165, 233, 0.095) 45%,
+    transparent 72%
+  );
+}
+
+.variantEquivox {
+  --tp-spot-blur: 48px;
+  --tp-spot-opacity: 0.55;
+}
+
+.variantEquivox .glow {
+  background: radial-gradient(
+    ellipse 120% 70% at 50% -18%,
+    rgba(255, 214, 0, 0.12) 0%,
+    rgba(255, 179, 0, 0.055) 36%,
+    rgba(255, 168, 0, 0.028) 46%,
+    transparent 54%
+  );
+}
+
+.variantEquivox .gridReveal {
+  display: none;
+}
+
+.variantAkuba {
+  --tp-spot-x: 50%;
+  --tp-spot-y: 0%;
+  --tp-spot-w: 110%;
+  --tp-spot-h: 55%;
+  --tp-spot-blur: 56px;
+  --tp-spot-opacity: 0.5;
+}
+
+.variantAkuba .glow {
+  background: radial-gradient(
+    ellipse var(--tp-spot-w) var(--tp-spot-h) at var(--tp-spot-x) var(--tp-spot-y),
+    rgba(196, 168, 142, 0.14) 0%,
+    rgba(196, 168, 142, 0.05) 42%,
+    transparent 68%
+  );
+}
+
+.variantAkuba .gridReveal {
+  display: none;
+}

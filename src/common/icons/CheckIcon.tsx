@@ -1,0 +1,17 @@
+interface CheckIconProps {
+  width?: number;
+  height?: number;
+  className?: string;
+  color?: string;
+}
+
+export default function CheckIcon({ width = 24, height = 24, className, color = 'var(--accent)' }: CheckIconProps) {
+  return (
+    <svg xmlns='http://www.w3.org/2000/svg' width={width} height={height} viewBox='0 0 1024 830' className={className}>
+      <path
+        fill={color}
+        d='M1006 195L387 813q-18 18-53 17q-32-1-49-17L18 546Q0 528 0 502t18-44l89-89q18-18 44-18t44 18l141 141L829 18q18-18 44-18t44 18l89 88q18 19 18 44.5t-18 44.5z'
+      />
+    </svg>
+  );
+}

@@ -1,0 +1,283 @@
+﻿/* @import must precede all other rules — placing after @tailwind drops the rest of the file in dev. */
+@import 'tailwindcss';
+@import '../styles/tailwind-theme.css';
+@import '../styles/scroll-reveal.css';
+
+/* Covers the ~300ms gap between first paint and JS hydration. Fades out once
+   PageReadyGate sets html[data-page-ready]. Prevents the hash-anchor flash. */
+#page-loader {
+  position: fixed;
+  inset: 0;
+  background-color: var(--v2-bg, #020202);
+  z-index: 99999;
+  pointer-events: none;
+  transition: opacity 0.3s ease 0.15s;
+}
+
+html[data-page-ready] #page-loader {
+  opacity: 0;
+}
+
+#page-loader-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, #226cff, #5b8aff, #87aaff);
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: page-loader-fill 600ms cubic-bezier(0.05, 0.9, 0.4, 1) forwards;
+}
+
+@keyframes page-loader-fill {
+  to { transform: scaleX(0.88); }
+}
+
+:root {
+  /* =========================
+     CORE NEUTRALS
+     ========================= */
+
+  --bg-primary: #0B0D10;
+  --bg-secondary: #0E1115;
+  --bg-elevated: #0F1217;
+
+  --border-subtle: #1E2228;
+
+  --text-primary: #E6E9EF;
+  --text-secondary: #9AA4B2;
+  --text-tertiary: #6B7280;
+
+  /* =========================
+     ACCENT — SKY BLUE (lighter than electric blue)
+     ========================= */
+
+  --accent-primary: #0EA5E9;
+  --accent-hover: #0284C7;
+  /* Darker for solid buttons so white text has better contrast */
+  --accent-button: #0284C7;
+  --accent-button-hover: #0369A1;
+  --accent-glow: rgba(14, 165, 233, 0.2);
+  --accent-alpha-05: rgba(14, 165, 233, 0.05);
+  --accent-alpha-10: rgba(14, 165, 233, 0.1);
+  --accent-alpha-20: rgba(14, 165, 233, 0.2);
+  --accent-alpha-30: rgba(14, 165, 233, 0.3);
+
+  /* =========================
+     STATE COLORS (NON-DECORATIVE)
+     ========================= */
+
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --error: #EF4444;
+
+  /* Legacy tokens mapped onto new palette */
+
+  --bg: var(--bg-primary);
+  --fg: var(--text-primary);
+  --muted: var(--text-secondary);
+  --muted-2: var(--text-tertiary);
+  --card: var(--bg-elevated);
+  --border: var(--border-subtle);
+  --accent: var(--accent-primary);
+  --accent-contrast: #ffffff;
+  --link: var(--accent-primary);
+
+  /* Accent gradients — SVG chevrons, timeline dots, shimmer text */
+  --accent-gradient-1: #ffd600;
+  --accent-gradient-2: #ffb300;
+  --accent-gradient-3: #ffa800;
+  --accent-gradient-4: #ffd600;
+  --accent-gradient-5: #ffb300;
+
+  /* Primary button chrome */
+  --button-gradient-start: #2eb7f5;
+  --button-gradient-mid: var(--accent-button);
+  --button-gradient-end: var(--accent-button-hover);
+  --button-shadow-glow: rgba(14, 165, 233, 0.12);
+  --button-shadow-glow-hover: rgba(14, 165, 233, 0.18);
+
+  /* Border Radius */
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 20px;
+
+  /* Shadows - tuned for deep "ink" look */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5), 0 8px 24px rgba(0, 0, 0, 0.7);
+  --shadow-2: 0 2px 10px rgba(0, 0, 0, 0.6), 0 24px 60px rgba(0, 0, 0, 0.85);
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* Max Widths */
+  --maxw-text: 68ch;
+  --maxw-page: 1200px;
+
+  /* Typography */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+
+  /* Font Sizes */
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+  --fs-3xl: 36px;
+  --fs-4xl: 48px;
+  --fs-5xl: 64px;
+
+  /* Line Heights */
+  --lh-tight: 1.15;
+  --lh-normal: 1.5;
+  --lh-loose: 1.7;
+
+  /* =========================
+     V2 TOKENS — Homepage Revamp
+     Legacy tokens above remain for unchanged pages.
+     ========================= */
+
+  /* Colors */
+  --v2-bg: #020202;
+  --v2-bg-elevated: #0b0b0b;
+  --v2-bg-nav: #070707;
+  --v2-nav-height: 65px;
+  --v2-accent: #226cff;
+  --v2-accent-text: #fcfcfc;
+  --v2-text-primary: #f5f5f5;
+  --v2-text-secondary: #989898;
+  --v2-border: rgba(255, 255, 255, 0.12);
+
+  /* GitHub contribution calendar (activity levels 0–4) */
+  --v2-contribution-empty: #161616;
+  --v2-contribution-1: rgba(34, 108, 255, 0.22);
+  --v2-contribution-2: rgba(34, 108, 255, 0.45);
+  --v2-contribution-3: rgba(34, 108, 255, 0.72);
+  --v2-contribution-4: var(--v2-accent);
+
+  /* Typography — font families wired to next/font CSS vars set on <html> */
+  --v2-font-display: var(--font-archivo, 'Archivo', sans-serif);
+  --v2-font-mono: var(--font-jetbrains-mono, 'JetBrains Mono', monospace);
+
+  /* Font sizes */
+  --v2-fs-label: 11px;       /* Nav, eyebrows, form labels, button text */
+  --v2-fs-body-sm: 12px;     /* Footer copyright */
+  --v2-fs-body: 14px;        /* Body paragraphs, card descriptions */
+  --v2-fs-h3: 30px;          /* Card titles */
+  --v2-fs-h2: 48px;          /* Section headings */
+  --v2-fs-h1: 96px;          /* Hero display heading */
+
+  /* Letter spacing */
+  --v2-tracking-label: 2.42px;  /* Uppercase mono labels */
+  --v2-tracking-h3: -0.75px;
+  --v2-tracking-h2: -1.2px;
+  --v2-tracking-h1: -2.4px;
+
+  /* Line heights */
+  --v2-lh-label: 16.5px;    /* 11px label lines */
+  --v2-lh-body: 22.75px;    /* 14px body lines */
+  --v2-lh-h3: 36px;
+  --v2-lh-h2: 48px;
+  --v2-lh-h1: 88.32px;      /* 96px × 0.92 */
+
+  /* Shadows */
+  --v2-shadow-card: 0px 24px 60px -30px rgba(0, 0, 0, 0.9);
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  font-family: var(--v2-font-mono, 'JetBrains Mono', monospace);
+}
+
+body {
+  font-family: var(--v2-font-mono, 'JetBrains Mono', monospace);
+  font-size: var(--v2-fs-body);
+  line-height: var(--v2-lh-body);
+  color: var(--v2-text-primary);
+  background-color: var(--v2-bg);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Reserves document flow space for the fixed site nav (see ClientLayout). */
+.site-nav-spacer {
+  height: var(--v2-nav-height, 65px);
+}
+
+/* Extra top inset on non-home pages — spacer clears the bar; this adds section breathing room. */
+.page-main-gutter {
+  padding-top: var(--space-7);
+}
+
+@media (min-width: 768px) {
+  .page-main-gutter {
+    padding-top: var(--space-8);
+  }
+}
+
+/* Hash / in-page section links clear the fixed nav. */
+section[id] {
+  scroll-margin-top: var(--v2-nav-height, 65px);
+}
+
+/* Mobile nav drawer: blur page content (see `data-page-shell` on page roots). */
+[data-page-shell] > :not(nav) {
+  transition: filter 0.22s ease;
+}
+
+body[data-mobile-nav-open] [data-page-shell] > :not(nav) {
+  filter: blur(14px);
+  -webkit-filter: blur(14px);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-page-shell] > :not(nav) {
+    transition-duration: 0.01ms;
+  }
+
+  body[data-mobile-nav-open] [data-page-shell] > :not(nav) {
+    filter: blur(6px);
+    -webkit-filter: blur(6px);
+  }
+}
+
+/* Focus Styles */
+*:focus-visible {
+  outline: 2px solid var(--v2-accent);
+  outline-offset: 2px;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

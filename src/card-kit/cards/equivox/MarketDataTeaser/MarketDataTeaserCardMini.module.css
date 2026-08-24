@@ -1,0 +1,152 @@
+.container {
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.cardWrapper {
+  aspect-ratio: 4/3;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  background: #131a26;
+  border-radius: var(--kit-mini-shell-radius, var(--kit-radius-xl));
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  gap: 0;
+  font-size: 0.65rem;
+  overflow: hidden;
+}
+
+.card {
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+  border: none;
+  font-size: 0.65rem;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.chartSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  min-height: 0;
+  gap: 0.6rem;
+}
+
+.chartHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.chartTitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #e6eaf0;
+  margin: 0;
+}
+
+.timeframeButtons {
+  display: flex;
+  gap: 0.3rem;
+  background-color: #1a2233;
+  border-radius: 6px;
+  padding: 0.2rem;
+}
+
+.timeframeButton {
+  background: none;
+  border: none;
+  padding: 0.3rem 0.5rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #8b95a5;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.timeframeButton:hover {
+  color: #e6eaf0;
+  background-color: #273347;
+}
+
+.timeframeButton.active {
+  background-color: #ffd600;
+  color: #2c3444;
+}
+
+.chartContainer {
+  flex: 1;
+  position: relative;
+  min-height: 0;
+  background: transparent;
+  border-radius: 6px;
+  overflow: hidden;
+  padding: 0.35rem 0;
+}
+
+.chartSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.gridLine {
+  stroke: rgba(255, 255, 255, 0.05);
+  stroke-width: 0.2;
+}
+
+.revealMask {
+  transform-origin: right center;
+}
+
+:global([data-animate-in='true']) .revealMask {
+  animation: revealMask 2.2s cubic-bezier(0.4, 0, 0.2, 1) 0.5s forwards;
+}
+
+@keyframes revealMask {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.animatedWrapper {
+  position: relative;
+}
+
+.animatedComponent {
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+}
+
+:global([data-animate-in='true']) .animatedComponent {
+  animation: assembleIn 0.6s ease-out forwards;
+}
+
+.card.animatedComponent {
+  animation-delay: 0.3s;
+}
+
+@keyframes assembleIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

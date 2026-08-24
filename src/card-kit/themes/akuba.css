@@ -1,0 +1,47 @@
+.cardKitRoot[data-theme='akuba'] {
+  --kit-color-bg: #fbf7f2;
+  --kit-color-surface: #ffffff;
+  --kit-color-surface-alt: #f5eadf;
+  --kit-color-surface-hover: #efe1d4;
+  --kit-color-surface-deep: #efe1d4;
+  --kit-color-border: #e8d8c9;
+  --kit-color-border-subtle: #f0e8e0;
+  --kit-color-text-primary: #1b2026;
+  --kit-color-text-subtle: #8a7b70;
+  --kit-color-text-muted: #5f554d;
+  --kit-color-text-hover: #1b2026;
+  --kit-color-primary: #ab653e;
+  --kit-color-primary-1: #c4763a;
+  --kit-color-primary-2: #714a28;
+
+  --kit-gold-gradient: linear-gradient(110deg, #c4763a 0%, #ab653e 34%, #714a28 50%, #c4763a 66%, #ab653e 100%);
+  --kit-gradient-primary: linear-gradient(90deg, var(--kit-color-primary-1), var(--kit-color-primary-2));
+  --kit-gradient-username: linear-gradient(90deg, #c4763a, #ab653e);
+  --kit-color-primary-accent: linear-gradient(100deg, #c4763a, #ab653e 50%, #c4763a);
+
+  --kit-shadow-card: 0 2px 8px rgba(27, 32, 38, 0.06);
+  --kit-shadow-elevated: 0 4px 16px rgba(27, 32, 38, 0.08);
+  --kit-shadow-floating-card:
+    0 16px 32px -12px rgba(27, 32, 38, 0.12),
+    0 8px 16px -8px rgba(27, 32, 38, 0.08),
+    0 0 0 1px rgba(232, 216, 201, 0.9);
+
+  --kit-card-scale-tablet-multiplier: 0.95;
+  --kit-card-scale-mobile-multiplier: 0.78;
+
+  --kit-border-thin: 1px;
+  --kit-border-regular: 2px;
+  --kit-border-thick: 3px;
+
+  --kit-radius-s: 8px;
+  --kit-radius-m: 12px;
+  --kit-radius-l: 16px;
+  --kit-radius-xl: 20px;
+  --kit-radius-pill: 9999px;
+
+  --kit-threadline-width: 1px;
+
+  --kit-miniature-aspect: 4 / 3;
+  --kit-miniature-max-width: 536px;
+  --kit-miniature-max-height: 402px;
+}

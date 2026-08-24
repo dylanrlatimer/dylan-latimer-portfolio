@@ -1,0 +1,209 @@
+/* Equivox-specific layout helpers for discussion/post mock cards. */
+
+.cardKitRoot[data-theme='equivox'] .mockPostHeader {
+  background: var(--kit-color-surface);
+  border: 2.5px solid var(--kit-color-border);
+  border-radius: 16px;
+  padding: 0;
+  box-shadow: var(--kit-shadow-card);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockPostCard {
+  display: flex;
+  flex-direction: column;
+  padding: 1.2rem 1.5rem;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockHeaderRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin-bottom: 0.9rem;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockAvatarWrapper {
+  flex: 0 0 40px;
+  margin-top: 1px;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockAvatar {
+  border-radius: 9999px;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockUserInfo {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 0.125rem;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockUsernameRow {
+  font-size: 1.08rem;
+  font-weight: 500;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockTimestampRow {
+  font-size: 0.95rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.cardKitRoot[data-theme='equivox'] .mockTimestamp {
+  font-size: 0.95rem;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockPostActions {
+  margin-top: 1.15rem;
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockIconButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 38px;
+  padding: 7px 12px;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  color: var(--kit-color-text-muted);
+  font-size: 1.03rem;
+  cursor: default;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockIconButton span {
+  min-width: 1.2ch;
+  display: inline-block;
+  text-align: center;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockThreadButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 38px;
+  padding: 7px 12px;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  color: var(--kit-color-text-muted);
+  font-size: 1.03rem;
+  cursor: default;
+  pointer-events: none;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockThreadButton span {
+  min-width: 1.2ch;
+  display: inline-block;
+  text-align: center;
+}
+
+.cardKitRoot[data-theme='equivox'] .mockButtonIcon {
+  flex-shrink: 0;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadWrapper {
+  position: relative;
+  margin-top: 1.5rem;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadContent {
+  position: relative;
+  z-index: 1;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadlineVertical {
+  position: absolute;
+  top: 0;
+  left: 0.5rem;
+  width: var(--kit-threadline-width);
+  background-color: #2a2a2c;
+  z-index: 0;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadlineEraser {
+  position: absolute;
+  left: 0.5rem;
+  bottom: 0;
+  width: var(--kit-threadline-width);
+  background-color: var(--kit-color-bg);
+  z-index: 1;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxReplyGroup {
+  position: relative;
+  margin-top: 0.25rem;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxReplyGroup .equivoxThreadlineInReply {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0.5rem;
+  width: var(--kit-threadline-width);
+  background-color: #2a2a2c;
+  z-index: 0;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadHeader {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+  align-items: center;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxAvatarWithCurve {
+  position: relative;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadAvatar {
+  border-radius: 9999px;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadMeta {
+  font-size: 0.95rem;
+  color: var(--kit-color-text-subtle);
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadActions {
+  margin-top: 0.6rem;
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.cardKitRoot[data-theme='equivox'] .equivoxThreadActionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #aaa;
+  font-size: 0.97rem;
+  cursor: default;
+}
+
+.cardKitRoot[data-theme='equivox'] .kit-start-thread-pill {
+  width: 100%;
+  text-align: left;
+  border-radius: var(--kit-radius-pill);
+  background: transparent;
+  border: var(--kit-border-regular) solid var(--kit-color-border-deep);
+  color: var(--kit-color-text-muted);
+  cursor: default;
+  padding: 0.65rem 1rem;
+  margin-top: 1rem;
+}
